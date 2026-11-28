@@ -183,7 +183,7 @@ describe('analyses', () => {
     expect(lePenSecretSources.tags).toContain('doe');
     expect(lePenSecretSources.description.length).toBeLessThanOrEqual(200);
     expect(lePenSecretSources.hues).toHaveLength(3);
-    expect(lePenSecretSources.sources_groups[0]?.items).toHaveLength(14);
+    expect(lePenSecretSources.sources_groups[0]?.items).toHaveLength(15);
     const doe = lePenSecretSources.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');
     expect(getAnalysis('le-pen-punir-les-medias-sans-toucher-au-secret-des-sources')?.href).toBe(
