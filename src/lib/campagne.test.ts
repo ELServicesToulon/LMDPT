@@ -466,7 +466,7 @@ describe('cartesClinDoeil', () => {
     expect(cartes.semaine?.title).toBe('Ce qui a bougé cette semaine');
     expect(cartes.semaine?.uneTitle).toBe(suivante!.cardTitle ?? suivante!.title);
     expect(cartes.semaine?.uneTitle).toBe(
-      'Second tour le 2 mai : le 1er-Mai tomberait en plein silence électoral',
+      'Zemmour promet sa dernière campagne, mais il lui manquerait encore au moins 150 parrainages',
     );
     expect(cartes.semaine?.uneTitle).not.toMatch(/\d+\s*%/);
     expect(cartes.semaine?.href).toBe(suivante!.href);

@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import lePenSecretSources from '../data/analyses/le-pen-punir-les-medias-sans-toucher-au-secret-des-sources.json';
 import zemmourDerniereCampagne from '../data/analyses/zemmour-derniere-campagne-il-lui-manquerait-150-parrainages.json';
 import secondTour2Mai from '../data/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral.json';
 import lisnardReelu from '../data/analyses/lisnard-reelu-les-maires-ont-vote-pas-encore-signe.json';
@@ -73,6 +74,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: lePenSecretSources.slug,
+    title: lePenSecretSources.title,
+    description: lePenSecretSources.description,
+    date: lePenSecretSources.date,
+    published: lePenSecretSources.date,
+    updated: lePenSecretSources.updated,
+    href: '/analyses/le-pen-punir-les-medias-sans-toucher-au-secret-des-sources',
+    cover: uneCover(
+      'le-pen-punir-les-medias-sans-toucher-au-secret-des-sources',
+      'Aquarelle d’un coin de salle de rédaction vide en fin d’après-midi : sur un vieux bureau en bois, une balance en laiton porte une plume d’oie dans un plateau et un cadenas fermé couleur cuivre dans l’autre ; à côté, une pile de chemises cartonnées fermées, nouées d’un ruban rouge ; au fond, un classeur à tiroirs en bois et une lampe de bureau allumée ; par la grande fenêtre, des toits de zinc sous un ciel d’hiver pâle.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: zemmourDerniereCampagne.slug,
     title: zemmourDerniereCampagne.title,
