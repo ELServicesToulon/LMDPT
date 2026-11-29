@@ -1,0 +1,300 @@
+{
+  "slug": "diner-larcher-qui-acceptera-la-regle-du-departage",
+  "title": "Dîner chez Larcher : qui acceptera la règle pour départager la droite et le centre ?",
+  "eyebrow": "Enquête et analyse · Présidentielle 2027",
+  "type_label": "Enquête et analyse",
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "kicker": "Enquête et analyse · La rédaction · 30 novembre 2026",
+  "author": "La rédaction",
+  "author_role": "Rédaction LMDPT",
+  "chapo": "Ce lundi soir, Gérard Larcher réunit à sa table Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard pour trouver une « méthode de départage ». Chacun arrive avec sa formule : une primaire, des débats suivis d’un « sondage XXL », ou pas de compétition du tout. Et une question bloque tout : faut-il ouvrir la porte à Éric Zemmour ?",
+  "description": "Philippe, Attal, Retailleau et Lisnard dînent chez Gérard Larcher pour choisir comment départager leur camp : primaire, débats ou sondage XXL. Et la question Zemmour bloque.",
+  "disclaimer": "Cette analyse rapporte des déclarations publiques et des récits de presse tels que publiés par leurs auteurs. Les intentions prêtées aux candidats avant le dîner viennent des journaux cités, pas des candidats eux-mêmes. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction, pas des informations. Elle ne contient aucun sondage d’intentions de vote et ne soutient aucun candidat.",
+  "tags": [
+    "lmdpt",
+    "analyse",
+    "presidentielle-2027",
+    "primaire",
+    "droite-et-centre",
+    "larcher",
+    "doe"
+  ],
+  "x_hook": "Ce lundi soir, Gérard Larcher réunit à sa table Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard pour trouver une « méthode de départage ». Chacun arrive avec sa formule : une primaire, des débats suivis d’un « sondage XXL », ou pas de compétition du tout. Et une question bloque tout : faut-il ouvrir la porte à Éric Zemmour ?",
+  "hues": [
+    {
+      "slug": "primaire",
+      "label": "Primaire",
+      "color": "#3d5a8a",
+      "rationale": "Attal (défend encore une primaire, modalités avant Noël) ; Lisnard (primaire « la plus large possible », Reconquête comprise) ; Zemmour (demande à en être)."
+    },
+    {
+      "slug": "debats-sondage",
+      "label": "Débats puis sondage XXL",
+      "color": "#b5762a",
+      "rationale": "Retailleau (selon le JDD : quatre débats, puis si possible un sondage XXL) ; Attal en repli (plusieurs débats d’ici janvier, selon le JDD)."
+    },
+    {
+      "slug": "pas-de-primaire",
+      "label": "Pas de primaire",
+      "color": "#8a2a2a",
+      "rationale": "Philippe (12/11 : « Je ne me soumettrai pas à une primaire »)."
+    },
+    {
+      "slug": "pas-de-position",
+      "label": "Pas de position publique trouvée au 29/11",
+      "color": "#5a6570",
+      "rationale": "Le Pen, Mélenchon, Glucksmann : rien trouvé de daté sur la méthode de départage de la droite et du centre."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "prose",
+      "id": "table",
+      "title": "Ce lundi soir, quatre candidats et un hôte",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lundi 30 novembre, à l’heure du dîner, le président du Sénat Gérard Larcher reçoit les quatre candidats de la droite et du centre à la présidentielle : Édouard Philippe (Horizons), Gabriel Attal (Renaissance), Bruno Retailleau (Les Républicains) et David Lisnard (Nouvelle Énergie). Leurs équipes ont confirmé leur présence en personne ([BFMTV](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-les-quatre-candidats-de-la-droite-et-du-centre-se-reuniront-lundi-autour-de-gerard-larcher-pour-trouver-un-mode-de-departage_AN-202611270837.html)). Le dîner a lieu au Petit Luxembourg, la résidence officielle du président du Sénat ([le JDD](https://www.lejdd.fr/politique/presidentielle-2027-gerard-larcher-reunit-philippe-attal-retailleau-et-lisnard-pour-un-diner-decisif-189939))."
+        },
+        {
+          "type": "p",
+          "text": "Le but : trouver une « méthode de départage », c’est-à-dire une règle acceptée par les quatre pour qu’un seul d’entre eux reste candidat. Gérard Larcher vise une candidature unique pour le « début de l’année prochaine » ([BFMTV](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-les-quatre-candidats-de-la-droite-et-du-centre-se-reuniront-lundi-autour-de-gerard-larcher-pour-trouver-un-mode-de-departage_AN-202611270837.html)). Gabriel Attal résume l’enjeu à sa façon : il espère trouver « un chemin » lundi « pour arriver à desserrer cette tenaille entre LFI et le RN » ([Le Parisien avec AFP](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php)). Autrement dit, selon lui, une droite et un centre qui partent divisés laissent la place aux deux autres camps."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "menus",
+      "title": "Ce que chacun apporte sur la table",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gabriel Attal voulait une primaire. Samedi 28 novembre sur LCI, il a fixé un délai : « La proposition que je fais, c’est que les Français puissent partir à Noël en connaissant les modalités de départage ». Il vise Édouard Philippe : « Dès lors qu’on décide de s’opposer ou de torpiller la seule proposition de méthode de départage (…) il faut proposer une alternative ». Une autre méthode venue du maire du Havre ? « Je ne vois pas trop ce que ça peut être », mais « on regardera » ([Le Parisien avec AFP](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php)). Selon le JDD, il proposera lundi « plusieurs débats d’ici janvier » ([le JDD](https://www.lejdd.fr/politique/presidentielle-2027-gerard-larcher-reunit-philippe-attal-retailleau-et-lisnard-pour-un-diner-decisif-189939))."
+        },
+        {
+          "type": "p",
+          "text": "Bruno Retailleau, toujours selon le JDD, plaidera pour « quatre débats », deux avant Noël et deux en janvier, « idéalement suivis d’un sondage XXL » ([le JDD](https://www.lejdd.fr/politique/presidentielle-2027-gerard-larcher-reunit-philippe-attal-retailleau-et-lisnard-pour-un-diner-decisif-189939)). La Tribune Dimanche rapporte qu’il a confié jeudi à des cadres de son parti qu’il n’y aurait pas de primaire entre les quatre ([La Tribune Dimanche](https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/60875448098656/presidentielle-les-recettes-d-un-diner-tres-attendu-entre-larcher-attal-lisnard-philippe-et-retailleau-pour-trouver-une-methode-de-departage)). Ces intentions sont rapportées par les journaux : le candidat ne les a pas présentées lui-même en public."
+        },
+        {
+          "type": "p",
+          "text": "Édouard Philippe refuse la primaire depuis des semaines. Le 12 novembre sur franceinfo : « Je ne me soumettrai pas à une primaire et je présenterai ma candidature aux Françaises et aux Français », puis « J’ai dit les choses clairement et je vais m’y tenir » ([franceinfo](https://www.franceinfo.fr/elections/presidentielle-2027-je-ne-me-soumettrai-pas-a-une-primaire-repete-edouard-philippe-candidat-horizons_8279726.html)). Il propose seulement un débat télévisé avec David Lisnard ([BFMTV](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-se-dit-ouvert-a-un-debat-avec-david-lisnard-mais-s-oppose-toujours-a-une-primaire-de-la-droite-et-du-centre_AD-202611241034.html)). Selon La Tribune Dimanche, il redira lundi que ce type de scrutin accentue trop, à ses yeux, les fractures ([La Tribune Dimanche](https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/60875448098656/presidentielle-les-recettes-d-un-diner-tres-attendu-entre-larcher-attal-lisnard-philippe-et-retailleau-pour-trouver-une-methode-de-departage))."
+        },
+        {
+          "type": "p",
+          "text": "David Lisnard réclame une primaire depuis longtemps, mais pas n’importe laquelle. Sur TF1, le mercredi 18 novembre, il l’a voulue « la plus large possible », avec Reconquête, le parti d’Éric Zemmour, « s’ils respectent les critères de la primaire », et avec Édouard Philippe : « c’est indispensable » ([Public Sénat](https://www.publicsenat.fr/actualites/politique/primaire-en-incluant-eric-zemmour-david-lisnard-cherche-t-il-a-planter-le-processus-ou-a-en-faire-un-pre-premier-tour-de-la-presidentielle)). Avant le dîner, son entourage se tait : « Pas de commentaire avant la rencontre » ([le JDD](https://www.lejdd.fr/politique/presidentielle-2027-gerard-larcher-reunit-philippe-attal-retailleau-et-lisnard-pour-un-diner-decisif-189939))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "methodes",
+      "title": "Primaire, débats, « sondage XXL » : trois façons de choisir",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Une primaire, c’est une élection avant l’élection : les électeurs qui se reconnaissent dans un camp votent pour désigner un seul candidat. C’est long à organiser, mais c’est un vrai vote. Gabriel Attal le défend ainsi : « On a besoin, je crois, d’un élan, d’un vrai débat de fond. Et pour moi, ça a un nom, c’est une primaire » ([Le Parisien avec AFP](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php))."
+        },
+        {
+          "type": "p",
+          "text": "Le « sondage XXL » remplace ce vote par une enquête d’opinion. Les articles lus ne disent ni quel institut, ni combien de personnes, ni quelle question. L’idée, telle que nous la comprenons : interroger un échantillon plus grand qu’à l’ordinaire, d’où le « XXL », et retenir le candidat le mieux placé. C’est rapide et cela évite d’organiser un scrutin, mais personne ne vote : tout dépend de la question posée et de qui commande l’enquête (analyse LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "Les débats, eux, ne départagent personne à eux seuls : ils montrent les candidats côte à côte avant le choix final. D’où la question du dîner, selon La Tribune Dimanche : des débats entre les quatre pourraient-ils se conclure par un sondage XXL ? Pour le journal, ce sera « le vrai sujet de la discussion » ([La Tribune Dimanche](https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/60875448098656/presidentielle-les-recettes-d-un-diner-tres-attendu-entre-larcher-attal-lisnard-philippe-et-retailleau-pour-trouver-une-methode-de-departage))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "zemmour",
+      "title": "Pourquoi Éric Zemmour bloque tout",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Éric Zemmour, candidat de Reconquête, un parti d’extrême droite, n’est pas invité lundi ([BFMTV (direct)](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html)). Pour trois des quatre convives, l’ouvrir à une primaire, c’est non. L’entourage de Gabriel Attal : « il ne peut y avoir de primaire avec Eric Zemmour et des gens de Reconquête ». Bruno Retailleau : « Si vous dites demain qu’Eric Zemmour doit faire partie de la primaire, en réalité, vous flinguez la primaire » ([Public Sénat](https://www.publicsenat.fr/actualites/politique/primaire-en-incluant-eric-zemmour-david-lisnard-cherche-t-il-a-planter-le-processus-ou-a-en-faire-un-pre-premier-tour-de-la-presidentielle)). Édouard Philippe, le 24 novembre sur LCI, reproche à David Lisnard de ne pas poser « le principe de l’étanchéité absolue avec l’extrême droite » et ajoute : « Moi, ma droite (…) est étanche » ([BFMTV](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-se-dit-ouvert-a-un-debat-avec-david-lisnard-mais-s-oppose-toujours-a-une-primaire-de-la-droite-et-du-centre_AD-202611241034.html))."
+        },
+        {
+          "type": "p",
+          "text": "Pourquoi est-ce si bloquant ? Une primaire désigne le candidat de tous ceux qui y participent. Y faire concourir Éric Zemmour, c’est accepter qu’il puisse gagner et représenter le camp entier, ce que ses rivaux refusent (analyse LMDPT). Bruno Retailleau le dit à sa manière : « Le fait de l’introduire dans une primaire, ça fait un argument rêvé pour que tout le monde s’effraie et s’envole » ([Public Sénat](https://www.publicsenat.fr/actualites/politique/primaire-en-incluant-eric-zemmour-david-lisnard-cherche-t-il-a-planter-le-processus-ou-a-en-faire-un-pre-premier-tour-de-la-presidentielle)). David Lisnard répond que la primaire « n’est pas un accord de gouvernement, mais une sélection » ([Public Sénat](https://www.publicsenat.fr/actualites/politique/primaire-en-incluant-eric-zemmour-david-lisnard-cherche-t-il-a-planter-le-processus-ou-a-en-faire-un-pre-premier-tour-de-la-presidentielle))."
+        },
+        {
+          "type": "p",
+          "text": "Dimanche 29 novembre, Éric Zemmour a réagi sur franceinfo : « Je trouve assez choquant de ne pas avoir été invité ». Il reproche à David Lisnard, qui « prétend m’inviter et vouloir que je participe », d’aller à cette réunion chez Gérard Larcher, « qui évidemment est hostile à ma présence » ([BFMTV (direct)](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html)). Selon La Tribune Dimanche, Gérard Larcher et les trois autres invités tiennent la frontière étanche avec Reconquête comme avec Marine Le Pen ([La Tribune Dimanche](https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/60875448098656/presidentielle-les-recettes-d-un-diner-tres-attendu-entre-larcher-attal-lisnard-philippe-et-retailleau-pour-trouver-une-methode-de-departage))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "suite",
+      "title": "Ce qu’on saura après le dîner",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trois questions diront si le dîner a servi. Les quatre s’accordent-ils sur une règle, primaire ou débats suivis d’un sondage ? Un calendrier est-il fixé, avec des modalités connues avant Noël comme le demande Gabriel Attal ([Le Parisien avec AFP](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php)) ? Et la porte est-elle fermée ou non à Reconquête, avec ou sans l’accord de David Lisnard ? Si rien n’est tranché, les quatre restent candidats."
+        }
+      ]
+    },
+    {
+      "kind": "candidats",
+      "id": "doe",
+      "title": "Boîte DOE : comment départager les candidats de la droite et du centre ?",
+      "intro": "Lecture analytique et non exhaustive de positions datées sur une seule question : comment choisir un candidat unique pour la droite et le centre en 2027 ? Seules figurent des positions que nous avons pu vérifier dans une déclaration publique rapportée par la presse ou dans un récit de presse daté. Ce n’est ni un soutien à un candidat, ni un jugement sur le fond. « Pas de position publique trouvée au 29/11 » signifie que nous n’avons rien trouvé de daté sur ce point, pas qu’il n’existe aucune position.",
+      "table": {
+        "caption": "Méthode de départage à droite et au centre : positions datées",
+        "headers": [
+          "Personnalité / courant",
+          "Lecture",
+          "Position",
+          "Sources"
+        ],
+        "rows": [
+          [
+            "Attal / Renaissance",
+            "Primaire d’abord, débats en repli",
+            "Candidat. Défend une primaire. Le 28 novembre sur LCI : « La proposition que je fais, c’est que les Français puissent partir à Noël en connaissant les modalités de départage ». Selon le JDD, il proposera lundi « plusieurs débats d’ici janvier ».",
+            "[3][1]"
+          ],
+          [
+            "Retailleau / LR",
+            "Débats puis « sondage XXL »",
+            "Candidat. Selon le JDD, il plaidera pour « quatre débats », deux avant Noël et deux en janvier, « idéalement suivis d’un sondage XXL ». Sur une primaire ouverte à Éric Zemmour : « vous flinguez la primaire ».",
+            "[1][6]"
+          ],
+          [
+            "Philippe / Horizons",
+            "Pas de primaire",
+            "Candidat. Le 12 novembre sur franceinfo : « Je ne me soumettrai pas à une primaire et je présenterai ma candidature aux Françaises et aux Français ». Ouvert à un débat télévisé avec David Lisnard.",
+            "[4][5]"
+          ],
+          [
+            "Lisnard / Nouvelle Énergie",
+            "Primaire la plus large, Reconquête comprise",
+            "Candidat. Veut une primaire « la plus large possible », avec Reconquête « s’ils respectent les critères de la primaire » et avec Édouard Philippe. Son entourage avant le dîner : « Pas de commentaire avant la rencontre ».",
+            "[6][1]"
+          ],
+          [
+            "Zemmour / Reconquête",
+            "Être dans la compétition",
+            "Candidat, non invité au dîner. Le 29 novembre sur franceinfo : « Je trouve assez choquant de ne pas avoir été invité ».",
+            "[8]"
+          ],
+          [
+            "Le Pen / RN",
+            "Pas de position publique trouvée au 29/11",
+            "Candidate. Aucune déclaration datée trouvée sur la méthode de départage de la droite et du centre au 29 novembre.",
+            "Aucune source"
+          ],
+          [
+            "Mélenchon / LFI",
+            "Pas de position publique trouvée au 29/11",
+            "Candidat. Aucune déclaration datée trouvée sur ce point au 29 novembre.",
+            "Aucune source"
+          ],
+          [
+            "Glucksmann / PS-Place publique",
+            "Pas de position publique trouvée au 29/11",
+            "Candidat. Aucune déclaration datée trouvée sur ce point au 29 novembre.",
+            "Aucune source"
+          ]
+        ]
+      },
+      "note": "Badge des courants, lu au regard de la thèse (chacun arrive au dîner avec la méthode qui lui convient, et la place de Reconquête décide de tout) : Primaire (Attal, qui la défend encore ; Lisnard, qui la veut ouverte jusqu’à Reconquête ; Zemmour, qui demande à en être). Débats puis sondage XXL (Retailleau ; Attal en repli). Pas de primaire (Philippe). Pas de position publique trouvée au 29/11 (Le Pen, Mélenchon, Glucksmann)."
+    }
+  ],
+  "sources_intro": "Documents cités dans l’article.",
+  "sources_groups": [
+    {
+      "title": "Sources",
+      "items": [
+        {
+          "label": "1. Le JDD, Victor-Isaac Anne, 28 novembre 2026, 21 h 18 (Présidentielle 2027 : Gérard Larcher réunit Philippe, Attal, Retailleau et Lisnard pour un dîner décisif), fin de l’article réservée aux abonnés. https://www.lejdd.fr/politique/presidentielle-2027-gerard-larcher-reunit-philippe-attal-retailleau-et-lisnard-pour-un-diner-decisif-189939",
+          "lead": "1. Le JDD, Victor-Isaac Anne, 28 novembre 2026, 21 h 18 (Présidentielle 2027 : Gérard Larcher réunit Philippe, Attal, Retailleau et Lisnard pour un dîner décisif), fin de l’article réservée aux abonnés",
+          "links": [
+            {
+              "label": "https://www.lejdd.fr/politique/presidentielle-2027-gerard-larcher-reunit-philippe-attal-retailleau-et-lisnard-pour-un-diner-decisif-189939",
+              "url": "https://www.lejdd.fr/politique/presidentielle-2027-gerard-larcher-reunit-philippe-attal-retailleau-et-lisnard-pour-un-diner-decisif-189939"
+            }
+          ]
+        },
+        {
+          "label": "2. BFMTV, Hugo Capelli avec Vincent Gautier, 27 novembre 2026, 19 h 26 (Présidentielle 2027 : les quatre candidats de la droite et du centre se réuniront lundi autour de Gérard Larcher pour trouver un mode de départage). https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-les-quatre-candidats-de-la-droite-et-du-centre-se-reuniront-lundi-autour-de-gerard-larcher-pour-trouver-un-mode-de-departage_AN-202611270837.html",
+          "lead": "2. BFMTV, Hugo Capelli avec Vincent Gautier, 27 novembre 2026, 19 h 26 (Présidentielle 2027 : les quatre candidats de la droite et du centre se réuniront lundi autour de Gérard Larcher pour trouver un mode de départage)",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-les-quatre-candidats-de-la-droite-et-du-centre-se-reuniront-lundi-autour-de-gerard-larcher-pour-trouver-un-mode-de-departage_AN-202611270837.html",
+              "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-les-quatre-candidats-de-la-droite-et-du-centre-se-reuniront-lundi-autour-de-gerard-larcher-pour-trouver-un-mode-de-departage_AN-202611270837.html"
+            }
+          ]
+        },
+        {
+          "label": "3. Le Parisien avec AFP, 29 novembre 2026, 0 h 34 (Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe). https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
+          "lead": "3. Le Parisien avec AFP, 29 novembre 2026, 0 h 34 (Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe)",
+          "links": [
+            {
+              "label": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
+              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php"
+            }
+          ]
+        },
+        {
+          "label": "4. franceinfo, 12 novembre 2026, 17 h 38 (Présidentielle 2027 : « Je ne me soumettrai pas à une primaire », répète Édouard Philippe). https://www.franceinfo.fr/elections/presidentielle-2027-je-ne-me-soumettrai-pas-a-une-primaire-repete-edouard-philippe-candidat-horizons_8279726.html",
+          "lead": "4. franceinfo, 12 novembre 2026, 17 h 38 (Présidentielle 2027 : « Je ne me soumettrai pas à une primaire », répète Édouard Philippe)",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/elections/presidentielle-2027-je-ne-me-soumettrai-pas-a-une-primaire-repete-edouard-philippe-candidat-horizons_8279726.html",
+              "url": "https://www.franceinfo.fr/elections/presidentielle-2027-je-ne-me-soumettrai-pas-a-une-primaire-repete-edouard-philippe-candidat-horizons_8279726.html"
+            }
+          ]
+        },
+        {
+          "label": "5. BFMTV, 25 novembre 2026 (Présidentielle : Édouard Philippe se dit ouvert à un débat avec David Lisnard, mais s’oppose toujours à une primaire de la droite et du centre). https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-se-dit-ouvert-a-un-debat-avec-david-lisnard-mais-s-oppose-toujours-a-une-primaire-de-la-droite-et-du-centre_AD-202611241034.html",
+          "lead": "5. BFMTV, 25 novembre 2026 (Présidentielle : Édouard Philippe se dit ouvert à un débat avec David Lisnard, mais s’oppose toujours à une primaire de la droite et du centre)",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-se-dit-ouvert-a-un-debat-avec-david-lisnard-mais-s-oppose-toujours-a-une-primaire-de-la-droite-et-du-centre_AD-202611241034.html",
+              "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-se-dit-ouvert-a-un-debat-avec-david-lisnard-mais-s-oppose-toujours-a-une-primaire-de-la-droite-et-du-centre_AD-202611241034.html"
+            }
+          ]
+        },
+        {
+          "label": "6. Public Sénat, 19 novembre 2026, 19 h 23 (Primaire : en incluant Eric Zemmour, David Lisnard cherche-t-il à « planter le processus » ou à en faire un « pré-premier tour » de la présidentielle ?). https://www.publicsenat.fr/actualites/politique/primaire-en-incluant-eric-zemmour-david-lisnard-cherche-t-il-a-planter-le-processus-ou-a-en-faire-un-pre-premier-tour-de-la-presidentielle",
+          "lead": "6. Public Sénat, 19 novembre 2026, 19 h 23 (Primaire : en incluant Eric Zemmour, David Lisnard cherche-t-il à « planter le processus » ou à en faire un « pré-premier tour » de la présidentielle ?)",
+          "links": [
+            {
+              "label": "https://www.publicsenat.fr/actualites/politique/primaire-en-incluant-eric-zemmour-david-lisnard-cherche-t-il-a-planter-le-processus-ou-a-en-faire-un-pre-premier-tour-de-la-presidentielle",
+              "url": "https://www.publicsenat.fr/actualites/politique/primaire-en-incluant-eric-zemmour-david-lisnard-cherche-t-il-a-planter-le-processus-ou-a-en-faire-un-pre-premier-tour-de-la-presidentielle"
+            }
+          ]
+        },
+        {
+          "label": "7. La Tribune Dimanche, Ludovic Vigogne, 29 novembre 2026, 7 h 30 (Présidentielle : les recettes d’un dîner très attendu entre Larcher, Attal, Lisnard, Philippe et Retailleau pour trouver une méthode de départage), début de l’article en accès libre. https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/60875448098656/presidentielle-les-recettes-d-un-diner-tres-attendu-entre-larcher-attal-lisnard-philippe-et-retailleau-pour-trouver-une-methode-de-departage",
+          "lead": "7. La Tribune Dimanche, Ludovic Vigogne, 29 novembre 2026, 7 h 30 (Présidentielle : les recettes d’un dîner très attendu entre Larcher, Attal, Lisnard, Philippe et Retailleau pour trouver une méthode de départage), début de l’article en accès libre",
+          "links": [
+            {
+              "label": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/60875448098656/presidentielle-les-recettes-d-un-diner-tres-attendu-entre-larcher-attal-lisnard-philippe-et-retailleau-pour-trouver-une-methode-de-departage",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/60875448098656/presidentielle-les-recettes-d-un-diner-tres-attendu-entre-larcher-attal-lisnard-philippe-et-retailleau-pour-trouver-une-methode-de-departage"
+            }
+          ]
+        },
+        {
+          "label": "8. BFMTV, direct du 29 novembre 2026, entrée de 19 h 11 (Éric Zemmour se plaint de ne pas être « invité » à la réunion des candidats de la droite et du centre), propos tenus sur franceinfo. https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+          "lead": "8. BFMTV, direct du 29 novembre 2026, entrée de 19 h 11 (Éric Zemmour se plaint de ne pas être « invité » à la réunion des candidats de la droite et du centre), propos tenus sur franceinfo",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+              "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_closing": "Cette analyse rapporte des déclarations publiques et des récits de presse tels que publiés par leurs auteurs. Les intentions prêtées aux candidats avant le dîner viennent des journaux cités, pas des candidats eux-mêmes. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction, pas des informations. Elle ne contient aucun sondage d’intentions de vote et ne soutient aucun candidat.",
+  "liens_internes": [
+    {
+      "href": "/analyses/zemmour-derniere-campagne-il-lui-manquerait-150-parrainages",
+      "label": "Zemmour promet sa dernière campagne, mais il lui manquerait encore au moins 150 parrainages"
+    }
+  ]
+}
