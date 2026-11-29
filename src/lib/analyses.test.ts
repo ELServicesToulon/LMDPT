@@ -8,6 +8,7 @@ import ecolesJournalisme from '../data/analyses/ecoles-journalisme-pluralite.jso
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import lisnardAbonnes from '../data/analyses/lisnard-abonnes-electeurs.json';
 import revolutionRevolte from '../data/analyses/on-a-vole-la-revolution-puis-la-revolte.json';
+import dinerLarcherDepartage from '../data/analyses/diner-larcher-qui-acceptera-la-regle-du-departage.json';
 import lePenSecretSources from '../data/analyses/le-pen-punir-les-medias-sans-toucher-au-secret-des-sources.json';
 import zemmourDerniereCampagne from '../data/analyses/zemmour-derniere-campagne-il-lui-manquerait-150-parrainages.json';
 import secondTour2Mai from '../data/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral.json';
@@ -68,6 +69,9 @@ describe('analyses', () => {
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).not.toContain('on-a-vole-la-revolution-puis-la-revolte');
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).toContain('lisnard-abonnes-electeurs');
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).toContain(
+      'diner-larcher-qui-acceptera-la-regle-du-departage',
+    );
+    expect(ANALYSIS_CATALOG.map((a) => a.slug)).toContain(
       'le-pen-punir-les-medias-sans-toucher-au-secret-des-sources',
     );
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).toContain(
@@ -114,51 +118,54 @@ describe('analyses', () => {
       'chronique-manusk-fiction-demission-macron',
     );
     expect(ANALYSIS_CATALOG[0]?.slug).toBe(
-      'le-pen-punir-les-medias-sans-toucher-au-secret-des-sources',
+      'diner-larcher-qui-acceptera-la-regle-du-departage',
     );
     expect(ANALYSIS_CATALOG[1]?.slug).toBe(
-      'zemmour-derniere-campagne-il-lui-manquerait-150-parrainages',
+      'le-pen-punir-les-medias-sans-toucher-au-secret-des-sources',
     );
     expect(ANALYSIS_CATALOG[2]?.slug).toBe(
+      'zemmour-derniere-campagne-il-lui-manquerait-150-parrainages',
+    );
+    expect(ANALYSIS_CATALOG[3]?.slug).toBe(
       'second-tour-2-mai-le-1er-mai-en-plein-silence-electoral',
     );
-    expect(ANALYSIS_CATALOG[3]?.slug).toBe('lisnard-reelu-les-maires-ont-vote-pas-encore-signe');
-    expect(ANALYSIS_CATALOG[4]?.slug).toBe('parrainages-les-maires-veulent-signer-en-secret');
-    expect(ANALYSIS_CATALOG[5]?.slug).toBe(
+    expect(ANALYSIS_CATALOG[4]?.slug).toBe('lisnard-reelu-les-maires-ont-vote-pas-encore-signe');
+    expect(ANALYSIS_CATALOG[5]?.slug).toBe('parrainages-les-maires-veulent-signer-en-secret');
+    expect(ANALYSIS_CATALOG[6]?.slug).toBe(
       'temps-de-parole-2027-quels-influenceurs-sont-vraiment-concernes',
     );
-    expect(ANALYSIS_CATALOG[6]?.slug).toBe('ruffin-parti-combien-de-gauches-reste-t-il');
-    expect(ANALYSIS_CATALOG[7]?.slug).toBe('voter-a-16-ans-une-loi-suffirait-elle');
-    expect(ANALYSIS_CATALOG[8]?.slug).toBe('toutes-les-niches-meme-la-votre');
-    expect(ANALYSIS_CATALOG[9]?.slug).toBe('3-7-milliards-quelles-associations');
-    expect(ANALYSIS_CATALOG[10]?.slug).toBe('10-ou-35-milliards-qui-compte-juste');
-    expect(ANALYSIS_CATALOG[11]?.slug).toBe('hausse-de-salaire-exoneree-qui-regle-la-note');
-    expect(ANALYSIS_CATALOG[12]?.slug).toBe('j-ai-commis-une-erreur-laquelle');
-    expect(ANALYSIS_CATALOG[13]?.slug).toBe('la-loi-qui-se-vote-a-bruxelles');
-    expect(ANALYSIS_CATALOG[14]?.slug).toBe('le-serment-du-perdant');
-    expect(ANALYSIS_CATALOG[15]?.slug).toBe('1962-la-porte-de-service');
-    expect(ANALYSIS_CATALOG[16]?.slug).toBe('800000-en-moins-500000-en-plus');
-    expect(ANALYSIS_CATALOG[17]?.slug).toBe('union-cherche-arbitre');
-    expect(ANALYSIS_CATALOG[18]?.slug).toBe('1502-contre-1700');
-    expect(ANALYSIS_CATALOG[19]?.slug).toBe('riner-face-aux-500');
-    expect(ANALYSIS_CATALOG[20]?.slug).toBe('ia-changer-campagne');
-    expect(ANALYSIS_CATALOG[21]?.slug).toBe('sel-et-poivre');
-    expect(ANALYSIS_CATALOG[22]?.slug).toBe('trois-pour-un-contre');
-    expect(ANALYSIS_CATALOG[23]?.slug).toBe('48-ou-500-lycees-bloques');
-    expect(ANALYSIS_CATALOG[24]?.slug).toBe('vie-chere-porsche-trabant');
-    expect(ANALYSIS_CATALOG[25]?.slug).toBe('779-retirez-halloween');
-    expect(ANALYSIS_CATALOG[26]?.slug).toBe('primaire-sans-la-gauche');
-    expect(ANALYSIS_CATALOG[27]?.slug).toBe('guerre-civile-le-mot-de-l-autre');
-    expect(ANALYSIS_CATALOG[28]?.slug).toBe('bataille-du-2-mai');
-    expect(ANALYSIS_CATALOG[29]?.slug).toBe('corse-senat-non');
-    expect(ANALYSIS_CATALOG[30]?.slug).toBe('chronique-manusk-fiction-demission-macron');
-    expect(ANALYSIS_CATALOG[31]?.slug).toBe('le-pen-union-nationale');
-    expect(ANALYSIS_CATALOG[32]?.slug).toBe('secu-115-contre-1');
-    expect(ANALYSIS_CATALOG[33]?.slug).toBe('debord-watts-frigo-sans-courant');
-    expect(ANALYSIS_CATALOG[34]?.slug).toBe('breve-ifop-post-primaire');
-    expect(ANALYSIS_CATALOG[35]?.slug).toBe('feuilleton-salle-attente-episode-1');
-    expect(ANALYSIS_CATALOG[36]?.slug).toBe('primaire-droite-qui-la-veut');
-    expect(ANALYSIS_CATALOG[37]?.slug).toBe('chronique-manusk-primaire-vent-arriere');
+    expect(ANALYSIS_CATALOG[7]?.slug).toBe('ruffin-parti-combien-de-gauches-reste-t-il');
+    expect(ANALYSIS_CATALOG[8]?.slug).toBe('voter-a-16-ans-une-loi-suffirait-elle');
+    expect(ANALYSIS_CATALOG[9]?.slug).toBe('toutes-les-niches-meme-la-votre');
+    expect(ANALYSIS_CATALOG[10]?.slug).toBe('3-7-milliards-quelles-associations');
+    expect(ANALYSIS_CATALOG[11]?.slug).toBe('10-ou-35-milliards-qui-compte-juste');
+    expect(ANALYSIS_CATALOG[12]?.slug).toBe('hausse-de-salaire-exoneree-qui-regle-la-note');
+    expect(ANALYSIS_CATALOG[13]?.slug).toBe('j-ai-commis-une-erreur-laquelle');
+    expect(ANALYSIS_CATALOG[14]?.slug).toBe('la-loi-qui-se-vote-a-bruxelles');
+    expect(ANALYSIS_CATALOG[15]?.slug).toBe('le-serment-du-perdant');
+    expect(ANALYSIS_CATALOG[16]?.slug).toBe('1962-la-porte-de-service');
+    expect(ANALYSIS_CATALOG[17]?.slug).toBe('800000-en-moins-500000-en-plus');
+    expect(ANALYSIS_CATALOG[18]?.slug).toBe('union-cherche-arbitre');
+    expect(ANALYSIS_CATALOG[19]?.slug).toBe('1502-contre-1700');
+    expect(ANALYSIS_CATALOG[20]?.slug).toBe('riner-face-aux-500');
+    expect(ANALYSIS_CATALOG[21]?.slug).toBe('ia-changer-campagne');
+    expect(ANALYSIS_CATALOG[22]?.slug).toBe('sel-et-poivre');
+    expect(ANALYSIS_CATALOG[23]?.slug).toBe('trois-pour-un-contre');
+    expect(ANALYSIS_CATALOG[24]?.slug).toBe('48-ou-500-lycees-bloques');
+    expect(ANALYSIS_CATALOG[25]?.slug).toBe('vie-chere-porsche-trabant');
+    expect(ANALYSIS_CATALOG[26]?.slug).toBe('779-retirez-halloween');
+    expect(ANALYSIS_CATALOG[27]?.slug).toBe('primaire-sans-la-gauche');
+    expect(ANALYSIS_CATALOG[28]?.slug).toBe('guerre-civile-le-mot-de-l-autre');
+    expect(ANALYSIS_CATALOG[29]?.slug).toBe('bataille-du-2-mai');
+    expect(ANALYSIS_CATALOG[30]?.slug).toBe('corse-senat-non');
+    expect(ANALYSIS_CATALOG[31]?.slug).toBe('chronique-manusk-fiction-demission-macron');
+    expect(ANALYSIS_CATALOG[32]?.slug).toBe('le-pen-union-nationale');
+    expect(ANALYSIS_CATALOG[33]?.slug).toBe('secu-115-contre-1');
+    expect(ANALYSIS_CATALOG[34]?.slug).toBe('debord-watts-frigo-sans-courant');
+    expect(ANALYSIS_CATALOG[35]?.slug).toBe('breve-ifop-post-primaire');
+    expect(ANALYSIS_CATALOG[36]?.slug).toBe('feuilleton-salle-attente-episode-1');
+    expect(ANALYSIS_CATALOG[37]?.slug).toBe('primaire-droite-qui-la-veut');
+    expect(ANALYSIS_CATALOG[38]?.slug).toBe('chronique-manusk-primaire-vent-arriere');
     expect(getAnalysis('freres-musulmans-strasbourg-a-vote')?.href).toBe(
       '/analyses/freres-musulmans-strasbourg-a-vote',
     );
@@ -168,6 +175,26 @@ describe('analyses', () => {
     );
     expect(getAnalysis('mouvement-lyceen-revendications-saucissonne')?.href).toBe(
       '/analyses/mouvement-lyceen-revendications-saucissonne',
+    );
+  });
+
+  it('enquête Dîner chez Larcher : qui acceptera la règle pour départager la droite et le centre ? du 30 novembre en une, sources, boîte DOE', () => {
+    expect(dinerLarcherDepartage.slug).toBe(
+      'diner-larcher-qui-acceptera-la-regle-du-departage',
+    );
+    expect(dinerLarcherDepartage.date).toBe('2026-11-30');
+    expect(dinerLarcherDepartage.title).toBe(
+      'Dîner chez Larcher : qui acceptera la règle pour départager la droite et le centre ?',
+    );
+    expect(dinerLarcherDepartage.author).toBe('La rédaction');
+    expect(dinerLarcherDepartage.tags).toContain('doe');
+    expect(dinerLarcherDepartage.description.length).toBeLessThanOrEqual(200);
+    expect(dinerLarcherDepartage.hues).toHaveLength(4);
+    expect(dinerLarcherDepartage.sources_groups[0]?.items).toHaveLength(8);
+    const doe = dinerLarcherDepartage.sections.find((section) => section.id === 'doe');
+    expect(doe?.kind).toBe('candidats');
+    expect(getAnalysis('diner-larcher-qui-acceptera-la-regle-du-departage')?.href).toBe(
+      '/analyses/diner-larcher-qui-acceptera-la-regle-du-departage',
     );
   });
 
@@ -611,7 +638,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/sel-et-poivre.jpg');
     expect(entry?.cover?.alt).toMatch(/un salière et une poivrière/);
     expect(getUneDuJour()?.slug).not.toBe('sel-et-poivre');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = selEtPoivre.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(17);
     const sourceBlob = JSON.stringify(selEtPoivre.sources_groups);
@@ -819,7 +846,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/trois-pour-un-contre.jpg');
     expect(entry?.cover?.alt).toMatch(/quatre chaises en bois vides/);
     expect(getUneDuJour()?.slug).not.toBe('trois-pour-un-contre');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = troisPourUnContre.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(21);
     const sourceBlob = JSON.stringify(troisPourUnContre.sources_groups);
@@ -1011,7 +1038,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/48-ou-500-lycees-bloques.jpg');
     expect(entry?.cover?.alt).toMatch(/portail de lycée en fer forgé/);
     expect(getUneDuJour()?.slug).not.toBe('48-ou-500-lycees-bloques');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = lyceesBloques.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(25);
     const sourceBlob = JSON.stringify(lyceesBloques.sources_groups);
@@ -1193,7 +1220,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/vie-chere-porsche-trabant.jpg');
     expect(entry?.cover?.alt).toMatch(/petite voiture ancienne bleu pâle/);
     expect(getUneDuJour()?.slug).not.toBe('vie-chere-porsche-trabant');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = vieCherePorscheTrabant.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(41);
     const sourceBlob = JSON.stringify(vieCherePorscheTrabant.sources_groups);
@@ -1366,7 +1393,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/779-retirez-halloween.jpg');
     expect(entry?.cover?.alt).toMatch(/carnet de comptage ouvert/);
     expect(getUneDuJour()?.slug).not.toBe('779-retirez-halloween');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = retirezHalloween.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(10);
     const sourceBlob = JSON.stringify(retirezHalloween.sources_groups);
@@ -1520,7 +1547,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/primaire-sans-la-gauche.jpg');
     expect(entry?.cover?.alt).toMatch(/longue table de réunion vide/);
     expect(getUneDuJour()?.slug).not.toBe('primaire-sans-la-gauche');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = primaireSansLaGauche.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(15);
     const sourceBlob = JSON.stringify(primaireSansLaGauche.sources_groups);
@@ -1691,7 +1718,7 @@ describe('analyses', () => {
     );
     expect(entry?.cover?.alt).toMatch(/place de village au petit matin/);
     expect(getUneDuJour()?.slug).not.toBe('guerre-civile-le-mot-de-l-autre');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = guerreCivileLeMotDeLAutre.sources_groups.reduce(
       (n, g) => n + g.items.length,
       0,
@@ -1850,7 +1877,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/bataille-du-2-mai.jpg');
     expect(entry?.cover?.alt).toMatch(/urne transparente vide/);
     expect(getUneDuJour()?.slug).not.toBe('bataille-du-2-mai');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = batailleDu2Mai.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(14);
     const sourceBlob = JSON.stringify(batailleDu2Mai.sources_groups);
@@ -2010,7 +2037,7 @@ describe('analyses', () => {
     expect(entry?.cover?.src).toBe('/illustrations/unes/analyses/corse-senat-non.jpg');
     expect(entry?.cover?.alt).toMatch(/pile d'enveloppes vierges ficelées/);
     expect(getUneDuJour()?.slug).not.toBe('corse-senat-non');
-    expect(getUneDuJour()?.date).toBe('2026-11-29');
+    expect(getUneDuJour()?.date).toBe('2026-11-30');
     const nSources = corseSenatNon.sources_groups.reduce((n, g) => n + g.items.length, 0);
     expect(nSources).toBe(15);
     const sourceBlob = JSON.stringify(corseSenatNon.sources_groups);

@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import dinerLarcherDepartage from '../data/analyses/diner-larcher-qui-acceptera-la-regle-du-departage.json';
 import lePenSecretSources from '../data/analyses/le-pen-punir-les-medias-sans-toucher-au-secret-des-sources.json';
 import zemmourDerniereCampagne from '../data/analyses/zemmour-derniere-campagne-il-lui-manquerait-150-parrainages.json';
 import secondTour2Mai from '../data/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral.json';
@@ -74,6 +75,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: dinerLarcherDepartage.slug,
+    title: dinerLarcherDepartage.title,
+    description: dinerLarcherDepartage.description,
+    date: dinerLarcherDepartage.date,
+    published: dinerLarcherDepartage.date,
+    updated: dinerLarcherDepartage.updated,
+    href: '/analyses/diner-larcher-qui-acceptera-la-regle-du-departage',
+    cover: uneCover(
+      'diner-larcher-qui-acceptera-la-regle-du-departage',
+      'Aquarelle d’un petit salon lambrissé aux moulures dorées, le soir : une table ronde nappée de blanc, dressée d’assiettes, de serviettes pliées et de verres à pied, entourée de quatre chaises tapissées vides ; au centre, un chandelier en laiton aux bougies allumées ; à gauche, un miroir ovale au cadre doré qui reflète les bougies ; à droite, une haute fenêtre aux rideaux verts ouvrant sur les arbres sombres d’un jardin sous un ciel bleu nuit.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: lePenSecretSources.slug,
     title: lePenSecretSources.title,
