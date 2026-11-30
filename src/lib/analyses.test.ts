@@ -185,19 +185,19 @@ describe('analyses', () => {
     );
   });
 
-  it('enquête Référendum sur l’Ukraine : Teddy Riner peut-il vraiment poser la question aux Français ? du 1er décembre en une, sources, boîte DOE', () => {
+  it('enquête Consulter les Français sur l’Ukraine : Teddy Riner peut-il vraiment poser la question ? du 1er décembre en une, sources, boîte DOE', () => {
     expect(referendumUkraineRiner.slug).toBe(
       'referendum-ukraine-riner-peut-il-poser-la-question',
     );
     expect(referendumUkraineRiner.date).toBe('2026-12-01');
     expect(referendumUkraineRiner.title).toBe(
-      'Référendum sur l’Ukraine : Teddy Riner peut-il vraiment poser la question aux Français ?',
+      'Consulter les Français sur l’Ukraine : Teddy Riner peut-il vraiment poser la question ?',
     );
     expect(referendumUkraineRiner.author).toBe('La rédaction');
     expect(referendumUkraineRiner.tags).toContain('doe');
     expect(referendumUkraineRiner.description.length).toBeLessThanOrEqual(200);
     expect(referendumUkraineRiner.hues).toHaveLength(5);
-    expect(referendumUkraineRiner.sources_groups[0]?.items).toHaveLength(6);
+    expect(referendumUkraineRiner.sources_groups[0]?.items).toHaveLength(7);
     const doe = referendumUkraineRiner.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');
     expect(getAnalysis('referendum-ukraine-riner-peut-il-poser-la-question')?.href).toBe(
