@@ -1,0 +1,410 @@
+{
+  "slug": "diner-larcher-un-echec-quatre-recits",
+  "title": "Dîner chez Larcher : un seul échec, quatre récits",
+  "eyebrow": "Enquête et analyse · Présidentielle 2027",
+  "type_label": "Enquête et analyse",
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "kicker": "Enquête et analyse · La rédaction · 2 décembre 2026",
+  "author": "La rédaction",
+  "author_role": "Rédaction LMDPT",
+  "chapo": "Lundi soir au Sénat, Gérard Larcher n’a pas réussi à faire adopter une règle commune par Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard. Depuis, chacun raconte le dîner à sa façon : Philippe dit avoir accepté des débats, Lisnard réclame toujours une primaire, Retailleau renvoie les deux dos à dos. Pendant ce temps, à gauche, les Écologistes signent un accord avec LFI.",
+  "description": "Après le dîner chez Gérard Larcher, Philippe, Lisnard et Retailleau livrent chacun leur version de l’échec. Ce qui bloque, ce qui est établi, et comment la gauche s’unit autrement.",
+  "disclaimer": "Cette analyse rapporte des déclarations publiques et des récits de presse tels que publiés par leurs auteurs. Les éléments tirés d’un article payant du Parisien, dont seul le début a été lu, et les propos d’entourages sont signalés comme tels. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction, pas des informations. Elle cite un seul sondage d’intentions de vote (Cluster17 pour Politico, notice n° 10404 de la Commission des sondages), avec sa méthode et ses marges d’erreur, et ne soutient aucun candidat.",
+  "tags": [
+    "lmdpt",
+    "analyse",
+    "presidentielle-2027",
+    "larcher",
+    "primaire",
+    "droite",
+    "centre",
+    "doe"
+  ],
+  "x_hook": "Lundi soir au Sénat, Gérard Larcher n’a pas réussi à faire adopter une règle commune par Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard. Depuis, chacun raconte le dîner à sa façon : Philippe dit avoir accepté des débats, Lisnard réclame toujours une primaire, Retailleau renvoie les deux dos à dos. Pendant ce temps, à gauche, les Écologistes signent un accord avec LFI.",
+  "hues": [
+    {
+      "slug": "primaire",
+      "label": "Une primaire d’abord",
+      "color": "#3d5a8a",
+      "rationale": "Lisnard (« une grande primaire ouverte ») ; Retailleau (« soit pour une primaire, soit au moins pour des débats ») ; Attal selon TF1 Info."
+    },
+    {
+      "slug": "debats",
+      "label": "Des débats sans vote prévu",
+      "color": "#b5762a",
+      "rationale": "Philippe (« J’ai donné mon accord pour participer à ces débats ») ; Retailleau en repli."
+    },
+    {
+      "slug": "accord",
+      "label": "Un accord avant le premier tour",
+      "color": "#4a7a52",
+      "rationale": "Tondelier (« coalition gouvernementale, programmatique et législative ») ; Mélenchon (« une très bonne nouvelle »)."
+    },
+    {
+      "slug": "contre-accord",
+      "label": "Contre l’accord ou chacun son projet",
+      "color": "#8a2a2a",
+      "rationale": "Glucksmann (« compromission », selon Le Parisien) ; Roussel (reste candidat)."
+    },
+    {
+      "slug": "pas-de-position",
+      "label": "Pas de position publique trouvée au 01/12",
+      "color": "#5a6570",
+      "rationale": "Le Pen, Zemmour : rien trouvé de daté dans nos sources."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "prose",
+      "id": "hote",
+      "title": "Le récit de l’hôte : « les divergences demeurent »",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lundi 30 novembre au soir, au Sénat, Gérard Larcher a réuni à dîner les quatre candidats de la droite et du centre : Édouard Philippe (Horizons), Gabriel Attal (Renaissance), Bruno Retailleau (Les Républicains) et David Lisnard (Nouvelle Énergie). Le but : trouver une règle pour qu’un seul d’entre eux reste en course ([franceinfo](https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html)). Le repas a duré moins de deux heures, selon Le Parisien ([Le Parisien](https://www.leparisien.fr/politique/ca-a-bien-agace-larcher-ni-primaire-ni-debats-entre-les-candidats-de-la-droite-et-du-centre-01-12-2026-GP54INSDJ5DPNLVM63ZL2L5F2I.php)), avec deux tours de table, l’un sur une primaire, l’autre sur des débats, selon TF1 Info ([TF1 Info](https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html))."
+        },
+        {
+          "type": "p",
+          "text": "C’est l’hôte qui a annoncé l’échec, sur X, dans la soirée. Il décrit une « ambiance d’échanges francs », formule diplomatique qui, en langage politique, annonce rarement un accord, puis l’écrit sans détour : « À ce stade, les divergences entre les participants, tant sur la méthode de départage que sur la faisabilité de débats préalables, demeurent » ([Gérard Larcher sur X](https://x.com/gerard_larcher/status/2127529256796516443)). Autrement dit, les quatre ne sont d’accord ni sur la façon de choisir, ni même sur l’idée de débattre avant de choisir."
+        },
+        {
+          "type": "p",
+          "text": "Gérard Larcher ajoute son avertissement : « plus d’un candidat au premier tour de l’élection présidentielle nous priverait inévitablement d’un second tour ». Son raisonnement : si plusieurs candidats du même camp se partagent les voix, aucun n’arrive dans les deux premiers. « Inévitablement » est sa conviction, pas un résultat connu d’avance. Il se dit « disponible pour une prochaine rencontre » ([Gérard Larcher sur X](https://x.com/gerard_larcher/status/2127529256796516443)), mais aucun nouveau rendez-vous n’est prévu, selon franceinfo ([franceinfo](https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "philippe",
+      "title": "Le récit d’Édouard Philippe : « J’ai donné mon accord » aux débats",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Selon son entourage, cité par le service politique de France Télévisions, Édouard Philippe a accepté le principe d’un débat à quatre proposé par Gérard Larcher, et c’est David Lisnard qui s’y est opposé en demandant un vote à l’issue de ce débat ([franceinfo](https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html)). Dès mardi matin, Nathalie Loiseau, porte-parole de sa campagne ([BFMTV (direct)](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html)), dénonçait sur X « le refus de David Lisnard de débattre avec les 3 autres candidats » ([Nathalie Loiseau sur X](https://x.com/NathalieLoiseau/status/2127659169356616182))."
+        },
+        {
+          "type": "p",
+          "text": "Mardi après-midi, le candidat a donné lui-même sa version, « puisque certains donnent leur version du dîner ». Il redit qu’il est opposé à une primaire mais prêt à « discuter d’un système de départage », à trois conditions : refuser « toute compromission avec l’extrême droite », construire « un projet pour la France et une majorité », et « l’engagement de chacun à respecter le résultat du départage et à soutenir le candidat qui sera désigné ». Sur le dîner : Gérard Larcher a proposé des débats « sans qu’il soit à ce stade question des modalités d’un éventuel départage », et « J’ai donné mon accord pour participer à ces débats » ([Édouard Philippe sur X](https://x.com/EPhilippe_LH/status/2127795015183118536)). Des débats, donc, mais sans dire à l’avance comment ils départageraient qui que ce soit."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "lisnard",
+      "title": "Le récit de David Lisnard : une primaire, sinon rien",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "David Lisnard a été le seul candidat à réagir dès la nuit du dîner, selon TF1 Info ([TF1 Info](https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html)). Sa version tient en une phrase : « Je plaide depuis des mois pour une grande primaire ouverte. Elle est toujours refusée par un des candidats. » Il ne le nomme pas, mais le seul des quatre opposé à une primaire est Édouard Philippe, selon le résumé de TF1 Info ([TF1 Info](https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html)). Il ajoute : « Aucun autre système de départage démocratique n’a été proposé », et prévient qu’il n’acceptera « ni arrangement ni connivence avec ceux qui ont mené notre pays à l’échec ». Conclusion : « Soucieux de ne pas perdre de temps, je me concentre sur ma démarche » ([David Lisnard sur X](https://x.com/davidlisnard/status/2127542212552753419)). En clair, il poursuit sa campagne seul."
+        },
+        {
+          "type": "p",
+          "text": "Sur les débats, TF1 Info résume sa position : il accepte la primaire, mais ne veut pas débattre avec ses rivaux si un vote ne les départage pas ensuite ([TF1 Info](https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html)). Pour lui, un débat sans vote ne choisit personne ; pour Édouard Philippe, un vote de type primaire divise. Chacun a une règle, et c’est la sienne (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "retailleau",
+      "title": "Le récit de Bruno Retailleau : les deux autres ont dit non",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bruno Retailleau, lui, renvoie Édouard Philippe et David Lisnard dos à dos. Mardi, selon BFMTV, il y avait deux options : une primaire, « mais Édouard Philippe n’en veut pas », et une série de débats, « mais David Lisnard n’en voulait pas ». Il prévient : « Si on n’est pas capables d’aller au premier tour avec un seul candidat, on sera éliminés ». Mais il ajoute : « Je ne m’avoue pas vaincu » ([BFMTV (direct)](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html))."
+        },
+        {
+          "type": "p",
+          "text": "Mardi matin, devant Public Sénat, il parlait d’« un dîner qui n’a débouché sur rien du tout » et rappelait avoir plaidé « soit pour une primaire, soit au moins pour des débats ». Sa question aux autres : « On cherche à déployer un tapis rouge à Marine Le Pen et Jean-Luc Mélenchon ? » ([Public Sénat](https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard))."
+        },
+        {
+          "type": "p",
+          "text": "Et Gabriel Attal ? Nous n’avons trouvé aucune réaction publique de sa part sur le dîner au 1er décembre au soir. TF1 Info le range, avec Bruno Retailleau, parmi les partisans d’une primaire et d’un débat ([TF1 Info](https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html)). Agnès Pannier-Runacher, coresponsable de son programme, a assuré sur franceinfo que « Rien n’est acté » et qu’« il faut absolument se réunir » ([BFMTV (direct)](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html)). Le candidat, lui, a donné rendez-vous mercredi à 9 h 30 pour présenter son projet ([Gabriel Attal sur X](https://x.com/GabrielAttal/status/2127826232460931246))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "coulisses",
+      "title": "Ce que racontent les coulisses",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le Parisien apporte un autre éclairage, à lire avec prudence car il repose sur des sources non nommées et sur un article dont nous n’avons lu que le début. Selon le journal, chacun a campé sur ses positions, et Édouard Philippe était en désaccord sur les limites de la primaire, de Zemmour à Attal, et sur le refus prêté à David Lisnard de soutenir le gagnant s’il n’était pas lui. Toujours selon Le Parisien, qui cite l’entourage d’un invité, Gérard Larcher s’en est agacé et a appelé chacun à ses responsabilités ([Le Parisien](https://www.leparisien.fr/politique/ca-a-bien-agace-larcher-ni-primaire-ni-debats-entre-les-candidats-de-la-droite-et-du-centre-01-12-2026-GP54INSDJ5DPNLVM63ZL2L5F2I.php)). David Lisnard ne s’est pas exprimé sur ce point dans les sources que nous avons lues."
+        },
+        {
+          "type": "p",
+          "text": "Ce détail éclaire la troisième condition d’Édouard Philippe, s’engager à soutenir le candidat désigné ([Édouard Philippe sur X](https://x.com/EPhilippe_LH/status/2127795015183118536)). Mais deux versions coexistent : pour le camp Philippe, le blocage vient du refus de débattre de David Lisnard ([Nathalie Loiseau sur X](https://x.com/NathalieLoiseau/status/2127659169356616182)) ; pour David Lisnard, il vient du refus de la primaire ([David Lisnard sur X](https://x.com/davidlisnard/status/2127542212552753419)). Les faits établis sont plus minces que les récits : il n’y a ni règle commune, ni calendrier, ni nouvelle date (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "sondage",
+      "title": "Ce que dit le seul sondage récent, et ce qu’il ne dit pas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chacun peut y chercher des arguments. Un sondage Cluster17 pour Politico, réalisé en ligne du 24 au 26 novembre auprès de 1 534 personnes inscrites sur les listes électorales (méthode des quotas), a posé plusieurs fois la question « Si le 1er tour de l’élection présidentielle avait lieu dimanche prochain, pour quelle candidature voteriez-vous ? », avec des listes de candidats différentes. Dans l’hypothèse à 16 candidats, où les quatre convives du dîner sont en lice, David Lisnard obtient 10 %, Édouard Philippe 8 %, Bruno Retailleau 5 % et Gabriel Attal 2,5 %. Dans une hypothèse où Édouard Philippe est le seul des quatre en lice, il obtient 15,5 % ; dans une autre où c’est David Lisnard, celui-ci obtient 18 % ([Commission des sondages (notice n° 10404)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Attention aux raccourcis : ce sont deux hypothèses différentes, pas un face-à-face. Selon la notice, la marge d’erreur va de 1,3 à 2,5 points pour des scores compris entre 5 et 20 %, selon l’hypothèse ([Commission des sondages (notice n° 10404)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf)). L’écart entre David Lisnard et Édouard Philippe, 2 points dans l’hypothèse à 16 candidats et 2,5 points entre les deux hypothèses de candidat unique, reste donc du même ordre que cette incertitude. Un sondage est une photographie à un moment donné, pas une prédiction. Toute personne peut consulter la notice complète sur le site de la Commission des sondages ([Commission des sondages (notice n° 10404)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "autre-bloc",
+      "title": "Encadré · L’autre bloc : à gauche, l’union par un accord",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le même soir, l’union s’est faite autrement à gauche. Au JT de France 2, Marine Tondelier, candidate des Écologistes, a annoncé un accord avec La France insoumise : « Nous sommes tombés d’accord sur une coalition gouvernementale, programmatique et législative pour l’élection présidentielle ». Traduction : les Écologistes soutiendraient Jean-Luc Mélenchon, pourraient entrer dans son gouvernement s’il gagne, et s’entendraient avec LFI sur les candidatures aux législatives. « Nous ferons campagne de toutes nos forces pour que Jean-Luc Mélenchon gagne », a-t-elle dit ([RFI](https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi))."
+        },
+        {
+          "type": "p",
+          "text": "Rien n’est encore fait : les adhérents écologistes doivent voter entre le 10 et le 13 décembre. L’accord, de 13 pages, prévoit que 95 circonscriptions soient attribuées aux Écologistes aux prochaines élections législatives ([RFI](https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi), [BFMTV (direct)](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html)). Jean-Luc Mélenchon y voit « une très bonne nouvelle pour notre pays et notre peuple » ([RFI](https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi)). Raphaël Glucksmann, sur LCI, parle d’une « compromission » ([Le Parisien](https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-faillite-morale-le-projet-daccord-entre-lfi-et-les-ecologistes-critique-par-yannick-jadot-et-raphael-glucksmann-01-12-2026-KC3UWUGI2ZAJHH2OXINZBPZFDE.php)). Fabien Roussel, lui, reste candidat : « Je souhaite que le projet que je porte soit présenté aux Français » ([BFMTV (direct)](https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html))."
+        },
+        {
+          "type": "p",
+          "text": "Deux méthodes, donc. À gauche, des appareils qui négocient un accord puis le font voter par leurs adhérents, sans primaire ni débat entre candidats. À droite et au centre, quatre candidats qui cherchent encore la règle du jeu (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "suite",
+      "title": "Ce qu’il faut surveiller",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trois signaux diront si le dîner était une fin ou une pause. Gérard Larcher fixera-t-il une deuxième rencontre, lui qui s’y dit prêt ([Gérard Larcher sur X](https://x.com/gerard_larcher/status/2127529256796516443)) ? David Lisnard acceptera-t-il un débat sans vote, ou Édouard Philippe une forme de vote ? Et chacun s’engagera-t-il, noir sur blanc, à soutenir celui qui sera choisi ? À ce jour, aucun des quatre n’a annoncé qu’il se retirerait."
+        }
+      ]
+    },
+    {
+      "kind": "candidats",
+      "id": "doe",
+      "title": "Boîte DOE : un seul candidat par camp au premier tour, et comment le choisir ?",
+      "intro": "Lecture analytique et non exhaustive de positions datées sur une seule question : faut-il un seul candidat par camp au premier tour, et comment le désigner ? Seules figurent des positions que nous avons pu vérifier dans une déclaration publique ou dans un récit de presse daté. Ce n’est ni un soutien à un candidat, ni un jugement sur le fond. « Pas de position publique trouvée au 01/12 » signifie que nous n’avons rien trouvé de daté sur ce point, pas qu’il n’existe aucune position.",
+      "table": {
+        "caption": "Désigner un candidat unique : positions datées des candidats",
+        "headers": [
+          "Personnalité / courant",
+          "Lecture",
+          "Position",
+          "Sources"
+        ],
+        "rows": [
+          [
+            "Philippe / Horizons",
+            "Des débats oui, une primaire non",
+            "Candidat. Le 1er décembre sur X : opposé à une primaire, il dit avoir donné son accord à des débats et pose trois conditions, dont « l’engagement de chacun à respecter le résultat du départage et à soutenir le candidat qui sera désigné ».",
+            "[3]"
+          ],
+          [
+            "Lisnard / Nouvelle Énergie",
+            "Une primaire ouverte, pas de débat sans vote",
+            "Candidat. Sur X, dans la nuit du 30 novembre au 1er décembre : « Je plaide depuis des mois pour une grande primaire ouverte » ; « je me concentre sur ma démarche ». Selon TF1 Info, il refuse un débat qui ne serait pas suivi d’un vote.",
+            "[2][8]"
+          ],
+          [
+            "Retailleau / LR",
+            "Une primaire, ou au moins des débats",
+            "Candidat. Le 1er décembre : il a plaidé « soit pour une primaire, soit au moins pour des débats » ; « Je ne m’avoue pas vaincu ».",
+            "[7][6]"
+          ],
+          [
+            "Attal / Renaissance",
+            "Primaire et débat, selon TF1 Info",
+            "Candidat. Aucune réaction publique trouvée sur le dîner au 1er décembre. Selon TF1 Info, favorable à une primaire et à un débat. Son équipe : « Rien n’est acté ».",
+            "[8][6]"
+          ],
+          [
+            "Tondelier / Les Écologistes",
+            "Un accord avant le premier tour",
+            "Candidate jusqu’au vote des adhérents (10 au 13 décembre). Annonce une « coalition gouvernementale, programmatique et législative » derrière Jean-Luc Mélenchon.",
+            "[10]"
+          ],
+          [
+            "Mélenchon / LFI",
+            "Un accord avant le premier tour",
+            "Candidat. Salue « une très bonne nouvelle pour notre pays et notre peuple ».",
+            "[10]"
+          ],
+          [
+            "Glucksmann / PS-Place publique",
+            "Contre cet accord",
+            "Candidat. Sur LCI, selon Le Parisien : une « compromission ».",
+            "[11]"
+          ],
+          [
+            "Roussel / PCF",
+            "Rester candidat",
+            "Candidat. « Je souhaite que le projet que je porte soit présenté aux Français ».",
+            "[6]"
+          ],
+          [
+            "Le Pen / RN",
+            "Pas de position publique trouvée au 01/12",
+            "Candidate. Aucune déclaration datée trouvée dans nos sources sur le dîner ou sur l’accord à gauche au 1er décembre.",
+            "Aucune source"
+          ],
+          [
+            "Zemmour / Reconquête",
+            "Pas de position publique trouvée au 01/12",
+            "Candidat. Aucune déclaration datée trouvée dans nos sources sur l’issue du dîner au 1er décembre.",
+            "Aucune source"
+          ]
+        ]
+      },
+      "note": "Badge des courants, lu au regard de la thèse (chacun défend la règle qui lui convient, et faute de règle commune, la droite et le centre restent divisés quand la gauche passe par un accord d’appareils) : Une primaire d’abord (Lisnard ; Retailleau ; Attal selon TF1 Info). Des débats sans vote prévu (Philippe ; Retailleau en repli). Un accord avant le premier tour (Tondelier, Mélenchon). Contre l’accord ou chacun son projet (Glucksmann, Roussel). Pas de position publique trouvée au 01/12 (Le Pen, Zemmour)."
+    }
+  ],
+  "sources_intro": "Documents cités dans l’article.",
+  "sources_groups": [
+    {
+      "title": "Sources",
+      "items": [
+        {
+          "label": "1. Gérard Larcher sur X, 30 novembre 2026, 23 h 24 (heure de Paris), message publié à l’issue du dîner. https://x.com/gerard_larcher/status/2127529256796516443",
+          "lead": "1. Gérard Larcher sur X, 30 novembre 2026, 23 h 24 (heure de Paris), message publié à l’issue du dîner",
+          "links": [
+            {
+              "label": "https://x.com/gerard_larcher/status/2127529256796516443",
+              "url": "https://x.com/gerard_larcher/status/2127529256796516443"
+            }
+          ]
+        },
+        {
+          "label": "2. David Lisnard sur X, 1er décembre 2026, 0 h 16 (heure de Paris). https://x.com/davidlisnard/status/2127542212552753419",
+          "lead": "2. David Lisnard sur X, 1er décembre 2026, 0 h 16 (heure de Paris)",
+          "links": [
+            {
+              "label": "https://x.com/davidlisnard/status/2127542212552753419",
+              "url": "https://x.com/davidlisnard/status/2127542212552753419"
+            }
+          ]
+        },
+        {
+          "label": "3. Édouard Philippe sur X, 1er décembre 2026, 17 h 00 (heure de Paris). https://x.com/EPhilippe_LH/status/2127795015183118536",
+          "lead": "3. Édouard Philippe sur X, 1er décembre 2026, 17 h 00 (heure de Paris)",
+          "links": [
+            {
+              "label": "https://x.com/EPhilippe_LH/status/2127795015183118536",
+              "url": "https://x.com/EPhilippe_LH/status/2127795015183118536"
+            }
+          ]
+        },
+        {
+          "label": "4. Nathalie Loiseau, porte-parole de la campagne d’Édouard Philippe, sur X, 1er décembre 2026, 8 h 00 (heure de Paris). https://x.com/NathalieLoiseau/status/2127659169356616182",
+          "lead": "4. Nathalie Loiseau, porte-parole de la campagne d’Édouard Philippe, sur X, 1er décembre 2026, 8 h 00 (heure de Paris)",
+          "links": [
+            {
+              "label": "https://x.com/NathalieLoiseau/status/2127659169356616182",
+              "url": "https://x.com/NathalieLoiseau/status/2127659169356616182"
+            }
+          ]
+        },
+        {
+          "label": "5. franceinfo, Daïc Audouit avec Martin Baumer, 1er décembre 2026, 5 h 47, mis à jour à 17 h 44 (« A ce stade, les divergences demeurent » : Gérard Larcher dresse un constat d’échec après le dîner organisé entre les candidats du centre et de la droite à la présidentielle). https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+          "lead": "5. franceinfo, Daïc Audouit avec Martin Baumer, 1er décembre 2026, 5 h 47, mis à jour à 17 h 44 (« A ce stade, les divergences demeurent » : Gérard Larcher dresse un constat d’échec après le dîner organisé entre les candidats du centre et de la droite à la présidentielle)",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+              "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html"
+            }
+          ]
+        },
+        {
+          "label": "6. BFMTV, direct politique du 1er décembre 2026 (ouvert à 6 h 39), entrées de 9 h 51, 10 h 26, 11 h 08, 16 h 31 et 18 h 56. https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+          "lead": "6. BFMTV, direct politique du 1er décembre 2026 (ouvert à 6 h 39), entrées de 9 h 51, 10 h 26, 11 h 08, 16 h 31 et 18 h 56",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+              "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html"
+            }
+          ]
+        },
+        {
+          "label": "7. Public Sénat, François Vignal, 1er décembre 2026, 12 h 34, mis à jour à 14 h 02 (« Malheureusement, c’est un dîner qui n’a débouché sur rien du tout » : Bruno Retailleau met en garde). https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard",
+          "lead": "7. Public Sénat, François Vignal, 1er décembre 2026, 12 h 34, mis à jour à 14 h 02 (« Malheureusement, c’est un dîner qui n’a débouché sur rien du tout » : Bruno Retailleau met en garde)",
+          "links": [
+            {
+              "label": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard",
+              "url": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+            }
+          ]
+        },
+        {
+          "label": "8. TF1 Info, J.F. avec le service politique de TF1-LCI, 1er décembre 2026, 12 h 12 (« Les divergences demeurent » : Attal, Philippe, Retailleau et Lisnard toujours loin d’une candidature unique). https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html",
+          "lead": "8. TF1 Info, J.F. avec le service politique de TF1-LCI, 1er décembre 2026, 12 h 12 (« Les divergences demeurent » : Attal, Philippe, Retailleau et Lisnard toujours loin d’une candidature unique)",
+          "links": [
+            {
+              "label": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html",
+              "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-droite-centre-les-divergences-demeurent-attal-philippe-retailleau-et-lisnard-toujours-loin-d-une-candidature-unique-a-l-issue-de-leur-diner-avec-larcher-2479201.html"
+            }
+          ]
+        },
+        {
+          "label": "9. Le Parisien, Thomas Soulié, Marc Préel et Alexandre Sulzer, 1er décembre 2026, 0 h 57, modifié à 7 h 44 (« Ça a bien agacé Larcher » : ni primaire, ni débats entre les candidats de la droite et du centre), article réservé aux abonnés : seul le début en accès libre a été lu. https://www.leparisien.fr/politique/ca-a-bien-agace-larcher-ni-primaire-ni-debats-entre-les-candidats-de-la-droite-et-du-centre-01-12-2026-GP54INSDJ5DPNLVM63ZL2L5F2I.php",
+          "lead": "9. Le Parisien, Thomas Soulié, Marc Préel et Alexandre Sulzer, 1er décembre 2026, 0 h 57, modifié à 7 h 44 (« Ça a bien agacé Larcher » : ni primaire, ni débats entre les candidats de la droite et du centre), article réservé aux abonnés : seul le début en accès libre a été lu",
+          "links": [
+            {
+              "label": "https://www.leparisien.fr/politique/ca-a-bien-agace-larcher-ni-primaire-ni-debats-entre-les-candidats-de-la-droite-et-du-centre-01-12-2026-GP54INSDJ5DPNLVM63ZL2L5F2I.php",
+              "url": "https://www.leparisien.fr/politique/ca-a-bien-agace-larcher-ni-primaire-ni-debats-entre-les-candidats-de-la-droite-et-du-centre-01-12-2026-GP54INSDJ5DPNLVM63ZL2L5F2I.php"
+            }
+          ]
+        },
+        {
+          "label": "10. RFI, Marie Lecoq, 1er décembre 2026, 1 h 15, modifié à 17 h 12 (Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI). https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi",
+          "lead": "10. RFI, Marie Lecoq, 1er décembre 2026, 1 h 15, modifié à 17 h 12 (Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI)",
+          "links": [
+            {
+              "label": "https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi",
+              "url": "https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi"
+            }
+          ]
+        },
+        {
+          "label": "11. Le Parisien, 1er décembre 2026, 17 h 07 (Présidentielle 2027 : « Une faillite morale », le projet d’accord entre LFI et Les Écologistes critiqué par Yannick Jadot et Raphaël Glucksmann). https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-faillite-morale-le-projet-daccord-entre-lfi-et-les-ecologistes-critique-par-yannick-jadot-et-raphael-glucksmann-01-12-2026-KC3UWUGI2ZAJHH2OXINZBPZFDE.php",
+          "lead": "11. Le Parisien, 1er décembre 2026, 17 h 07 (Présidentielle 2027 : « Une faillite morale », le projet d’accord entre LFI et Les Écologistes critiqué par Yannick Jadot et Raphaël Glucksmann)",
+          "links": [
+            {
+              "label": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-faillite-morale-le-projet-daccord-entre-lfi-et-les-ecologistes-critique-par-yannick-jadot-et-raphael-glucksmann-01-12-2026-KC3UWUGI2ZAJHH2OXINZBPZFDE.php",
+              "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-faillite-morale-le-projet-daccord-entre-lfi-et-les-ecologistes-critique-par-yannick-jadot-et-raphael-glucksmann-01-12-2026-KC3UWUGI2ZAJHH2OXINZBPZFDE.php"
+            }
+          ]
+        },
+        {
+          "label": "12. Commission des sondages, notice n° 10404 : sondage Cluster17 pour Politico, intentions de vote à l’élection présidentielle de 2027, terrain du 24 au 26 novembre 2026, questionnaire auto-administré en ligne, 1 534 personnes inscrites sur les listes électorales issues d’un échantillon de 1 640 personnes représentatives, méthode des quotas, redressement sociodémographique et politique, marges d’erreur publiées dans la notice. https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "lead": "12. Commission des sondages, notice n° 10404 : sondage Cluster17 pour Politico, intentions de vote à l’élection présidentielle de 2027, terrain du 24 au 26 novembre 2026, questionnaire auto-administré en ligne, 1 534 personnes inscrites sur les listes électorales issues d’un échantillon de 1 640 personnes représentatives, méthode des quotas, redressement sociodémographique et politique, marges d’erreur publiées dans la notice",
+          "links": [
+            {
+              "label": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+              "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+            }
+          ]
+        },
+        {
+          "label": "13. Gabriel Attal sur X, 1er décembre 2026, 19 h 04 (heure de Paris). https://x.com/GabrielAttal/status/2127826232460931246",
+          "lead": "13. Gabriel Attal sur X, 1er décembre 2026, 19 h 04 (heure de Paris)",
+          "links": [
+            {
+              "label": "https://x.com/GabrielAttal/status/2127826232460931246",
+              "url": "https://x.com/GabrielAttal/status/2127826232460931246"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_closing": "Cette analyse rapporte des déclarations publiques et des récits de presse tels que publiés par leurs auteurs. Les éléments tirés d’un article payant du Parisien, dont seul le début a été lu, et les propos d’entourages sont signalés comme tels. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction, pas des informations. Elle cite un seul sondage d’intentions de vote (Cluster17 pour Politico, notice n° 10404 de la Commission des sondages), avec sa méthode et ses marges d’erreur, et ne soutient aucun candidat.",
+  "liens_internes": [
+    {
+      "href": "/analyses/diner-larcher-qui-acceptera-la-regle-du-departage",
+      "label": "Avant le dîner : qui acceptera la règle du départage ?"
+    }
+  ]
+}

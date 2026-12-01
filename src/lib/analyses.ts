@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import dinerLarcherEchecRecits from '../data/analyses/diner-larcher-un-echec-quatre-recits.json';
 import dinerLarcherDepartage from '../data/analyses/diner-larcher-qui-acceptera-la-regle-du-departage.json';
 import lePenSecretSources from '../data/analyses/le-pen-punir-les-medias-sans-toucher-au-secret-des-sources.json';
 import zemmourDerniereCampagne from '../data/analyses/zemmour-derniere-campagne-il-lui-manquerait-150-parrainages.json';
@@ -75,6 +76,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: dinerLarcherEchecRecits.slug,
+    title: dinerLarcherEchecRecits.title,
+    description: dinerLarcherEchecRecits.description,
+    date: dinerLarcherEchecRecits.date,
+    published: dinerLarcherEchecRecits.date,
+    updated: dinerLarcherEchecRecits.updated,
+    href: '/analyses/diner-larcher-un-echec-quatre-recits',
+    cover: uneCover(
+      'diner-larcher-un-echec-quatre-recits',
+      'Aquarelle d’un petit salon lambrissé aux moulures dorées, la nuit : une table ronde nappée de blanc, avec des assiettes, des serviettes repliées et des verres à pied à moitié remplis, deux bougeoirs en laiton aux bougies allumées ; autour, cinq chaises tapissées vides, légèrement écartées de la table ; au fond, une haute fenêtre à petits carreaux encadrée de rideaux verts, ouvrant sur les arbres sombres d’un jardin sous un ciel bleu nuit.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: dinerLarcherDepartage.slug,
     title: dinerLarcherDepartage.title,
