@@ -1,0 +1,359 @@
+{
+  "slug": "lisnard-de-8-a-15-ce-que-mesure-le-sondage-ifop",
+  "title": "Lisnard, de 8 à 15 en deux semaines : ce que mesure vraiment le sondage Ifop",
+  "eyebrow": "Enquête et analyse · Présidentielle 2027",
+  "type_label": "Enquête et analyse",
+  "date": "2026-12-03",
+  "updated": "2026-12-03",
+  "kicker": "Enquête et analyse · La rédaction · 3 décembre 2026",
+  "author": "La rédaction",
+  "author_role": "Rédaction LMDPT",
+  "chapo": "Dans le baromètre Ifop-Fiducial publié mardi, David Lisnard passe de 8 à 15 % des intentions de vote en deux semaines, un écart bien plus large que la marge d’erreur. Seul candidat de la droite et du centre, il devancerait Jean-Luc Mélenchon de 2 points, ce qui, cette fois, reste dans la marge. Ce que ce sondage mesure, ce qu’il ne mesure pas, et pourquoi, faute de règle pour départager la droite, les sondages risquent de devenir la règle.",
+  "description": "Dans le baromètre Ifop-Fiducial, David Lisnard progresse nettement en deux semaines. Ce que mesure vraiment ce sondage, sa marge d’erreur, et ce qu’il ne dit pas.",
+  "disclaimer": "Cette analyse rapporte des résultats de sondages, des déclarations publiques et des récits de presse tels que publiés par leurs auteurs. Les éléments tirés d’un article payant du Figaro, dont seul le début a été lu, sont signalés comme tels. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction, pas des informations. Elle cite la vague 8 du baromètre Ifop-Fiducial (notice n° 10405 de la Commission des sondages), l’enquête Ifop-Fiducial du 13 au 16 novembre que l’institut donne en rappel (notice n° 10384) et un sondage Cluster17 pour Politico (notice n° 10404), avec leur méthode et leurs marges d’erreur, ne fait aucun pronostic et ne soutient aucun candidat.",
+  "tags": [
+    "lmdpt",
+    "analyse",
+    "presidentielle-2027",
+    "sondage",
+    "lisnard",
+    "droite",
+    "centre",
+    "doe"
+  ],
+  "x_hook": "Dans le baromètre Ifop-Fiducial publié mardi, David Lisnard passe de 8 à 15 % des intentions de vote en deux semaines, un écart bien plus large que la marge d’erreur. Seul candidat de la droite et du centre, il devancerait Jean-Luc Mélenchon de 2 points, ce qui, cette fois, reste dans la marge. Ce que ce sondage mesure, ce qu’il ne mesure pas, et pourquoi, faute de règle pour départager la droite, les sondages risquent de devenir la règle.",
+  "hues": [
+    {
+      "slug": "primaire",
+      "label": "Une primaire d’abord",
+      "color": "#3d5a8a",
+      "rationale": "Lisnard (« une grande primaire ouverte ») ; Retailleau (« soit pour une primaire, soit au moins pour des débats »)."
+    },
+    {
+      "slug": "departage",
+      "label": "Un départage sans primaire",
+      "color": "#b5762a",
+      "rationale": "Philippe (« opposé au principe d’une primaire », « disposé à discuter d’un système de départage des candidatures »)."
+    },
+    {
+      "slug": "avant-noel",
+      "label": "Une règle avant Noël",
+      "color": "#4a7a52",
+      "rationale": "Attal (« on a jusqu’à Noël pour décider d’un mode de départage »)."
+    },
+    {
+      "slug": "mieux-place",
+      "label": "Le mieux placé début janvier",
+      "color": "#8a2a2a",
+      "rationale": "Morançais, soutien de Philippe (« c’est à celui qui sera le mieux placé d’y aller », « d’une primaire ou d’une étude d’opinion »)."
+    },
+    {
+      "slug": "pas-de-position",
+      "label": "Pas de position publique trouvée au 02/12",
+      "color": "#5a6570",
+      "rationale": "Le Pen, Zemmour : rien trouvé de daté dans nos sources."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "prose",
+      "id": "chiffres",
+      "title": "Ce que dit le sondage",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mardi 1er décembre au soir, Le Figaro, LCI et Sud Radio ont publié la huitième « vague » de leur baromètre Ifop-Fiducial sur la présidentielle ([Le Figaro](https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201)). Une vague, c’est une nouvelle édition d’un même sondage, refaite avec la même méthode pour suivre l’évolution. Celle-ci a été réalisée en ligne du 27 au 30 novembre auprès de 1 694 personnes inscrites sur les listes électorales, extraites d’un échantillon de 1 820 personnes représentatif des Français de 18 ans et plus. Méthode des quotas : l’échantillon est construit pour ressembler à la population par sexe, âge et profession, après répartition par région et taille de commune ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "La question posée est celle de tous les sondages d’intentions de vote : « Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ? ». Une intention de vote n’est donc pas un vote : c’est une réponse donnée un jour précis à une élection imaginaire, calculée sans ceux qui ne savent pas, s’abstiendraient ou voteraient blanc ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Dans l’hypothèse la plus large, dite « offre élargie », où seize noms sont proposés, Marine Le Pen obtient 34 %, Jean-Luc Mélenchon 17 %, David Lisnard 15 %, Édouard Philippe et Raphaël Glucksmann 8 % chacun. Deux semaines plus tôt, dans une enquête Ifop-Fiducial réalisée du 13 au 16 novembre, que l’institut donne lui-même en point de comparaison, la même question donnait 8 % au maire de Cannes. Dans une autre hypothèse, où les quatre candidats de la droite et du centre (Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard) sont en lice, il passe de 7 % fin octobre à 9 % mi-novembre, puis à 15 % ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "comparer",
+      "title": "De 8 à 15 : une comparaison presque à l’identique",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Avant de comparer deux chiffres, il faut vérifier qu’ils mesurent la même chose. Ici, c’est presque le cas : même institut, même mode de recueil (un questionnaire rempli en ligne), même question, même méthode des quotas, et mêmes « redressements », c’est-à-dire les corrections qui rapprochent l’échantillon de la population réelle (données de l’Insee) et des votes passés (présidentielle 2022, européennes et législatives 2024), selon les deux notices déposées à la Commission des sondages ([Commission des sondages (notice n° 10384)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf), [Commission des sondages (notice n° 10405)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Deux détails changent. En novembre, l’enquête, menée auprès de 1 690 inscrits, était réalisée pour TF1-LCI, et non LCI, avec Le Figaro et Sud Radio ([Commission des sondages (notice n° 10384)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf), [Commission des sondages (notice n° 10405)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf)). Et la liste n’est pas tout à fait la même : François Ruffin, crédité de 2 % en novembre, n’y figure plus, Le Figaro évoquant son retrait ([Le Figaro](https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201)), tandis que Karim Bouamrane a été ajouté, sans score chiffré ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf)). Le départ d’un candidat qui pesait 2 % ne peut pas, à lui seul, expliquer un gain de 7 points (analyse LMDPT). Le chiffre d’octobre appelle plus de prudence : cette enquête était réalisée pour LCI seule, auprès de 1 501 inscrits ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "marge",
+      "title": "La marge d’erreur, ou pourquoi 7 points ne pèsent pas comme 2",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Un sondage interroge un échantillon, pas tout le monde. La marge d’erreur dit de combien le chiffre mesuré peut s’écarter de la réalité, avec 95 chances sur 100 de tomber juste. Elle dépend du nombre de répondants et du score lui-même. Dans l’offre élargie, les résultats portent sur 1 089 inscrits certains d’aller voter ayant exprimé un choix. Pour cet effectif (ligne des 1 100 personnes du tableau de la notice), la marge est de 1,3 point pour un score de 5 %, de 1,8 point pour un score de 10 % et de 2,4 points pour un score de 20 %. La notice ne publie pas de valeur pour 8 % ni pour 15 % ([Commission des sondages (notice n° 10405)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf)). En novembre, les résultats portaient sur 1 078 personnes, avec le même tableau ([Commission des sondages (notice n° 10384)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Faisons le calcul le plus défavorable. En novembre, 8 % plus la marge la plus large qui l’encadre (1,8 point) donne au plus 9,8 %. En décembre, 15 % moins la marge la plus large qui l’encadre (2,4 points) donne au moins 12,6 %. Les deux fourchettes ne se touchent pas : la progression de David Lisnard dépasse nettement l’incertitude du sondage. À l’inverse, le recul d’Édouard Philippe, de 10 % à 8 %, reste dans la marge : 1,8 point de chaque côté suffit à faire se chevaucher les deux fourchettes ([Commission des sondages (notice n° 10405)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf), [Commission des sondages (notice n° 10384)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf), [Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Pour respecter la loi du 19 juillet 1977 sur les sondages : sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, réalisé en ligne du 27 au 30 novembre 2026 auprès de 1 694 personnes inscrites sur les listes électorales (méthode des quotas), question et marges d’erreur ci-dessus ; toute personne peut consulter la notice complète, n° 10405, sur le site de la Commission des sondages ([Commission des sondages (notice n° 10405)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "seul",
+      "title": "Seul candidat de la droite : devant Mélenchon, mais dans la marge",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le sondage teste aussi des hypothèses, c’est-à-dire des « et si » : et si un seul candidat de la droite et du centre se présentait ? Ce n’est pas la situation réelle, les quatre restent en lice. Si David Lisnard était le seul, il obtiendrait 22 %, derrière Marine Le Pen (34 %) et devant Jean-Luc Mélenchon (20 %) et Raphaël Glucksmann (14 %). Dans la même hypothèse, testée du 2 au 4 novembre pour Sud Radio avec une liste un peu différente (Marine Tondelier y figurait), il était à 14 % ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf)). Si c’était Édouard Philippe, il obtiendrait 19 %, derrière Marine Le Pen (36 %) et Jean-Luc Mélenchon (20 %) ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "C’est ici qu’il faut ralentir. Ces résultats portent sur 1 030 personnes (hypothèse Lisnard) et 1 036 personnes (hypothèse Philippe). Pour la ligne la plus proche du tableau, 1 000 personnes, la notice donne une marge de 2,5 points pour un score de 20 % ([Commission des sondages (notice n° 10405)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf)). L’écart entre David Lisnard et Jean-Luc Mélenchon (2 points), comme celui entre Jean-Luc Mélenchon et Édouard Philippe (1 point), est plus petit que cette marge. Le sondage ne permet donc pas de dire lequel serait devant l’autre. Le JDD titre sur un Lisnard « qualifié pour le second tour face à Le Pen si ses rivaux se retirent » ([Le JDD](https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227)) : c’est vrai du chiffre, pas encore de la mesure."
+        },
+        {
+          "type": "p",
+          "text": "Au second tour, l’Ifop a testé pour la première fois un duel entre Marine Le Pen et David Lisnard, selon le JDD ([Le JDD](https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227)), et le document de l’institut ne donne aucune vague antérieure pour ce duel : 53 % pour elle, 47 % pour lui. C’est le duel le plus serré des six testés, devant Édouard Philippe (43 %), Raphaël Glucksmann (41 %), Gabriel Attal (40 %), Bruno Retailleau (39 %) et Jean-Luc Mélenchon (32 %) ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf)). La notice fixe la marge de ce duel à « ± 3,3 points », sur 911 personnes ([Commission des sondages (notice n° 10405)](https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf)) : la fourchette de Marine Le Pen va de 49,7 % à 56,3 %, celle de David Lisnard de 43,7 % à 50,3 %. Elle est devant, mais les deux fourchettes se chevauchent de peu."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "limites",
+      "title": "Ce que le sondage ne dit pas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Il ne dit pas que les électeurs sont fixés. Parmi ceux qui choisissent David Lisnard dans l’hypothèse à quatre candidats, 46 % se disent sûrs de leur choix et 54 % disent pouvoir encore changer d’avis. C’est 85 % de choix sûrs pour Marine Le Pen, 78 % pour Jean-Luc Mélenchon et 47 % pour Édouard Philippe ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Il ne dit pas d’où viennent ces nouveaux électeurs. En deux semaines, dans l’offre élargie, Édouard Philippe perd 2 points, Gabriel Attal 1,5, Bruno Retailleau 1 et Teddy Riner 2,5, quand Marine Le Pen en gagne 2 ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf)). Additionner ces baisses et conclure qu’elles sont passées chez David Lisnard serait une déduction, pas une mesure : le document publié ne montre pas les déplacements de voix d’une vague à l’autre (analyse LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "Il ne dit pas pourquoi. Le Figaro, l’un des commanditaires, avance son explication : entre « les recompositions à gauche » et « l’impasse des négociations à droite et au centre pour organiser un départage, voire de simples débats », David Lisnard « tire le mieux son épingle du jeu » ([Le Figaro](https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201)). C’est la lecture du journal, pas une question posée aux sondés. Et il ne prédit rien : l’Ifop rappelle que ses résultats reflètent « un état de l’opinion à l’instant de sa réalisation et non pas une prédiction » ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Un autre institut confirme-t-il ? Un sondage Cluster17 pour Politico, réalisé en ligne du 24 au 26 novembre auprès de 1 534 inscrits (méthode des quotas), à la question « Si le 1er tour de l’élection présidentielle avait lieu dimanche prochain, pour quelle candidature voteriez-vous ? », donnait David Lisnard à 10 % et Édouard Philippe à 8 % dans son hypothèse à 16 candidats, avec une marge de 1,8 point pour un score de 10 % (notice n° 10404, consultable sur le site de la Commission des sondages) ([Commission des sondages (notice n° 10404)](https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf)). Deux instituts, deux méthodes, deux listes : on ne fait pas la moyenne. Les deux placent David Lisnard devant Édouard Philippe dans leur hypothèse la plus large, nettement chez Ifop, dans la marge chez Cluster17 (analyse LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "Les marchés, eux, n’ont pas attendu la marge d’erreur. Mercredi, selon l’AFP citée par 20 Minutes, le taux d’emprunt de la France à dix ans a reculé de 0,11 point, à 4,59 %. Célia Levy, directrice des gestions obligataires chez Delubac, y voit l’effet d’« une probabilité non négligeable d’un deuxième tour Le Pen/Lisnard », alors « que le second tour Le Pen/Mélenchon était le scénario de base des marchés » ([20 Minutes (direct, avec AFP)](https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique)). Un sondage peut donc déplacer de l’argent avant d’avoir déplacé un seul bulletin."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "regle",
+      "title": "Encadré · Faute de règle, le sondage comme arbitre ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ce sondage tombe au lendemain du dîner chez Gérard Larcher, qui n’a produit aucune règle pour désigner un candidat unique de la droite et du centre. Édouard Philippe reste « opposé au principe d’une primaire », mais se dit « tout à fait disposé à discuter d’un système de départage des candidatures » ([20 Minutes (direct, avec AFP)](https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique)). David Lisnard plaide toujours pour « une grande primaire ouverte » ([David Lisnard sur X](https://x.com/davidlisnard/status/2127542212552753419)). Bruno Retailleau dit avoir défendu « soit pour une primaire, soit au moins pour des débats » ([Public Sénat](https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard)). Gabriel Attal fixe une échéance : « Je crois qu’on a jusqu’à Noël pour décider d’un mode de départage » ([20 Minutes (direct, avec AFP)](https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique))."
+        },
+        {
+          "type": "p",
+          "text": "Dans le camp d’Édouard Philippe, une voix propose déjà une autre règle. Christelle Morançais, vice-présidente d’Horizons, écrit qu’elle soutient son candidat, mais que « début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul. Tous les autres devront se retirer, le soutenir ou se faire oublier ». Quant à la méthode : « Qu’il sorte d’une primaire ou d’une étude d’opinion importe peu » ([Christelle Morançais sur X](https://x.com/C_MORANCAIS/status/2127997438963167505), [20 Minutes (direct, avec AFP)](https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique)). Si personne ne s’accorde sur une règle, le classement dans les sondages risque de devenir la règle par défaut. D’où l’intérêt de les lire avec leur marge (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "suite",
+      "title": "Ce qu’il faut surveiller",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Une vague ne fait pas une marée. Trois signaux diront si la percée tient. La prochaine vague du baromètre confirmera-t-elle les 15 %, avec une liste de candidats enfin stable ? La part d’électeurs de David Lisnard sûrs de leur choix, 46 % aujourd’hui ([Ifop-Fiducial (vague 8)](https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf)), va-t-elle monter ? Et la droite et le centre trouveront-ils une règle de départage avant Noël, comme le souhaite Gabriel Attal ([20 Minutes (direct, avec AFP)](https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique)), ou laisseront-ils les sondages trancher à leur place ?"
+        }
+      ]
+    },
+    {
+      "kind": "candidats",
+      "id": "doe",
+      "title": "Boîte DOE : comment désigner un candidat unique de la droite et du centre ?",
+      "intro": "Lecture analytique et non exhaustive de positions datées sur une seule question : comment choisir un candidat unique de la droite et du centre (primaire, débats, autre départage, sondages) ? Seules figurent des positions que nous avons pu vérifier dans une déclaration publique ou dans un récit de presse daté. Ce n’est ni un soutien à un candidat, ni un jugement sur le fond. « Pas de position publique trouvée au 02/12 » signifie que nous n’avons rien trouvé de daté sur ce point, pas qu’il n’existe aucune position.",
+      "table": {
+        "caption": "Désigner un candidat unique : positions datées",
+        "headers": [
+          "Personnalité / courant",
+          "Lecture",
+          "Position",
+          "Sources"
+        ],
+        "rows": [
+          [
+            "Lisnard / Nouvelle Énergie",
+            "Une primaire ouverte",
+            "Candidat. Sur X, dans la nuit du 30 novembre au 1er décembre : « Je plaide depuis des mois pour une grande primaire ouverte ».",
+            "[9]"
+          ],
+          [
+            "Retailleau / LR",
+            "Une primaire, ou au moins des débats",
+            "Candidat. Le 1er décembre, devant Public Sénat : il a plaidé « soit pour une primaire, soit au moins pour des débats ».",
+            "[10]"
+          ],
+          [
+            "Philippe / Horizons",
+            "Un départage, mais pas de primaire",
+            "Candidat. Selon 20 Minutes : « opposé au principe d’une primaire », mais « tout à fait disposé à discuter d’un système de départage des candidatures ».",
+            "[6]"
+          ],
+          [
+            "Attal / Renaissance",
+            "Une règle avant Noël",
+            "Candidat. Le 2 décembre, selon 20 Minutes : « Je crois qu’on a jusqu’à Noël pour décider d’un mode de départage ».",
+            "[6]"
+          ],
+          [
+            "Morançais / Horizons (soutien de Philippe)",
+            "Le mieux placé début janvier",
+            "Pas candidate. Sur X, le 2 décembre : « début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul », peu importe qu’il « sorte d’une primaire ou d’une étude d’opinion ».",
+            "[7][6]"
+          ],
+          [
+            "Le Pen / RN",
+            "Pas de position publique trouvée au 02/12",
+            "Candidate. Aucune déclaration datée trouvée dans nos sources sur la méthode de départage à droite et au centre au 2 décembre.",
+            "Aucune source"
+          ],
+          [
+            "Zemmour / Reconquête",
+            "Pas de position publique trouvée au 02/12",
+            "Candidat. Aucune déclaration datée trouvée dans nos sources sur la méthode de départage à droite et au centre au 2 décembre.",
+            "Aucune source"
+          ]
+        ]
+      },
+      "note": "Badge des courants, lu au regard de la thèse (faute de règle commune pour départager la droite et le centre, le classement dans les sondages pèse comme un arbitre de fait, d’où l’importance de les lire avec leur marge) : Une primaire d’abord (Lisnard ; Retailleau). Un départage sans primaire (Philippe). Une règle avant Noël (Attal). Le mieux placé début janvier (Morançais, soutien de Philippe). Pas de position publique trouvée au 02/12 (Le Pen, Zemmour)."
+    }
+  ],
+  "sources_intro": "Documents cités dans l’article.",
+  "sources_groups": [
+    {
+      "title": "Sources",
+      "items": [
+        {
+          "label": "1. Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, Baromètre de l’élection présidentielle, vague 8 (étude n° 122961), décembre 2026 : résultats publiés (PDF, 24 pages), terrain en ligne du 27 au 30 novembre 2026, 1 694 personnes inscrites sur les listes électorales extraites d’un échantillon de 1 820 personnes, avec les rappels des vagues précédentes. https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+          "lead": "1. Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, Baromètre de l’élection présidentielle, vague 8 (étude n° 122961), décembre 2026 : résultats publiés (PDF, 24 pages), terrain en ligne du 27 au 30 novembre 2026, 1 694 personnes inscrites sur les listes électorales extraites d’un échantillon de 1 820 personnes, avec les rappels des vagues précédentes",
+          "links": [
+            {
+              "label": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+              "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf"
+            }
+          ]
+        },
+        {
+          "label": "2. Commission des sondages, notice n° 10405 : sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (étude n° 122961), intentions de vote à l’élection présidentielle, questionnaire auto-administré en ligne du 27 au 30 novembre 2026, 1 694 inscrits sur 1 820 personnes, méthode des quotas, redressement sociodémographique et politique, marges d’erreur et effectifs par hypothèse. https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "lead": "2. Commission des sondages, notice n° 10405 : sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (étude n° 122961), intentions de vote à l’élection présidentielle, questionnaire auto-administré en ligne du 27 au 30 novembre 2026, 1 694 inscrits sur 1 820 personnes, méthode des quotas, redressement sociodémographique et politique, marges d’erreur et effectifs par hypothèse",
+          "links": [
+            {
+              "label": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+              "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+            }
+          ]
+        },
+        {
+          "label": "3. Commission des sondages, notice n° 10384 : sondage Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (étude n° 122919), intentions de vote à l’élection présidentielle, questionnaire auto-administré en ligne du 13 au 16 novembre 2026, 1 690 inscrits sur 1 823 personnes, méthode des quotas. https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+          "lead": "3. Commission des sondages, notice n° 10384 : sondage Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (étude n° 122919), intentions de vote à l’élection présidentielle, questionnaire auto-administré en ligne du 13 au 16 novembre 2026, 1 690 inscrits sur 1 823 personnes, méthode des quotas",
+          "links": [
+            {
+              "label": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+              "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf"
+            }
+          ]
+        },
+        {
+          "label": "4. Le Figaro, John Timsit et le service Infographie, 1er décembre 2026, 18 h 59, modifié le 2 décembre à 14 h 36 (Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro), article réservé aux abonnés : seul le début en accès libre a été lu. https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
+          "lead": "4. Le Figaro, John Timsit et le service Infographie, 1er décembre 2026, 18 h 59, modifié le 2 décembre à 14 h 36 (Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro), article réservé aux abonnés : seul le début en accès libre a été lu",
+          "links": [
+            {
+              "label": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
+              "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201"
+            }
+          ]
+        },
+        {
+          "label": "5. Le JDD, 1er décembre 2026, 20 h 45, modifié à 20 h 51 (Sondage : Lisnard qualifié pour le second tour face à Le Pen si ses rivaux se retirent). https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+          "lead": "5. Le JDD, 1er décembre 2026, 20 h 45, modifié à 20 h 51 (Sondage : Lisnard qualifié pour le second tour face à Le Pen si ses rivaux se retirent)",
+          "links": [
+            {
+              "label": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+              "url": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227"
+            }
+          ]
+        },
+        {
+          "label": "6. 20 Minutes, direct présidentielle 2027 du 2 décembre 2026 (Frédéric Brenon, Hélène Ménal, avec AFP), ouvert à 6 h 33, mis à jour à 18 h 48 : entrées sur Édouard Philippe, Gabriel Attal (11 h 30), Christelle Morançais et le taux d’emprunt de la France (AFP, 18 h 48). https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique",
+          "lead": "6. 20 Minutes, direct présidentielle 2027 du 2 décembre 2026 (Frédéric Brenon, Hélène Ménal, avec AFP), ouvert à 6 h 33, mis à jour à 18 h 48 : entrées sur Édouard Philippe, Gabriel Attal (11 h 30), Christelle Morançais et le taux d’emprunt de la France (AFP, 18 h 48)",
+          "links": [
+            {
+              "label": "https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique",
+              "url": "https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique"
+            }
+          ]
+        },
+        {
+          "label": "7. Christelle Morançais, vice-présidente d’Horizons et présidente de la région Pays de la Loire, sur X, 2 décembre 2026, 6 h 25 (heure de Paris) ; texte intégral reproduit par 20 Minutes. https://x.com/C_MORANCAIS/status/2127997438963167505",
+          "lead": "7. Christelle Morançais, vice-présidente d’Horizons et présidente de la région Pays de la Loire, sur X, 2 décembre 2026, 6 h 25 (heure de Paris) ; texte intégral reproduit par 20 Minutes",
+          "links": [
+            {
+              "label": "https://x.com/C_MORANCAIS/status/2127997438963167505",
+              "url": "https://x.com/C_MORANCAIS/status/2127997438963167505"
+            }
+          ]
+        },
+        {
+          "label": "8. Commission des sondages, notice n° 10404 : sondage Cluster17 pour Politico, intentions de vote à l’élection présidentielle de 2027, terrain du 24 au 26 novembre 2026, questionnaire auto-administré en ligne, 1 534 personnes inscrites sur les listes électorales issues d’un échantillon de 1 640 personnes représentatives, méthode des quotas, redressement sociodémographique et politique, marges d’erreur publiées dans la notice. https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "lead": "8. Commission des sondages, notice n° 10404 : sondage Cluster17 pour Politico, intentions de vote à l’élection présidentielle de 2027, terrain du 24 au 26 novembre 2026, questionnaire auto-administré en ligne, 1 534 personnes inscrites sur les listes électorales issues d’un échantillon de 1 640 personnes représentatives, méthode des quotas, redressement sociodémographique et politique, marges d’erreur publiées dans la notice",
+          "links": [
+            {
+              "label": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+              "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+            }
+          ]
+        },
+        {
+          "label": "9. David Lisnard sur X, 1er décembre 2026, 0 h 16 (heure de Paris). https://x.com/davidlisnard/status/2127542212552753419",
+          "lead": "9. David Lisnard sur X, 1er décembre 2026, 0 h 16 (heure de Paris)",
+          "links": [
+            {
+              "label": "https://x.com/davidlisnard/status/2127542212552753419",
+              "url": "https://x.com/davidlisnard/status/2127542212552753419"
+            }
+          ]
+        },
+        {
+          "label": "10. Public Sénat, François Vignal, 1er décembre 2026, 12 h 34, mis à jour à 14 h 02 (« Malheureusement, c’est un dîner qui n’a débouché sur rien du tout » : Bruno Retailleau met en garde). https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard",
+          "lead": "10. Public Sénat, François Vignal, 1er décembre 2026, 12 h 34, mis à jour à 14 h 02 (« Malheureusement, c’est un dîner qui n’a débouché sur rien du tout » : Bruno Retailleau met en garde)",
+          "links": [
+            {
+              "label": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard",
+              "url": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_closing": "Cette analyse rapporte des résultats de sondages, des déclarations publiques et des récits de presse tels que publiés par leurs auteurs. Les éléments tirés d’un article payant du Figaro, dont seul le début a été lu, sont signalés comme tels. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction, pas des informations. Elle cite la vague 8 du baromètre Ifop-Fiducial (notice n° 10405 de la Commission des sondages), l’enquête Ifop-Fiducial du 13 au 16 novembre que l’institut donne en rappel (notice n° 10384) et un sondage Cluster17 pour Politico (notice n° 10404), avec leur méthode et leurs marges d’erreur, ne fait aucun pronostic et ne soutient aucun candidat.",
+  "liens_internes": [
+    {
+      "href": "/analyses/diner-larcher-un-echec-quatre-recits",
+      "label": "Dîner chez Larcher : un seul échec, quatre récits"
+    }
+  ]
+}
