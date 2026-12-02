@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import lisnardIfopHuitQuinze from '../data/analyses/lisnard-de-8-a-15-ce-que-mesure-le-sondage-ifop.json';
 import dinerLarcherEchecRecits from '../data/analyses/diner-larcher-un-echec-quatre-recits.json';
 import referendumUkraineRiner from '../data/analyses/referendum-ukraine-riner-peut-il-poser-la-question.json';
 import dinerLarcherDepartage from '../data/analyses/diner-larcher-qui-acceptera-la-regle-du-departage.json';
@@ -77,6 +78,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: lisnardIfopHuitQuinze.slug,
+    title: lisnardIfopHuitQuinze.title,
+    description: lisnardIfopHuitQuinze.description,
+    date: lisnardIfopHuitQuinze.date,
+    published: lisnardIfopHuitQuinze.date,
+    updated: lisnardIfopHuitQuinze.updated,
+    href: '/analyses/lisnard-de-8-a-15-ce-que-mesure-le-sondage-ifop',
+    cover: uneCover(
+      'lisnard-de-8-a-15-ce-que-mesure-le-sondage-ifop',
+      'Aquarelle d’un toit de tuiles rondes ocre et brique d’une vieille maison du Midi, au premier plan, surmonté d’une girouette en fer forgé en forme de flèche, sans lettres, pointée vers la droite ; derrière, une rangée de cyprès sur une colline de garrigue et une mince ligne de mer bleu-gris ; le ciel est partagé entre de lourds nuages gris à gauche et une trouée de lumière dorée à droite.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: dinerLarcherEchecRecits.slug,
     title: dinerLarcherEchecRecits.title,
