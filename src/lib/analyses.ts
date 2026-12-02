@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import referendumUkraineRiner from '../data/analyses/referendum-ukraine-riner-peut-il-poser-la-question.json';
 import dinerLarcherDepartage from '../data/analyses/diner-larcher-qui-acceptera-la-regle-du-departage.json';
 import lePenSecretSources from '../data/analyses/le-pen-punir-les-medias-sans-toucher-au-secret-des-sources.json';
 import zemmourDerniereCampagne from '../data/analyses/zemmour-derniere-campagne-il-lui-manquerait-150-parrainages.json';
@@ -75,6 +76,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: referendumUkraineRiner.slug,
+    title: referendumUkraineRiner.title,
+    description: referendumUkraineRiner.description,
+    date: referendumUkraineRiner.date,
+    published: referendumUkraineRiner.date,
+    updated: referendumUkraineRiner.updated,
+    href: '/analyses/referendum-ukraine-riner-peut-il-poser-la-question',
+    cover: uneCover(
+      'referendum-ukraine-riner-peut-il-poser-la-question',
+      'Aquarelle d’une salle de mairie vide en hiver : sur une longue table couverte d’un tapis vert, une urne électorale transparente vide au couvercle en bois et, à côté, un épais livre relié fermé à couverture bleu ardoise ; derrière, des boiseries claires et une haute fenêtre à petits carreaux ouvrant sur des arbres nus sous un ciel gris pâle.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: dinerLarcherDepartage.slug,
     title: dinerLarcherDepartage.title,
