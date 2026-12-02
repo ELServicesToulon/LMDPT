@@ -466,7 +466,7 @@ describe('cartesClinDoeil', () => {
     expect(cartes.semaine?.title).toBe('Ce qui a bougé cette semaine');
     expect(cartes.semaine?.uneTitle).toBe(suivante!.cardTitle ?? suivante!.title);
     expect(cartes.semaine?.uneTitle).toBe(
-      'Dîner chez Larcher : qui acceptera la règle pour départager la droite et le centre ?',
+      'Consulter les Français sur l’Ukraine : Teddy Riner peut-il vraiment poser la question ?',
     );
     expect(cartes.semaine?.uneTitle).not.toMatch(/\d+\s*%/);
     expect(cartes.semaine?.href).toBe(suivante!.href);
