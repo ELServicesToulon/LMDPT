@@ -88,6 +88,7 @@ const keywords = [
     </p>
     <PoliticalHueBadges hues={data.hues} showMeta />
     <p class="lead">{data.chapo}</p>
+    <p class="meta" set:html={renderAnalysisInline('Mise à jour le 02/12 : le dîner a eu lieu lundi soir et n’a débouché sur aucune règle commune ([Dîner chez Larcher : un seul échec, quatre récits](/analyses/diner-larcher-un-echec-quatre-recits)).')} />
     <blockquote class="disclaimer-box">{data.disclaimer}</blockquote>
     <p class="meta">{DOE_FR}.</p>
   </section>
