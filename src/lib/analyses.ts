@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import supprimerRegionsPromesses from '../data/analyses/supprimer-les-regions-ce-que-promettent-vraiment-les-candidats.json';
 import lisnardIfopHuitQuinze from '../data/analyses/lisnard-de-8-a-15-ce-que-mesure-le-sondage-ifop.json';
 import dinerLarcherEchecRecits from '../data/analyses/diner-larcher-un-echec-quatre-recits.json';
 import referendumUkraineRiner from '../data/analyses/referendum-ukraine-riner-peut-il-poser-la-question.json';
@@ -78,6 +79,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: supprimerRegionsPromesses.slug,
+    title: supprimerRegionsPromesses.title,
+    description: supprimerRegionsPromesses.description,
+    date: supprimerRegionsPromesses.date,
+    published: supprimerRegionsPromesses.date,
+    updated: supprimerRegionsPromesses.updated,
+    href: '/analyses/supprimer-les-regions-ce-que-promettent-vraiment-les-candidats',
+    cover: uneCover(
+      'supprimer-les-regions-ce-que-promettent-vraiment-les-candidats',
+      'Aquarelle d’une campagne vue en surplomb, en patchwork de parcelles jaune paille, vertes, brunes et d’un champ de lavande séparées par des haies ; une voie ferrée la traverse en diagonale, avec un petit train régional blanc et gris ; au loin, un village aux toits de tuiles autour d’un clocher pointu, sur fond de collines bleutées ; au premier plan, en bas à droite, une paire de ciseaux en métal ouverte est posée sur le bord de la feuille, parmi des taches de peinture rouge brique.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: lisnardIfopHuitQuinze.slug,
     title: lisnardIfopHuitQuinze.title,
