@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
 import supprimerRegionsPromesses from '../data/analyses/supprimer-les-regions-ce-que-promettent-vraiment-les-candidats.json';
 import lisnardIfopHuitQuinze from '../data/analyses/lisnard-de-8-a-15-ce-que-mesure-le-sondage-ifop.json';
 import dinerLarcherEchecRecits from '../data/analyses/diner-larcher-un-echec-quatre-recits.json';
@@ -79,6 +80,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: iaFonctionnairesChiffres.slug,
+    title: iaFonctionnairesChiffres.title,
+    description: iaFonctionnairesChiffres.description,
+    date: iaFonctionnairesChiffres.date,
+    published: iaFonctionnairesChiffres.date,
+    updated: iaFonctionnairesChiffres.updated,
+    href: '/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats',
+    cover: uneCover(
+      'ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats',
+      'Aquarelle d’un bureau d’administration vide en fin de journée : sur un vieux bureau en bois, de hautes piles de dossiers ficelés, un tampon encreur ancien et une tasse de café ; au centre, un ordinateur portable ouvert dont l’écran bleu est traversé de filaments de lumière, vers lequel s’envolent quelques feuilles blanches ; au premier plan, une chaise de bureau vide, tournée vers le bureau ; par une haute fenêtre à petits carreaux, la façade en pierre claire d’un bâtiment ancien sous un ciel du soir.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: supprimerRegionsPromesses.slug,
     title: supprimerRegionsPromesses.title,

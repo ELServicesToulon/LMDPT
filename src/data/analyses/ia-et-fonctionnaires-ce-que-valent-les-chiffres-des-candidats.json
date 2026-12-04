@@ -1,0 +1,396 @@
+{
+  "slug": "ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats",
+  "title": "Moins de fonctionnaires grâce à l’IA : ce que valent les chiffres de Retailleau, Philippe et Attal",
+  "eyebrow": "Enquête et analyse · Présidentielle 2027",
+  "type_label": "Enquête et analyse",
+  "date": "2026-12-05",
+  "updated": "2026-12-05",
+  "kicker": "Enquête et analyse · La rédaction · 5 décembre 2026",
+  "author": "La rédaction",
+  "author_role": "Rédaction LMDPT",
+  "chapo": "Au débat sur l’intelligence artificielle organisé vendredi par BFMTV, Bruno Retailleau a jugé possible de supprimer jusqu’à 150 000 postes de fonctionnaires grâce à l’IA ; Édouard Philippe en annonce 250 000, Gabriel Attal 100 000, l’IA en appui. Personne ne parle de licencier : tout passe par des départs à la retraite non remplacés. À la source, les chiffres bougent. Le livret de Bruno Retailleau en annonçait 125 000 en juillet, pour la même économie de 7,5 milliards d’euros par an ; le programme d’Édouard Philippe réserve le non-remplacement aux « fonctions de bureau », quand son calcul, sur LCI, porte sur l’ensemble des 750 000 départs attendus. Face à eux, Marine Le Pen et Raphaël Glucksmann veulent des agents plus disponibles, pas moins nombreux.",
+  "description": "Retailleau, Philippe et Attal veulent réduire les effectifs publics grâce à l’IA ; Le Pen et Glucksmann s’y opposent. Ce que disent vraiment leurs documents et leurs chiffres.",
+  "disclaimer": "Cette analyse rapporte des programmes, des déclarations, des documents officiels et des récits de presse tels que publiés par leurs auteurs. Les propos tenus au débat du 4 décembre sont rapportés d’après le direct et le compte rendu de BFMTV, organisatrice du débat ; ceux d’Édouard Philippe sur LCI d’après la transcription publiée par Droite TV. Les positions de Marine Le Pen à VivaTech et de David Lisnard sur la réglementation sont rapportées d’après BFMTV avec l’AFP. Les passages marqués « analyse LMDPT » ou « calcul LMDPT » sont des interprétations ou des calculs de la rédaction. Aucun sondage n’est utilisé.",
+  "tags": [
+    "lmdpt",
+    "analyse",
+    "presidentielle-2027",
+    "intelligence-artificielle",
+    "fonction-publique",
+    "etat",
+    "doe"
+  ],
+  "x_hook": "Au débat sur l’intelligence artificielle organisé vendredi par BFMTV, Bruno Retailleau a jugé possible de supprimer jusqu’à 150 000 postes de fonctionnaires grâce à l’IA ; Édouard Philippe en annonce 250 000, Gabriel Attal 100 000, l’IA en appui. Personne ne parle de licencier : tout passe par des départs à la retraite non remplacés. À la source, les chiffres bougent. Le livret de Bruno Retailleau en annonçait 125 000 en juillet, pour la même économie de 7,5 milliards d’euros par an ; le programme d’Édouard Philippe réserve le non-remplacement aux « fonctions de bureau », quand son calcul, sur LCI, porte sur l’ensemble des 750 000 départs attendus. Face à eux, Marine Le Pen et Raphaël Glucksmann veulent des agents plus disponibles, pas moins nombreux.",
+  "hues": [
+    {
+      "slug": "moins-d-agents",
+      "label": "Moins d’agents grâce à l’IA",
+      "color": "#3d5a8a",
+      "rationale": "Retailleau (« 150 000 départs à la retraite non remplacés ») ; Philippe (« Réduire de 250 000 le nombre de postes de fonctionnaires ») ; Attal, avec l’IA en appui (« Supprimer cent mille postes dans l’État et les collectivités »)."
+    },
+    {
+      "slug": "memes-effectifs",
+      "label": "Pas de suppression de postes, agents plus disponibles",
+      "color": "#b5762a",
+      "rationale": "Le Pen (« pas en licenciant des fonctionnaires, mais pour les rendre plus efficaces ») ; Glucksmann (« L’IA ne doit pas permettre de supprimer des postes de fonctionnaires »)."
+    },
+    {
+      "slug": "temps-de-travail",
+      "label": "Partager les gains en temps de travail",
+      "color": "#4a7a52",
+      "rationale": "Mélenchon (« la baisse du temps de travail à proportion »)."
+    },
+    {
+      "slug": "pas-de-chiffrage",
+      "label": "Pas de chiffrage trouvé au 04/12",
+      "color": "#5a6570",
+      "rationale": "Lisnard : rien trouvé de daté dans nos sources sur l’IA et les effectifs publics."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "prose",
+      "id": "debat",
+      "title": "Vendredi au Grand Palais, un seul vrai désaccord",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Vendredi 4 décembre, BFMTV réunissait au Grand Palais, en marge du salon Adopt AI, cinq candidats à la présidentielle pour un débat sur l’intelligence artificielle : Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe et Bruno Retailleau ([direct de BFMTV](https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html)). Jean-Luc Mélenchon et David Lisnard, invités, avaient fait part de leur indisponibilité, selon la chaîne ([BFMTV avec AFP](https://www.bfmtv.com/tech/intelligence-artificielle/fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies-comment-les-candidats-a-l-elysee-veulent-tirer-profit-de-l-intelligence-artificielle_AD-202612040411.html))."
+        },
+        {
+          "type": "p",
+          "text": "La formation des salariés a fait consensus, de Marine Le Pen (« Il est essentiel de former les salariés à l’intelligence artificielle ») à Raphaël Glucksmann et son « plan Marshall » de la formation ([direct de BFMTV](https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html)). Le désaccord est venu de l’État. Bruno Retailleau a lancé : « avec 6 millions d’agents publics, ça ne peut pas fonctionner, et l’IA sera le remède contre la bureaucratie ». Selon BFMTV, il juge possible de supprimer jusqu’à 150 000 postes de fonctionnaires, pendant que 150 000 autres « reviendront sur le terrain », en les « libérant des tâches administratives » ([direct de BFMTV](https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html))."
+        },
+        {
+          "type": "p",
+          "text": "Marine Le Pen a répondu qu’il faut améliorer les politiques publiques avec l’IA, « pas en licenciant des fonctionnaires, mais pour les rendre plus efficaces ». Raphaël Glucksmann a été plus direct : « L’IA ne doit pas permettre de supprimer des postes de fonctionnaires, mais de créer du lien avec les Français, il faut réhumaniser la fonction publique ». Il reproche aux autres d’utiliser l’IA « pour pousser des obsessions qui datent d’avant l’IA » ([direct de BFMTV](https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html)). Petite précision utile : personne, sur ce plateau, n’a proposé de licencier un fonctionnaire. La bataille porte sur un geste moins visible, ne pas remplacer ceux qui partent à la retraite (analyse LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "Trois candidats de la droite et du centre chiffrent ce geste dans leur programme : Bruno Retailleau, Édouard Philippe et Gabriel Attal ([BFMTV avec AFP](https://www.bfmtv.com/tech/intelligence-artificielle/fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies-comment-les-candidats-a-l-elysee-veulent-tirer-profit-de-l-intelligence-artificielle_AD-202612040411.html)). Nous avons repris leurs documents un par un."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "retailleau",
+      "title": "Retailleau : 250 000, puis 300 000, pour le même prix",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En juillet, Bruno Retailleau publie un livret de 56 pages sur l’IA. L’objectif y est de « gagner, grâce à l’IA, l’équivalent de 250 000 emplois publics à l’horizon 2032 », moitié en agents redéployés, moitié en départs à la retraite non remplacés : 125 000 de chaque côté, soit « moins d’un départ en retraite sur cinq, sans aucun licenciement » ([livret IA de Bruno Retailleau](https://www.avecretailleau.fr/api/media/file/LR_IA.pdf)). Le livret prend soin de préciser que « Les 125 000 agents remis sur le terrain ne produisent aucune économie budgétaire ». Seuls les départs non remplacés font économiser de l’argent : une « économie nette de masse salariale de l’ordre de 7,5 milliards d’euros par an à terme » ([livret IA de Bruno Retailleau](https://www.avecretailleau.fr/api/media/file/LR_IA.pdf))."
+        },
+        {
+          "type": "p",
+          "text": "Sur son site de campagne, consulté le 4 décembre, le chiffre a grossi : « je gagne l’équivalent de 300 000 emplois à l’horizon 2032 », dont « 150 000 départs à la retraite non remplacés ». L’économie annoncée, elle, n’a pas bougé : « environ 7,5 milliards d’euros de masse salariale » ([site de campagne de Bruno Retailleau](https://www.avecretailleau.fr/projet/theme/l-ia)). Vingt-cinq mille départs non remplacés supplémentaires pour la même somme, cela revient à dire qu’un poste économisé vaut 60 000 euros par an dans le livret et 50 000 sur le site (analyse LMDPT). Soit le chiffrage n’a pas suivi, soit le poste de fonctionnaire a perdu 10 000 euros en route."
+        },
+        {
+          "type": "p",
+          "text": "Le 12 novembre, sur franceinfo, la formule était plus large encore : « avec l’IA, on peut économiser 300 000 postes ». franceinfo précise que 150 000 ne seraient pas renouvelés et 150 000 « réaffectés » ([franceinfo, 12 novembre](https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html)). Or, selon son propre livret, ces agents réaffectés n’économisent rien. « Économiser 300 000 postes », c’est donc en économiser 150 000 et en déplacer 150 000 (analyse LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "D’où vient le chiffre ? Le livret cite une étude britannique, celle de l’Alan Turing Institute, selon laquelle « 41 % du temps de travail public peut être assisté par l’IA générative ». Assisté ne veut pas dire supprimé : le programme retient donc « une part réellement libérable de 10 % en moyenne » ([livret IA de Bruno Retailleau](https://www.avecretailleau.fr/api/media/file/LR_IA.pdf)). Autrement dit, un dixième du temps de travail des agents. C’est une hypothèse de campagne, pas une mesure."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "philippe",
+      "title": "Philippe : un départ sur trois, mais lesquels ?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le programme d’Édouard Philippe promet de « Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau, grâce aux gains de productivité de l’IA » ([programme d’Édouard Philippe](https://www.edouardphilippe.fr/programme/comptes-publics)). Le programme ne définit pas ces fonctions de bureau ; on comprend qu’il s’agit des postes administratifs, loin du guichet, de la classe ou du lit d’hôpital (analyse LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "Sur LCI, dans un extrait diffusé par sa chaîne officielle et transcrit par Droite TV, le calcul est différent. Il veut « profiter des 750 000 départs à la retraite qui vont intervenir au cours du prochain quinquennat pour ne recruter que 2 fonctionnaires sur 3 ». Il conclut : « 250 000 sur plus de 5 millions, c’est un peu moins » ([transcription Droite TV](https://droitetv.com/v/7407-250-000-fonctionnaires-de-moins-en-5-ans)). Le compte est juste : un tiers de 750 000, cela fait 250 000. Mais ce calcul suppose de ne pas remplacer un départ sur trois partout, y compris chez les enseignants, les infirmières ou les policiers. Si la règle ne vise que les bureaux, comme l’écrit le programme, elle ne peut pas atteindre 250 000 : il faudrait que tous les fonctionnaires partant à la retraite travaillent dans un bureau (analyse LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "Le chiffre de 750 000 départs, lui, est du bon ordre de grandeur. En 2025, la DGAFP, la direction qui gère les statistiques de la fonction publique, a compté « 144 000 nouvelles pensions » de retraite d’agents publics, contractuels et militaires compris ([DGAFP](https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_retraite.pdf)). Au même rythme, cinq ans font environ 720 000 départs (calcul LMDPT). Au même rythme toujours, les 150 000 non-remplacements du site de Bruno Retailleau représenteraient, en comptant tous les départs, hôpitaux et militaires compris, un peu plus d’un départ sur cinq, quand son livret promettait « moins d’un départ en retraite sur cinq » ([livret IA de Bruno Retailleau](https://www.avecretailleau.fr/api/media/file/LR_IA.pdf))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "attal",
+      "title": "Attal : 100 000, avec l’IA en béquille",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gabriel Attal est le plus modeste des trois. Sa mesure : « Supprimer cent mille postes dans l’État et les collectivités, par départs volontaires et non-remplacement, sans licenciement ». L’IA n’y est pas la cause de la baisse, mais l’outil pour la supporter : la réduction doit s’accompagner d’un « recours massif à l’intelligence artificielle dans les administrations, pour gagner en efficacité » ([programme de Gabriel Attal](https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins))."
+        },
+        {
+          "type": "p",
+          "text": "Un détail compte : « Quatre ministères sont entièrement épargnés : l’Éducation nationale, les Armées, la Justice et l’Intérieur » ([programme de Gabriel Attal](https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins)). Les 100 000 postes devront donc être trouvés ailleurs, dans les autres ministères et dans les collectivités (analyse LMDPT). La page ne dit pas combien de ces postes l’IA permettrait de remplacer. Au débat, Gabriel Attal a surtout parlé du privé, où il ne voit « pas de risques à court terme » de destruction d’emplois ([direct de BFMTV](https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "autres",
+      "title": "Le Pen, Glucksmann, Mélenchon : du temps, pas des postes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Marine Le Pen n’a pas publié, à ce stade, de programme sur l’IA, selon BFMTV avec l’AFP. En juin, au salon VivaTech, elle disait déjà vouloir miser sur l’IA pour « faire des économies », et sur les robots pour « remplacer les travaux pénibles », sans remplacer « les travailleurs » ([BFMTV avec AFP](https://www.bfmtv.com/tech/intelligence-artificielle/fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies-comment-les-candidats-a-l-elysee-veulent-tirer-profit-de-l-intelligence-artificielle_AD-202612040411.html)). Vendredi, elle a jugé l’État « sous doté dans le domaine de l’IA, sous formé » ([direct de BFMTV](https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html)). Comment faire des économies sans supprimer de postes ? Dans les propos rapportés, elle ne le détaille pas."
+        },
+        {
+          "type": "p",
+          "text": "Raphaël Glucksmann veut, lui aussi, confier à la machine le travail de papier. « Tout ce qui relève de la pure bureaucratie peut être désormais assumé par l’intelligence artificielle », disait-il le 12 novembre sur franceinfo, avant d’ajouter : « Nous ne sommes pas des partisans de la bureaucratie, nous sommes des partisans du service public » ([franceinfo, 12 novembre](https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html)). Le temps gagné irait aux médecins et aux policiers, sur le terrain ([compte rendu de BFMTV](https://www.bfmtv.com/tech/intelligence-artificielle/lutte-avec-les-etats-unis-et-la-chine-investissements-massifs-et-souverainete-ce-qu-il-faut-retenir-du-debat-sur-l-ia-entre-les-candidats-a-l-election-presidentielle_AV-202612040638.html))."
+        },
+        {
+          "type": "p",
+          "text": "Jean-Luc Mélenchon, absent du débat, pose la question autrement dans son programme : « Ils veulent une intelligence artificielle pour remplacer les humains qu’ils jugent remplaçables ? Nous voulons une IA pour aider les humains à progresser ! » Si l’IA aide « à soulager la peine du travail », alors « il faudra organiser aussi la baisse du temps de travail à proportion » ([introduction de L’Avenir en commun](https://melenchon2027.fr/programme/livre/introduction/)). Traduction : le temps gagné reviendrait aux salariés sous forme de temps libre, pas à l’État sous forme d’économies. Le chapitre consacré au numérique veut des modèles d’IA conçus pour « assister les travailleurs dans leurs tâches plutôt qu’à les surveiller ou les remplacer » ([chapitre 7 de L’Avenir en commun](https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/)). Il ne s’agit pas spécifiquement des fonctionnaires."
+        },
+        {
+          "type": "p",
+          "text": "David Lisnard, autre absent, n’a pas chiffré l’IA dans l’État dans les sources que nous avons lues. Il s’en prend plutôt à la réglementation européenne : « C’est comme si, il y a un peu plus de cent ans, on s’était enorgueilli d’avoir inventé le code de la route mais qu’on ne fabriquait aucune voiture », selon BFMTV avec l’AFP ([BFMTV avec AFP](https://www.bfmtv.com/tech/intelligence-artificielle/fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies-comment-les-candidats-a-l-elysee-veulent-tirer-profit-de-l-intelligence-artificielle_AD-202612040411.html))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "poids",
+      "title": "Ce que pèsent ces chiffres",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pour mesurer, il faut une base. « Fin 2024, 5,9 millions d’agents travaillent dans la fonction publique », selon l’Insee et la DGAFP ([Insee](https://www.insee.fr/fr/statistiques/fichier/8732435/IP2094.pdf)). Les « 6 millions » de Bruno Retailleau sont donc un arrondi honnête. Rapportés à ce total, 100 000 postes représentent environ 1,7 % des effectifs, 150 000 environ 2,6 % et 250 000 environ 4,3 % (calcul LMDPT)."
+        },
+        {
+          "type": "p",
+          "text": "Ces trois plans ont un point commun : ils passent tous par les départs à la retraite. L’IA y sert de justification. Aucun des documents lus ne mesure, service par service, ce que l’IA ferait gagner ; le livret de Bruno Retailleau est le seul à exposer une méthode, avec une hypothèse de 10 % ([livret IA de Bruno Retailleau](https://www.avecretailleau.fr/api/media/file/LR_IA.pdf)). Le reste relève de la promesse, ce qui n’en fait pas une promesse fausse, mais une promesse à vérifier (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "suite",
+      "title": "Ce qu’il faut surveiller",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Quatre questions diront si ces chiffres sont des plans ou des slogans. Bruno Retailleau dira-t-il lequel de ses deux chiffres, 125 000 ou 150 000 départs non remplacés, il retient, et pour quelle économie ? Édouard Philippe dira-t-il si son non-remplacement d’un départ sur trois vise tous les métiers ou seulement les bureaux ? Gabriel Attal dira-t-il quels ministères et quelles collectivités porteront ses 100 000 postes ? En face, Marine Le Pen dira-t-elle d’où viennent ses économies sans suppression de postes ? D’ici là, une certitude : l’IA ne supprime aucun poste toute seule, ce sont les départs à la retraite non remplacés qui le font (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "candidats",
+      "id": "doe",
+      "title": "Boîte DOE : l’IA doit-elle réduire les effectifs de la fonction publique ?",
+      "intro": "Lecture analytique et non exhaustive de positions datées sur une seule question : faut-il se servir de l’IA pour réduire le nombre d’agents publics ? Seules figurent des positions que nous avons pu vérifier dans un programme, une vidéo ou un compte rendu de presse daté. Ce n’est ni un soutien à un candidat, ni un jugement sur le fond. « Pas de chiffrage trouvé au 04/12 » signifie que nous n’avons rien trouvé de daté sur ce point, pas qu’il n’existe aucune position.",
+      "table": {
+        "caption": "L’IA et les effectifs publics : positions datées",
+        "headers": [
+          "Personnalité / courant",
+          "Lecture",
+          "Position",
+          "Sources"
+        ],
+        "rows": [
+          [
+            "Retailleau / LR",
+            "Moins d’agents grâce à l’IA",
+            "Candidat. Livret de juillet : 125 000 redéployés et 125 000 départs non remplacés, « moins d’un départ en retraite sur cinq ». Site de campagne : « 150 000 départs à la retraite non remplacés », pour « environ 7,5 milliards d’euros de masse salariale ». Au débat du 4 décembre, selon BFMTV : jusqu’à 150 000 postes supprimés.",
+            "[1][2][4]"
+          ],
+          [
+            "Philippe / Horizons",
+            "Moins d’agents grâce à l’IA",
+            "Candidat. Programme : « Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat », un départ sur trois non remplacé « dans les fonctions de bureau ». Sur LCI (transcription Droite TV) : un tiers des « 750 000 départs à la retraite ».",
+            "[7][8]"
+          ],
+          [
+            "Attal / Renaissance",
+            "Moins d’agents, l’IA en appui",
+            "Candidat. Programme : « Supprimer cent mille postes dans l’État et les collectivités », avec un « recours massif à l’intelligence artificielle » ; Éducation nationale, Armées, Justice et Intérieur épargnés.",
+            "[9]"
+          ],
+          [
+            "Le Pen / RN",
+            "Agents plus efficaces, pas de suppression défendue",
+            "Candidate. Au débat du 4 décembre : « pas en licenciant des fonctionnaires, mais pour les rendre plus efficaces ». Pas de programme publié sur l’IA, selon BFMTV avec AFP.",
+            "[4][6]"
+          ],
+          [
+            "Glucksmann / PS-Place publique",
+            "Pas de suppression, plus de temps pour le terrain",
+            "Candidat. Le 12 novembre : « Tout ce qui relève de la pure bureaucratie peut être désormais assumé par l’intelligence artificielle ». Au débat : « L’IA ne doit pas permettre de supprimer des postes de fonctionnaires ».",
+            "[10][4]"
+          ],
+          [
+            "Mélenchon / LFI",
+            "Partager les gains en temps de travail",
+            "Candidat. Programme : « une IA pour aider les humains à progresser » et « la baisse du temps de travail à proportion ». Absent du débat.",
+            "[11][12][6]"
+          ],
+          [
+            "Lisnard / Nouvelle Énergie",
+            "Pas de chiffrage trouvé au 04/12",
+            "Candidat. Aucun chiffrage de l’IA dans l’État trouvé dans nos sources. Sur la réglementation européenne, selon BFMTV avec AFP : le « code de la route » sans « aucune voiture ». Absent du débat.",
+            "[6]"
+          ]
+        ]
+      },
+      "note": "Badge des courants, lu au regard de la thèse (l’IA sert de justification à des baisses d’effectifs qui passent toutes par les départs à la retraite non remplacés, et les chiffres avancés varient d’un document à l’autre) : Moins d’agents grâce à l’IA (Retailleau, Philippe ; Attal, avec l’IA en appui). Pas de suppression de postes défendue, agents plus disponibles (Le Pen, Glucksmann). Partager les gains en temps de travail (Mélenchon). Pas de chiffrage trouvé au 04/12 (Lisnard)."
+    }
+  ],
+  "sources_intro": "Documents cités dans l’article.",
+  "sources_groups": [
+    {
+      "title": "Sources",
+      "items": [
+        {
+          "label": "1. Bruno Retailleau (avecretailleau.fr), « L’IA au service des Français. Progrès, souveraineté, vigilance », livret de propositions de 56 pages, PDF créé le 7 juillet 2026, proposition 8 « Simplifier l’État par l’IA et libérer le temps humain » (page 26). https://www.avecretailleau.fr/api/media/file/LR_IA.pdf",
+          "lead": "1. Bruno Retailleau (avecretailleau.fr), « L’IA au service des Français. Progrès, souveraineté, vigilance », livret de propositions de 56 pages, PDF créé le 7 juillet 2026, proposition 8 « Simplifier l’État par l’IA et libérer le temps humain » (page 26)",
+          "links": [
+            {
+              "label": "https://www.avecretailleau.fr/api/media/file/LR_IA.pdf",
+              "url": "https://www.avecretailleau.fr/api/media/file/LR_IA.pdf"
+            }
+          ]
+        },
+        {
+          "label": "2. Bruno Retailleau 2027 (site de campagne), page « L’IA » du projet, question « L’IA va-t-elle détruire des emplois publics et privés ? » et mesure sur les tâches administratives (page consultée le 4 décembre 2026). https://www.avecretailleau.fr/projet/theme/l-ia",
+          "lead": "2. Bruno Retailleau 2027 (site de campagne), page « L’IA » du projet, question « L’IA va-t-elle détruire des emplois publics et privés ? » et mesure sur les tâches administratives (page consultée le 4 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.avecretailleau.fr/projet/theme/l-ia",
+              "url": "https://www.avecretailleau.fr/projet/theme/l-ia"
+            }
+          ]
+        },
+        {
+          "label": "3. franceinfo, « Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l’intelligence artificielle », 12 novembre 2026 (journée « Nos services publics »). https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+          "lead": "3. franceinfo, « Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l’intelligence artificielle », 12 novembre 2026 (journée « Nos services publics »)",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+              "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html"
+            }
+          ]
+        },
+        {
+          "label": "4. BFMTV (BFM Business, BFM Tech), direct « Présidentielle 2027 : Gabriel Attal appelle à « tenir tête aux États-Unis » sur l’IA, Marine Le Pen veut des « puces souveraines » », 4 décembre 2026, publié à 14 h 24, mis à jour à 16 h 24. https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html",
+          "lead": "4. BFMTV (BFM Business, BFM Tech), direct « Présidentielle 2027 : Gabriel Attal appelle à « tenir tête aux États-Unis » sur l’IA, Marine Le Pen veut des « puces souveraines » », 4 décembre 2026, publié à 14 h 24, mis à jour à 16 h 24",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html",
+              "url": "https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html"
+            }
+          ]
+        },
+        {
+          "label": "5. BFMTV (BFM Business), « Lutte avec les États-Unis et la Chine, investissements massifs et souveraineté… Ce qu’il faut retenir du débat sur l’IA entre les candidats à l’élection présidentielle », 4 décembre 2026, 17 h 02. https://www.bfmtv.com/tech/intelligence-artificielle/lutte-avec-les-etats-unis-et-la-chine-investissements-massifs-et-souverainete-ce-qu-il-faut-retenir-du-debat-sur-l-ia-entre-les-candidats-a-l-election-presidentielle_AV-202612040638.html",
+          "lead": "5. BFMTV (BFM Business), « Lutte avec les États-Unis et la Chine, investissements massifs et souveraineté… Ce qu’il faut retenir du débat sur l’IA entre les candidats à l’élection présidentielle », 4 décembre 2026, 17 h 02",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/tech/intelligence-artificielle/lutte-avec-les-etats-unis-et-la-chine-investissements-massifs-et-souverainete-ce-qu-il-faut-retenir-du-debat-sur-l-ia-entre-les-candidats-a-l-election-presidentielle_AV-202612040638.html",
+              "url": "https://www.bfmtv.com/tech/intelligence-artificielle/lutte-avec-les-etats-unis-et-la-chine-investissements-massifs-et-souverainete-ce-qu-il-faut-retenir-du-debat-sur-l-ia-entre-les-candidats-a-l-election-presidentielle_AV-202612040638.html"
+            }
+          ]
+        },
+        {
+          "label": "6. BFMTV (BFM Business) avec AFP (Salomé Ferraris), « Fonctionnaires en moins, semaine de travail allégée, règles européennes assouplies… Comment les candidats à l’Élysée veulent tirer profit de l’intelligence artificielle », 4 décembre 2026, 11 h 18. https://www.bfmtv.com/tech/intelligence-artificielle/fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies-comment-les-candidats-a-l-elysee-veulent-tirer-profit-de-l-intelligence-artificielle_AD-202612040411.html",
+          "lead": "6. BFMTV (BFM Business) avec AFP (Salomé Ferraris), « Fonctionnaires en moins, semaine de travail allégée, règles européennes assouplies… Comment les candidats à l’Élysée veulent tirer profit de l’intelligence artificielle », 4 décembre 2026, 11 h 18",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/tech/intelligence-artificielle/fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies-comment-les-candidats-a-l-elysee-veulent-tirer-profit-de-l-intelligence-artificielle_AD-202612040411.html",
+              "url": "https://www.bfmtv.com/tech/intelligence-artificielle/fonctionnaires-en-moins-semaine-de-travail-allegee-regles-europeennes-assouplies-comment-les-candidats-a-l-elysee-veulent-tirer-profit-de-l-intelligence-artificielle_AD-202612040411.html"
+            }
+          ]
+        },
+        {
+          "label": "7. Avec Édouard 2027 (site de campagne d’Édouard Philippe), programme « Finances publiques », dernière mise à jour le 18 novembre 2026. https://www.edouardphilippe.fr/programme/comptes-publics",
+          "lead": "7. Avec Édouard 2027 (site de campagne d’Édouard Philippe), programme « Finances publiques », dernière mise à jour le 18 novembre 2026",
+          "links": [
+            {
+              "label": "https://www.edouardphilippe.fr/programme/comptes-publics",
+              "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+            }
+          ]
+        },
+        {
+          "label": "8. Droite TV, « 250 000 fonctionnaires de moins en 5 ans », 25 novembre 2026 : transcription d’un extrait de la vidéo « « Ma droite est étanche avec l’extrême droite » | Édouard Philippe sur LCI », chaîne YouTube officielle d’Édouard Philippe. https://droitetv.com/v/7407-250-000-fonctionnaires-de-moins-en-5-ans",
+          "lead": "8. Droite TV, « 250 000 fonctionnaires de moins en 5 ans », 25 novembre 2026 : transcription d’un extrait de la vidéo « « Ma droite est étanche avec l’extrême droite » | Édouard Philippe sur LCI », chaîne YouTube officielle d’Édouard Philippe",
+          "links": [
+            {
+              "label": "https://droitetv.com/v/7407-250-000-fonctionnaires-de-moins-en-5-ans",
+              "url": "https://droitetv.com/v/7407-250-000-fonctionnaires-de-moins-en-5-ans"
+            }
+          ]
+        },
+        {
+          "label": "9. Attal Président (site de campagne de Gabriel Attal), mesure « Cent mille postes en moins dans l’État et les collectivités », annoncée le 3 juillet 2026 dans Le Parisien (page consultée le 4 décembre 2026). https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+          "lead": "9. Attal Président (site de campagne de Gabriel Attal), mesure « Cent mille postes en moins dans l’État et les collectivités », annoncée le 3 juillet 2026 dans Le Parisien (page consultée le 4 décembre 2026)",
+          "links": [
+            {
+              "label": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+              "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins"
+            }
+          ]
+        },
+        {
+          "label": "10. franceinfo, entretien de Raphaël Glucksmann lors de la journée « Nos services publics », 12 novembre 2026. https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+          "lead": "10. franceinfo, entretien de Raphaël Glucksmann lors de la journée « Nos services publics », 12 novembre 2026",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+              "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html"
+            }
+          ]
+        },
+        {
+          "label": "11. Mélenchon 2027, L’Avenir en commun, introduction du programme (page consultée le 4 décembre 2026). https://melenchon2027.fr/programme/livre/introduction/",
+          "lead": "11. Mélenchon 2027, L’Avenir en commun, introduction du programme (page consultée le 4 décembre 2026)",
+          "links": [
+            {
+              "label": "https://melenchon2027.fr/programme/livre/introduction/",
+              "url": "https://melenchon2027.fr/programme/livre/introduction/"
+            }
+          ]
+        },
+        {
+          "label": "12. Mélenchon 2027, L’Avenir en commun, chapitre 7 « Démocratiser la révolution numérique », partie « Mettre l’intelligence artificielle au service de l’émancipation collective » (page consultée le 4 décembre 2026). https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/",
+          "lead": "12. Mélenchon 2027, L’Avenir en commun, chapitre 7 « Démocratiser la révolution numérique », partie « Mettre l’intelligence artificielle au service de l’émancipation collective » (page consultée le 4 décembre 2026)",
+          "links": [
+            {
+              "label": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/",
+              "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/"
+            }
+          ]
+        },
+        {
+          "label": "13. Insee et DGAFP, Insee Première n° 2094, « L’emploi dans la fonction publique en 2024 », février 2026. https://www.insee.fr/fr/statistiques/fichier/8732435/IP2094.pdf",
+          "lead": "13. Insee et DGAFP, Insee Première n° 2094, « L’emploi dans la fonction publique en 2024 », février 2026",
+          "links": [
+            {
+              "label": "https://www.insee.fr/fr/statistiques/fichier/8732435/IP2094.pdf",
+              "url": "https://www.insee.fr/fr/statistiques/fichier/8732435/IP2094.pdf"
+            }
+          ]
+        },
+        {
+          "label": "14. DGAFP, Rapport annuel sur l’état de la fonction publique, édition 2026, vue d’ensemble « Les départs à la retraite dans la fonction publique en 2025 » (PDF). https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_retraite.pdf",
+          "lead": "14. DGAFP, Rapport annuel sur l’état de la fonction publique, édition 2026, vue d’ensemble « Les départs à la retraite dans la fonction publique en 2025 » (PDF)",
+          "links": [
+            {
+              "label": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_retraite.pdf",
+              "url": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_retraite.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_closing": "Cette analyse rapporte des programmes, des déclarations, des documents officiels et des récits de presse tels que publiés par leurs auteurs. Les propos tenus au débat du 4 décembre sont rapportés d’après le direct et le compte rendu de BFMTV, organisatrice du débat ; ceux d’Édouard Philippe sur LCI d’après la transcription publiée par Droite TV. Les positions de Marine Le Pen à VivaTech et de David Lisnard sur la réglementation sont rapportées d’après BFMTV avec l’AFP. Les passages marqués « analyse LMDPT » ou « calcul LMDPT » sont des interprétations ou des calculs de la rédaction. Aucun sondage n’est utilisé.",
+  "liens_internes": [
+    {
+      "href": "/analyses/supprimer-les-regions-ce-que-promettent-vraiment-les-candidats",
+      "label": "Supprimer les régions ? Ce que Lisnard, Mélenchon et Le Pen promettent vraiment"
+    }
+  ]
+}
