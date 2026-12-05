@@ -8,8 +8,8 @@
   "kicker": "Enquête et analyse · La rédaction · 6 décembre 2026",
   "author": "La rédaction",
   "author_role": "Rédaction LMDPT",
-  "chapo": "Mercredi 2 décembre, au siège de l’OTAN, le ministre des Affaires étrangères Jean-Noël Barrot a reproché à Marine Le Pen et à Jean-Luc Mélenchon de vouloir faire quitter l’Alliance atlantique à la France. Leurs textes disent autre chose, et pas la même chose. Marine Le Pen ne propose plus de quitter l’OTAN, comme en 2014 selon Le Monde : elle veut seulement sortir de son commandement militaire intégré, et pas tant que dure la guerre en Ukraine. Jean-Luc Mélenchon veut bien quitter l’Alliance, mais par étapes ; son accord avec Les Écologistes, soumis à leurs adhérents du 10 au 13 décembre, prévoit même que l’Assemblée se prononce. Ce qui sépare ces deux étages, et ce que proposent les autres candidats.",
-  "description": "Barrot accuse Le Pen et Mélenchon de vouloir quitter l’OTAN. Leurs textes disent autre chose : l’une vise le seul commandement intégré, l’autre une sortie par étapes.",
+  "chapo": "Mercredi 2 décembre, au siège de l’OTAN, le ministre des Affaires étrangères Jean-Noël Barrot a reproché à Marine Le Pen et à Jean-Luc Mélenchon de vouloir faire quitter l’Alliance atlantique à la France. Leurs textes disent deux choses différentes. Marine Le Pen ne propose plus de quitter l’OTAN, ce que, selon Le Monde, elle proposait en 2014 : elle veut seulement sortir de son commandement militaire intégré, et pas tant que dure la guerre en Ukraine. Jean-Luc Mélenchon veut bien quitter l’Alliance, mais par étapes ; son accord avec Les Écologistes, soumis à leurs adhérents du 10 au 13 décembre, prévoit que l’Assemblée se prononcera sur l’opportunité de ces décisions. Ce qui sépare ces deux étages, et ce que proposent les autres candidats.",
+  "description": "Barrot reproche à Le Pen et à Mélenchon de vouloir quitter l’OTAN. Leurs textes diffèrent : l’une vise le seul commandement intégré, l’autre l’Alliance, par étapes.",
   "disclaimer": "Cette analyse rapporte des programmes, des textes signés, des déclarations et des récits de presse tels que publiés par leurs auteurs. Les propos de Jean-Noël Barrot sont rapportés d’après Le Monde avec l’AFP. L’article du Monde du 4 décembre est réservé aux abonnés : nous n’en avons lu que le début, et ce qui en vient porte la mention « selon Le Monde ». Les articles de Politico sont en anglais et résumés par la rédaction, sans guillemets. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction. Aucun sondage n’est utilisé.",
   "tags": [
     "lmdpt",
@@ -20,7 +20,7 @@
     "international",
     "doe"
   ],
-  "x_hook": "Mercredi 2 décembre, au siège de l’OTAN, le ministre des Affaires étrangères Jean-Noël Barrot a reproché à Marine Le Pen et à Jean-Luc Mélenchon de vouloir faire quitter l’Alliance atlantique à la France. Leurs textes disent autre chose, et pas la même chose. Marine Le Pen ne propose plus de quitter l’OTAN, comme en 2014 selon Le Monde : elle veut seulement sortir de son commandement militaire intégré, et pas tant que dure la guerre en Ukraine. Jean-Luc Mélenchon veut bien quitter l’Alliance, mais par étapes ; son accord avec Les Écologistes, soumis à leurs adhérents du 10 au 13 décembre, prévoit même que l’Assemblée se prononce. Ce qui sépare ces deux étages, et ce que proposent les autres candidats.",
+  "x_hook": "Mercredi 2 décembre, au siège de l’OTAN, le ministre des Affaires étrangères Jean-Noël Barrot a reproché à Marine Le Pen et à Jean-Luc Mélenchon de vouloir faire quitter l’Alliance atlantique à la France. Leurs textes disent deux choses différentes. Marine Le Pen ne propose plus de quitter l’OTAN, ce que, selon Le Monde, elle proposait en 2014 : elle veut seulement sortir de son commandement militaire intégré, et pas tant que dure la guerre en Ukraine. Jean-Luc Mélenchon veut bien quitter l’Alliance, mais par étapes ; son accord avec Les Écologistes, soumis à leurs adhérents du 10 au 13 décembre, prévoit que l’Assemblée se prononcera sur l’opportunité de ces décisions. Ce qui sépare ces deux étages, et ce que proposent les autres candidats.",
   "hues": [
     {
       "slug": "quitter-l-alliance",
@@ -57,7 +57,7 @@
     {
       "kind": "prose",
       "id": "barrot",
-      "title": "Mercredi à Bruxelles, deux candidats dans le même sac",
+      "title": "Mercredi à Bruxelles, un même reproche pour deux candidats",
       "blocks": [
         {
           "type": "p",
@@ -65,11 +65,11 @@
         },
         {
           "type": "p",
-          "text": "Pour le ministre, quitter l’OTAN, « ce serait se priver de la protection que nous apporte cette alliance défensive, la plus puissante du monde ». Les alliés de la France y verraient, dit-il, « une lâche trahison » ([Le Monde avec AFP](https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html)). Le reproche est clair : les deux candidats voudraient faire sortir la France de l’Alliance."
+          "text": "Pour le ministre, quitter l’OTAN, « ce serait se priver de la protection que nous apporte cette alliance défensive, la plus puissante du monde ». Les alliés de la France y verraient, dit-il, « une lâche trahison » ([Le Monde avec AFP](https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html)). Selon Le Monde avec l’AFP, le reproche est clair : les deux candidats voudraient faire sortir la France de l’Alliance."
         },
         {
           "type": "p",
-          "text": "Sauf que le même article, écrit avec l’AFP, fait une différence que la phrase du ministre ne fait pas. Jean-Luc Mélenchon « propose de quitter purement et simplement l’Alliance atlantique », alors que Marine Le Pen « est favorable à une sortie du commandement militaire intégré » ([Le Monde avec AFP](https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html)). Ce n’est pas une nuance de vocabulaire. Ce sont deux décisions différentes, qui n’engagent pas la France de la même façon (analyse LMDPT). Deux jours plus tard, selon Le Monde, ces déclarations « inquiètent les alliés de la France » ([Le Monde](https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html)). Nous avons donc relu ce que chacun propose, texte par texte."
+          "text": "Sauf que le même article, écrit avec l’AFP, distingue les deux positions, ce que la phrase citée du ministre ne fait pas. Jean-Luc Mélenchon « propose de quitter purement et simplement l’Alliance atlantique », alors que Marine Le Pen « est favorable à une sortie du commandement militaire intégré » ([Le Monde avec AFP](https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html)). Ce n’est pas une nuance de vocabulaire. Ce sont deux décisions différentes, qui n’engagent pas la France de la même façon (analyse LMDPT). Deux jours plus tard, selon Le Monde, ces déclarations « inquiètent les alliés de la France » ([Le Monde](https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html)). Nous avons donc relu ce que chacun propose, texte par texte."
         }
       ]
     },
@@ -80,11 +80,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "L’OTAN, c’est d’abord un traité, signé en 1949 par douze pays, dont la France ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/)). Son cœur, c’est l’article 5 : « une attaque armée contre l’une ou plusieurs d’entre elles survenant en Europe ou en Amérique du Nord sera considérée comme une attaque dirigée contre toutes les parties » ([traité de l’Atlantique Nord](https://www.nato.int/cps/fr/natohq/official_texts_17120.htm)). En clair, si un pays membre est attaqué, les autres s’engagent à l’aider. Cet article n’a servi qu’une seule fois, après les attentats du 11 septembre 2001 ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/))."
+          "text": "L’OTAN, c’est d’abord un traité, signé en 1949 par douze pays, dont la France ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/)). Son cœur, c’est l’article 5 : « une attaque armée contre l’une ou plusieurs d’entre elles survenant en Europe ou en Amérique du Nord sera considérée comme une attaque dirigée contre toutes les parties » ([traité de l’Atlantique Nord](https://www.nato.int/cps/fr/natohq/official_texts_17120.htm)). En clair, si un pays membre est attaqué, les autres s’engagent à l’assister, chacun par l’action qu’il juge nécessaire. Cet article n’a servi qu’une seule fois, après les attentats du 11 septembre 2001 ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/))."
         },
         {
           "type": "p",
-          "text": "Le commandement militaire intégré, c’est l’étage du dessous. Ce sont les structures de commandement de l’Alliance, où des militaires de tous les pays membres travaillent ensemble. La France y détache aujourd’hui « près de 780 militaires » ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/)). Elle paie aussi 10,10 % des budgets communs de l’OTAN, ce qui en fait le quatrième contributeur, derrière les États-Unis, l’Allemagne et le Royaume-Uni ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/))."
+          "text": "Le commandement militaire intégré, c’est l’étage du dessous. Ce sont les structures de commandement de l’Alliance, où des militaires de tous les pays membres travaillent ensemble. Selon le ministère (page consultée le 5 décembre), la France y détache « près de 780 militaires » ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/)). Selon le même ministère, elle paie aussi 10,10 % des budgets communs de l’OTAN, ce qui en fait le quatrième contributeur, derrière les États-Unis, l’Allemagne et le Royaume-Uni ([ministère des Affaires étrangères](https://www.diplomatie.gouv.fr/fr/politique-etrangere-de-la-france/securite-desarmement-et-non-proliferation/nos-alliances-et-cooperations/la-france-et-l-otan/))."
         },
         {
           "type": "p",
@@ -92,7 +92,7 @@
         },
         {
           "type": "p",
-          "text": "Quitter l’Alliance elle-même, c’est une autre histoire. L’article 13 du traité le permet : un pays peut en sortir « un an après avoir avisé de sa dénonciation le gouvernement des Etats-Unis d’Amérique » ([traité de l’Atlantique Nord](https://www.nato.int/cps/fr/natohq/official_texts_17120.htm)). Dénoncer un traité, c’est annoncer officiellement qu’on s’en retire. Il faut donc au moins un an entre l’annonce et la sortie effective."
+          "text": "Quitter l’Alliance elle-même, c’est une autre histoire. L’article 13 du traité le permet : un pays peut en sortir « un an après avoir avisé de sa dénonciation le gouvernement des Etats-Unis d’Amérique » ([traité de l’Atlantique Nord](https://www.nato.int/cps/fr/natohq/official_texts_17120.htm)). Dénoncer un traité, c’est notifier officiellement qu’on s’en retire. Il faut donc au moins un an entre la notification de la dénonciation et la sortie effective."
         }
       ]
     },
@@ -107,7 +107,7 @@
         },
         {
           "type": "p",
-          "text": "Ce qu’elle propose aujourd’hui, c’est de quitter le commandement intégré, en restant dans l’Alliance. Et pas tout de suite. Le 24 septembre, interrogée par Politico, elle a dit qu’elle ne le ferait pas « tant qu’il existera une guerre aux portes de l’Europe », tout en ajoutant : « Cela reste ma volonté » ([CNews](https://www.cnews.fr/france/2026-09-24/guerre-en-ukraine-la-dissuasion-nucleaire-nappartient-qua-la-france-juge-marine)). Selon Politico, en mai, elle parlait encore d’un retrait pendant son premier mandat, sans évoquer la guerre en Ukraine ([Politico](https://www.politico.eu/article/marine-le-pen-says-she-wont-leave-nato-until-russias-war-in-ukraine-ends/))."
+          "text": "Ce qu’elle propose aujourd’hui, c’est de quitter le commandement intégré, en restant dans l’Alliance. Et pas tout de suite. Le 24 septembre, interrogée par Politico, elle a dit, selon CNews, qu’elle ne le ferait pas « tant qu’il existera une guerre aux portes de l’Europe », tout en ajoutant : « Cela reste ma volonté » ([CNews](https://www.cnews.fr/france/2026-09-24/guerre-en-ukraine-la-dissuasion-nucleaire-nappartient-qua-la-france-juge-marine)). Selon Politico, en mai, elle parlait encore d’un retrait pendant son premier mandat, sans évoquer la guerre en Ukraine ([Politico](https://www.politico.eu/article/marine-le-pen-says-she-wont-leave-nato-until-russias-war-in-ukraine-ends/))."
         },
         {
           "type": "p",
@@ -126,11 +126,11 @@
         },
         {
           "type": "p",
-          "text": "Le 30 novembre, Marine Tondelier a annoncé un accord entre Les Écologistes et La France insoumise ([franceinfo](https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html)). Sur l’OTAN, le texte commun change le rythme. La France y organiserait « une sortie graduelle de l’OTAN », à mesure qu’elle « bâtit avec ses partenaires européens des capacités autonomes et crédibles de défense ». Puis : « La France commencera dans un premier temps par celle du commandement intégré. L’Assemblée se prononcera sur l’opportunité de ces décisions » ([accord LFI-Écologistes](https://lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf)). Dans ce passage, le mot « immédiatement » du programme n’apparaît plus, et les députés auraient à se prononcer (analyse LMDPT). Selon Politico, c’est cet accord avec les écologistes qui a rendu la sortie progressive ([Politico](https://www.politico.eu/article/frances-barrot-slams-melenchon-le-pen-for-pitching-nato-exit/))."
+          "text": "Le 30 novembre, Marine Tondelier a annoncé un accord entre Les Écologistes et La France insoumise ([franceinfo](https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html)). Sur l’OTAN, le texte commun change le rythme. La France y organiserait « une sortie graduelle de l’OTAN », à mesure qu’elle « bâtit avec ses partenaires européens des capacités autonomes et crédibles de défense ». Puis : « La France commencera dans un premier temps par celle du commandement intégré. L’Assemblée se prononcera sur l’opportunité de ces décisions » ([accord LFI-Écologistes](https://lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf)). Dans ce passage, le mot « immédiatement » du programme n’apparaît plus, et l’Assemblée aurait à se prononcer « sur l’opportunité » de ces décisions ; le texte ne précise ni la forme ni la portée de cette décision (analyse LMDPT). Selon Politico, la sortie est devenue progressive après cet accord avec les écologistes ([Politico](https://www.politico.eu/article/frances-barrot-slams-melenchon-le-pen-for-pitching-nato-exit/))."
         },
         {
           "type": "p",
-          "text": "Rien n’est encore adopté. Les adhérents des Écologistes doivent voter sur l’accord entre le 10 et le 13 décembre ([franceinfo](https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html)). Marine Tondelier, qui reste à ce jour officiellement candidate selon franceinfo, soutient cet accord ([franceinfo](https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html))."
+          "text": "Rien n’est encore adopté. Les adhérents des Écologistes doivent voter sur l’accord entre le 10 et le 13 décembre ([franceinfo](https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html)). Marine Tondelier, officiellement candidate au 30 novembre selon franceinfo, soutient cet accord ([franceinfo](https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html))."
         },
         {
           "type": "p",
@@ -141,7 +141,7 @@
     {
       "kind": "prose",
       "id": "rester",
-      "title": "Ceux qui veulent rester, et changer l’OTAN de l’intérieur",
+      "title": "Ceux qui veulent rester, la plupart en européanisant l’OTAN",
       "blocks": [
         {
           "type": "p",
@@ -153,7 +153,7 @@
         },
         {
           "type": "p",
-          "text": "Raphaël Glucksmann a une position plus inattendue. En février 2025, il écrivait que « l’OTAN ne sera plus le lieu où l’on assure la sécurité des démocraties européennes », parce qu’on ne pourrait plus compter, selon lui, sur Donald Trump pour appliquer l’article 5 ([lettre de Raphaël Glucksmann](https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin)). Mais il n’en concluait pas qu’il fallait en sortir : il demandait que l’Union européenne assume « sa propre défense » ([lettre de Raphaël Glucksmann](https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin)). Il tient un meeting à Paris ce dimanche 6 décembre, à 14 h 30 ([site de Raphaël Glucksmann](https://glucks2027.fr/meeting/))."
+          "text": "Raphaël Glucksmann avait pris une position plus inattendue. En février 2025, il écrivait que « l’OTAN ne sera plus le lieu où l’on assure la sécurité des démocraties européennes », parce qu’on ne pourrait plus compter, selon lui, sur Donald Trump pour appliquer l’article 5 ([lettre de Raphaël Glucksmann](https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin)). Mais il ne proposait pas, dans ce texte, d’en sortir : il demandait que l’Union européenne assume « sa propre défense » ([lettre de Raphaël Glucksmann](https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin))."
         },
         {
           "type": "p",
@@ -178,13 +178,13 @@
           [
             "Mélenchon / LFI",
             "Quitter l’Alliance, par étapes",
-            "Candidat. Programme : « Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même ». Accord avec Les Écologistes : « une sortie graduelle de l’OTAN », en commençant par le commandement intégré, et « L’Assemblée se prononcera ».",
+            "Candidat. Programme : « Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même ». Accord avec Les Écologistes : « une sortie graduelle de l’OTAN », en commençant par le commandement intégré, et « L’Assemblée se prononcera sur l’opportunité de ces décisions ».",
             "[8][9]"
           ],
           [
             "Tondelier / Les Écologistes",
             "Quitter l’Alliance, par étapes",
-            "Candidate selon franceinfo, elle soutient l’accord avec LFI qui prévoit « une sortie graduelle de l’OTAN ». Vote des adhérents du 10 au 13 décembre.",
+            "Candidate au 30 novembre selon franceinfo, elle soutient l’accord avec LFI qui prévoit « une sortie graduelle de l’OTAN ». Vote des adhérents du 10 au 13 décembre.",
             "[9][10]"
           ],
           [
@@ -196,7 +196,7 @@
           [
             "Le Pen / RN",
             "Quitter le commandement, rester dans l’Alliance",
-            "Candidate. Pas « tant qu’il existera une guerre aux portes de l’Europe », mais « Cela reste ma volonté » (24 septembre). Selon Le Monde, elle ne propose plus, comme en 2014, de quitter l’OTAN.",
+            "Candidate. Pas « tant qu’il existera une guerre aux portes de l’Europe », mais « Cela reste ma volonté » (24 septembre, selon CNews). Selon Le Monde, elle ne propose plus, comme en 2014, de quitter l’OTAN.",
             "[6][3]"
           ],
           [
@@ -219,7 +219,7 @@
           ],
           [
             "Lisnard / Nouvelle Énergie",
-            "Rester et européaniser l’OTAN",
+            "Rester dans le cadre atlantique, à court terme",
             "Candidat. Le 29 juin : la sécurité européenne reste, « à court terme, indissociable du cadre atlantique ».",
             "[15]"
           ],
@@ -237,7 +237,7 @@
           ]
         ]
       },
-      "note": "Badge des courants, lu au regard de la thèse (quitter le commandement intégré et quitter l’Alliance sont deux décisions différentes, que l’accusation du 2 décembre confond) : Quitter l’Alliance, par étapes ou non (Mélenchon, Tondelier, Roussel). Quitter le commandement, rester dans l’Alliance (Le Pen ; Zemmour en 2022). Rester et européaniser l’OTAN (Philippe, Retailleau, Lisnard). Défense européenne d’abord, sans sortie proposée (Glucksmann). Pas de position trouvée au 05/12 (Attal)."
+      "note": "Badge des courants, lu au regard de la thèse (quitter le commandement intégré et quitter l’Alliance sont deux décisions différentes, que l’accusation du 2 décembre traite ensemble) : Quitter l’Alliance, par étapes ou non (Mélenchon, Roussel ; Tondelier, par son soutien à l’accord avec LFI). Quitter le commandement, rester dans l’Alliance (Le Pen ; Zemmour en 2022). Rester et européaniser l’OTAN (Philippe, Retailleau). Rester dans le cadre atlantique à court terme (Lisnard). Défense européenne d’abord, sans sortie proposée (Glucksmann). Pas de position trouvée au 05/12 (Attal)."
     },
     {
       "kind": "prose",
@@ -417,18 +417,8 @@
           ]
         },
         {
-          "label": "17. Raphaël Glucksmann 2027 (site de campagne), « Meeting du 6 décembre 2026 à Paris ». https://glucks2027.fr/meeting/",
-          "lead": "17. Raphaël Glucksmann 2027 (site de campagne), « Meeting du 6 décembre 2026 à Paris »",
-          "links": [
-            {
-              "label": "https://glucks2027.fr/meeting/",
-              "url": "https://glucks2027.fr/meeting/"
-            }
-          ]
-        },
-        {
-          "label": "18. Éric Zemmour, « Présentation du programme Défense », 17 février 2022 (campagne présidentielle 2022, page toujours en ligne). https://www.ericzemmour.fr/presentation-du-programme-defense",
-          "lead": "18. Éric Zemmour, « Présentation du programme Défense », 17 février 2022 (campagne présidentielle 2022, page toujours en ligne)",
+          "label": "17. Éric Zemmour, « Présentation du programme Défense », 17 février 2022 (campagne présidentielle 2022, page toujours en ligne). https://www.ericzemmour.fr/presentation-du-programme-defense",
+          "lead": "17. Éric Zemmour, « Présentation du programme Défense », 17 février 2022 (campagne présidentielle 2022, page toujours en ligne)",
           "links": [
             {
               "label": "https://www.ericzemmour.fr/presentation-du-programme-defense",

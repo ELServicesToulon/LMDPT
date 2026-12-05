@@ -232,7 +232,7 @@ describe('analyses', () => {
     expect(quitterOtanEtapes.tags).toContain('doe');
     expect(quitterOtanEtapes.description.length).toBeLessThanOrEqual(200);
     expect(quitterOtanEtapes.hues).toHaveLength(5);
-    expect(quitterOtanEtapes.sources_groups[0]?.items).toHaveLength(18);
+    expect(quitterOtanEtapes.sources_groups[0]?.items).toHaveLength(17);
     const doe = quitterOtanEtapes.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');
     expect(getAnalysis('quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes')?.href).toBe(
