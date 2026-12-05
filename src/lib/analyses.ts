@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
 import supprimerRegionsPromesses from '../data/analyses/supprimer-les-regions-ce-que-promettent-vraiment-les-candidats.json';
 import lisnardIfopHuitQuinze from '../data/analyses/lisnard-de-8-a-15-ce-que-mesure-le-sondage-ifop.json';
@@ -80,6 +81,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: quitterOtanEtapes.slug,
+    title: quitterOtanEtapes.title,
+    description: quitterOtanEtapes.description,
+    date: quitterOtanEtapes.date,
+    published: quitterOtanEtapes.date,
+    updated: quitterOtanEtapes.updated,
+    href: '/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes',
+    cover: uneCover(
+      'quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes',
+      'Aquarelle d’une maison ancienne en pierre claire au bord d’un quai, au crépuscule : au rez-de-chaussée, une porte en bois fermée éclairée par une lanterne ; à l’étage, une porte-fenêtre grande ouverte sur un balcon en fer forgé, avec deux chaises vides et un rideau blanc qui s’échappe au vent ; à droite, une passerelle en bois mène à une barque amarrée sur une mer calme, sous un ciel orangé et bleu nuit.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: iaFonctionnairesChiffres.slug,
     title: iaFonctionnairesChiffres.title,
