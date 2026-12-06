@@ -466,7 +466,7 @@ describe('cartesClinDoeil', () => {
     expect(cartes.semaine?.title).toBe('Ce qui a bougé cette semaine');
     expect(cartes.semaine?.uneTitle).toBe(suivante!.cardTitle ?? suivante!.title);
     expect(cartes.semaine?.uneTitle).toBe(
-      'Supprimer les régions ? Ce que Lisnard, Mélenchon et Le Pen promettent vraiment',
+      'Moins de fonctionnaires grâce à l’IA : ce que valent les chiffres de Retailleau, Philippe et Attal',
     );
     expect(cartes.semaine?.uneTitle).not.toMatch(/\d+\s*%/);
     expect(cartes.semaine?.href).toBe(suivante!.href);
