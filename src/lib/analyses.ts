@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import derniereCampagneLePen from '../data/analyses/derniere-campagne-le-pen-l-avait-deja-dit-en-2022.json';
 import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
 import supprimerRegionsPromesses from '../data/analyses/supprimer-les-regions-ce-que-promettent-vraiment-les-candidats.json';
@@ -81,6 +82,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: derniereCampagneLePen.slug,
+    title: derniereCampagneLePen.title,
+    description: derniereCampagneLePen.description,
+    date: derniereCampagneLePen.date,
+    published: derniereCampagneLePen.date,
+    updated: derniereCampagneLePen.updated,
+    href: '/analyses/derniere-campagne-le-pen-l-avait-deja-dit-en-2022',
+    cover: uneCover(
+      'derniere-campagne-le-pen-l-avait-deja-dit-en-2022',
+      'Aquarelle : au bout d’un couloir aux murs crème et au parquet de bois, une porte verte entrouverte laisse passer un rai de lumière dorée ; à côté, un manteau sombre pend à un portemanteau au-dessus d’une valise fermée, et une fenêtre montre un ciel de crépuscule.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: quitterOtanEtapes.slug,
     title: quitterOtanEtapes.title,
