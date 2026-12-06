@@ -8,7 +8,7 @@
   "kicker": "Enquête et analyse · La rédaction · 5 décembre 2026",
   "author": "La rédaction",
   "author_role": "Rédaction LMDPT",
-  "chapo": "Au débat sur l’intelligence artificielle organisé vendredi par BFMTV, selon BFMTV, Bruno Retailleau a jugé possible de supprimer jusqu’à 150 000 postes de fonctionnaires grâce à l’IA ; Édouard Philippe en annonce 250 000, Gabriel Attal 100 000, l’IA en appui. Personne ne parle de licencier : tout passe par des départs à la retraite non remplacés. À la source, les chiffres bougent. Le livret de Bruno Retailleau en annonçait 125 000 en juillet, pour la même économie de 7,5 milliards d’euros par an ; le programme d’Édouard Philippe réserve le non-remplacement aux « fonctions de bureau », quand son calcul, sur LCI, porte sur l’ensemble des 750 000 départs attendus. Face à eux, Marine Le Pen refuse de licencier des fonctionnaires et veut les rendre plus efficaces ; Raphaël Glucksmann s’oppose à la suppression de postes.",
+  "chapo": "Au débat sur l’intelligence artificielle organisé vendredi par BFMTV, selon BFMTV, Bruno Retailleau a jugé possible de supprimer jusqu’à 150 000 postes de fonctionnaires grâce à l’IA ; Édouard Philippe en annonce 250 000, Gabriel Attal 100 000, l’IA en appui. Personne ne parle de licencier : tout passe par des départs non remplacés, surtout à la retraite, et, chez Gabriel Attal, par des départs volontaires. À la source, les chiffres bougent. Le livret de Bruno Retailleau en annonçait 125 000 en juillet, pour la même économie de 7,5 milliards d’euros par an ; le programme d’Édouard Philippe réserve le non-remplacement aux « fonctions de bureau », quand son calcul, sur LCI, porte sur l’ensemble des 750 000 départs attendus. Face à eux, Marine Le Pen refuse de licencier des fonctionnaires et veut les rendre plus efficaces ; Raphaël Glucksmann s’oppose à la suppression de postes.",
   "description": "Retailleau, Philippe et Attal veulent réduire les effectifs publics grâce à l’IA ; Le Pen et Glucksmann s’y opposent. Ce que disent vraiment leurs documents et leurs chiffres.",
   "disclaimer": "Cette analyse rapporte des programmes, des déclarations, des documents officiels et des récits de presse tels que publiés par leurs auteurs. Les propos tenus au débat du 4 décembre sont rapportés d’après le direct et le compte rendu de BFMTV, organisatrice du débat ; ceux d’Édouard Philippe sur LCI d’après la transcription publiée par Droite TV. Les positions de Marine Le Pen à VivaTech et de David Lisnard sur la réglementation sont rapportées d’après BFMTV avec l’AFP. Les passages marqués « analyse LMDPT » ou « calcul LMDPT » sont des interprétations ou des calculs de la rédaction. Aucun sondage n’est utilisé.",
   "tags": [
@@ -20,13 +20,13 @@
     "etat",
     "doe"
   ],
-  "x_hook": "Au débat sur l’intelligence artificielle organisé vendredi par BFMTV, selon BFMTV, Bruno Retailleau a jugé possible de supprimer jusqu’à 150 000 postes de fonctionnaires grâce à l’IA ; Édouard Philippe en annonce 250 000, Gabriel Attal 100 000, l’IA en appui. Personne ne parle de licencier : tout passe par des départs à la retraite non remplacés. À la source, les chiffres bougent. Le livret de Bruno Retailleau en annonçait 125 000 en juillet, pour la même économie de 7,5 milliards d’euros par an ; le programme d’Édouard Philippe réserve le non-remplacement aux « fonctions de bureau », quand son calcul, sur LCI, porte sur l’ensemble des 750 000 départs attendus. Face à eux, Marine Le Pen refuse de licencier des fonctionnaires et veut les rendre plus efficaces ; Raphaël Glucksmann s’oppose à la suppression de postes.",
+  "x_hook": "Au débat sur l’intelligence artificielle organisé vendredi par BFMTV, selon BFMTV, Bruno Retailleau a jugé possible de supprimer jusqu’à 150 000 postes de fonctionnaires grâce à l’IA ; Édouard Philippe en annonce 250 000, Gabriel Attal 100 000, l’IA en appui. Personne ne parle de licencier : tout passe par des départs non remplacés, surtout à la retraite, et, chez Gabriel Attal, par des départs volontaires. À la source, les chiffres bougent. Le livret de Bruno Retailleau en annonçait 125 000 en juillet, pour la même économie de 7,5 milliards d’euros par an ; le programme d’Édouard Philippe réserve le non-remplacement aux « fonctions de bureau », quand son calcul, sur LCI, porte sur l’ensemble des 750 000 départs attendus. Face à eux, Marine Le Pen refuse de licencier des fonctionnaires et veut les rendre plus efficaces ; Raphaël Glucksmann s’oppose à la suppression de postes.",
   "hues": [
     {
       "slug": "moins-d-agents",
       "label": "Moins d’agents grâce à l’IA",
       "color": "#3d5a8a",
-      "rationale": "Retailleau (« 150 000 départs à la retraite non remplacés ») ; Philippe (« Réduire de 250 000 le nombre de postes de fonctionnaires ») ; Attal, avec l’IA en appui (« Supprimer cent mille postes dans l’État et les collectivités »)."
+      "rationale": "Retailleau (« 150 000 départs à la retraite non remplacés ») ; Philippe (« Réduire de 250 000 le nombre de postes de fonctionnaires ») ; Attal, avec l’IA en appui (« Supprimer cent mille postes dans l’État et les collectivités, par départs volontaires et non-remplacement, sans licenciement »)."
     },
     {
       "slug": "memes-effectifs",
@@ -120,7 +120,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Gabriel Attal est le plus modeste des trois. Sa mesure : « Supprimer cent mille postes dans l’État et les collectivités, par départs volontaires et non-remplacement, sans licenciement ». L’IA n’y est pas la cause de la baisse, mais l’outil pour la supporter : la réduction doit s’accompagner d’un « recours massif à l’intelligence artificielle dans les administrations, pour gagner en efficacité » ([programme de Gabriel Attal](https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins))."
+          "text": "Gabriel Attal est le plus modeste des trois. Sa mesure : « Supprimer cent mille postes dans l’État et les collectivités, par départs volontaires et non-remplacement, sans licenciement ». La baisse « passe par un plan de départs volontaires accompagné d’une prime de départ, combiné au non-remplacement d’une partie des fonctionnaires qui partent à la retraite ». L’IA n’y est pas la cause de la baisse, mais l’outil pour la supporter : la réduction doit s’accompagner d’un « recours massif à l’intelligence artificielle dans les administrations, pour gagner en efficacité » ([programme de Gabriel Attal](https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins))."
         },
         {
           "type": "p",
@@ -162,7 +162,7 @@
         },
         {
           "type": "p",
-          "text": "Ces trois plans ont un point commun : ils passent tous par les départs à la retraite. L’IA y sert de justification. Aucun des documents lus ne mesure, service par service, ce que l’IA ferait gagner ; le livret de Bruno Retailleau est le seul à exposer une méthode, avec une hypothèse de 10 % ([livret IA de Bruno Retailleau](https://www.avecretailleau.fr/api/media/file/LR_IA.pdf)). Le reste relève de la promesse, ce qui n’en fait pas une promesse fausse, mais une promesse à vérifier (analyse LMDPT)."
+          "text": "Ces trois plans ont un point commun : ils passent par des départs non remplacés, surtout à la retraite, et, chez Gabriel Attal, aussi par des départs volontaires. L’IA y sert de justification. Aucun des documents lus ne mesure, service par service, ce que l’IA ferait gagner ; le livret de Bruno Retailleau est le seul à exposer une méthode, avec une hypothèse de 10 % ([livret IA de Bruno Retailleau](https://www.avecretailleau.fr/api/media/file/LR_IA.pdf)). Le reste relève de la promesse, ce qui n’en fait pas une promesse fausse, mais une promesse à vérifier (analyse LMDPT)."
         }
       ]
     },
@@ -173,7 +173,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Quatre questions diront si ces chiffres sont des plans ou des slogans. Bruno Retailleau dira-t-il lequel de ses deux chiffres, 125 000 ou 150 000 départs non remplacés, il retient, et pour quelle économie ? Édouard Philippe dira-t-il si son non-remplacement d’un départ sur trois vise tous les métiers ou seulement les bureaux ? Gabriel Attal dira-t-il quels ministères et quelles collectivités porteront ses 100 000 postes ? En face, Marine Le Pen dira-t-elle d’où viennent ses économies sans suppression de postes ? D’ici là, une certitude : l’IA ne supprime aucun poste toute seule, ce sont les départs à la retraite non remplacés qui le font (analyse LMDPT)."
+          "text": "Quatre questions diront si ces chiffres sont des plans ou des slogans. Bruno Retailleau dira-t-il lequel de ses deux chiffres, 125 000 ou 150 000 départs non remplacés, il retient, et pour quelle économie ? Édouard Philippe dira-t-il si son non-remplacement d’un départ sur trois vise tous les métiers ou seulement les bureaux ? Gabriel Attal dira-t-il quels ministères et quelles collectivités porteront ses 100 000 postes ? En face, Marine Le Pen dira-t-elle d’où viennent ses économies sans suppression de postes ? D’ici là, une certitude : l’IA ne supprime aucun poste toute seule, ce sont les départs non remplacés, surtout à la retraite, qui le font, et, chez Gabriel Attal, aussi les départs volontaires (analyse LMDPT)."
         }
       ]
     },
@@ -206,7 +206,7 @@
           [
             "Attal / Renaissance",
             "Moins d’agents, l’IA en appui",
-            "Candidat. Programme : « Supprimer cent mille postes dans l’État et les collectivités », avec un « recours massif à l’intelligence artificielle » ; Éducation nationale, Armées, Justice et Intérieur épargnés.",
+            "Candidat. Programme : « Supprimer cent mille postes dans l’État et les collectivités, par départs volontaires et non-remplacement, sans licenciement », avec un « recours massif à l’intelligence artificielle » ; Éducation nationale, Armées, Justice et Intérieur épargnés.",
             "[9]"
           ],
           [
@@ -235,7 +235,7 @@
           ]
         ]
       },
-      "note": "Badge des courants, lu au regard de la thèse (l’IA sert de justification à des baisses d’effectifs qui passent toutes par les départs à la retraite non remplacés, et les chiffres avancés varient d’un document à l’autre) : Moins d’agents grâce à l’IA (Retailleau, Philippe ; Attal, avec l’IA en appui). Pas de suppression de postes défendue, agents plus disponibles (Le Pen, Glucksmann). Partager les gains en temps de travail (Mélenchon). Pas de chiffrage trouvé au 04/12 (Lisnard)."
+      "note": "Badge des courants, lu au regard de la thèse (l’IA sert de justification à des baisses d’effectifs qui passent par des départs non remplacés, surtout à la retraite, et, chez Gabriel Attal, aussi par des départs volontaires, et les chiffres avancés varient d’un document à l’autre) : Moins d’agents grâce à l’IA (Retailleau, Philippe ; Attal, avec l’IA en appui). Pas de suppression de postes défendue, agents plus disponibles (Le Pen, Glucksmann). Partager les gains en temps de travail (Mélenchon). Pas de chiffrage trouvé au 04/12 (Lisnard)."
     }
   ],
   "sources_intro": "Documents cités dans l’article.",
