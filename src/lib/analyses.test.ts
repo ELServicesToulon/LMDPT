@@ -239,7 +239,7 @@ describe('analyses', () => {
     expect(logementRousselPhilippe.tags).toContain('doe');
     expect(logementRousselPhilippe.description.length).toBeLessThanOrEqual(200);
     expect(logementRousselPhilippe.hues).toHaveLength(5);
-    expect(logementRousselPhilippe.sources_groups[0]?.items).toHaveLength(9);
+    expect(logementRousselPhilippe.sources_groups[0]?.items).toHaveLength(10);
     const doe = logementRousselPhilippe.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');
     expect(getAnalysis('logement-roussel-philippe-pas-les-memes-chemins')?.href).toBe(
