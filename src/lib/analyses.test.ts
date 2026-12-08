@@ -227,13 +227,13 @@ describe('analyses', () => {
     );
   });
 
-  it('enquête Logement : Roussel et Philippe visent le même objectif, « mais nous ne prenons pas les mêmes chemins » du 9 décembre en une, sources, boîte DOE', () => {
+  it('enquête Logement : Roussel et Philippe visent un objectif proche, « mais nous ne prenons pas les mêmes chemins » du 9 décembre en une, sources, boîte DOE', () => {
     expect(logementRousselPhilippe.slug).toBe(
       'logement-roussel-philippe-pas-les-memes-chemins',
     );
     expect(logementRousselPhilippe.date).toBe('2026-12-09');
     expect(logementRousselPhilippe.title).toBe(
-      'Logement : Roussel et Philippe visent le même objectif, « mais nous ne prenons pas les mêmes chemins »',
+      'Logement : Roussel et Philippe visent un objectif proche, « mais nous ne prenons pas les mêmes chemins »',
     );
     expect(logementRousselPhilippe.author).toBe('La rédaction');
     expect(logementRousselPhilippe.tags).toContain('doe');
