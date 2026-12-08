@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import logementRousselPhilippe from '../data/analyses/logement-roussel-philippe-pas-les-memes-chemins.json';
 import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
 import supprimerRegionsPromesses from '../data/analyses/supprimer-les-regions-ce-que-promettent-vraiment-les-candidats.json';
@@ -81,6 +82,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: logementRousselPhilippe.slug,
+    title: logementRousselPhilippe.title,
+    description: logementRousselPhilippe.description,
+    date: logementRousselPhilippe.date,
+    published: logementRousselPhilippe.date,
+    updated: logementRousselPhilippe.updated,
+    href: '/analyses/logement-roussel-philippe-pas-les-memes-chemins',
+    cover: uneCover(
+      'logement-roussel-philippe-pas-les-memes-chemins',
+      'Aquarelle : au premier plan, un chemin de terre claire se sépare en deux routes qui s’éloignent l’une de l’autre à travers des champs, des haies et un petit bois bordé de murets de pierre ; au loin, elles se rejoignent devant une même petite maison de campagne en pierre claire, au toit de tuiles rousses et aux volets bleus, sous un ciel pâle orangé et bleu.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: quitterOtanEtapes.slug,
     title: quitterOtanEtapes.title,
