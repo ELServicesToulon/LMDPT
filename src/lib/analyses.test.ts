@@ -245,7 +245,9 @@ describe('analyses', () => {
     expect(datesPresidentielleMacron.author).toBe('La rédaction');
     expect(datesPresidentielleMacron.tags).toContain('doe');
     expect(datesPresidentielleMacron.description.length).toBeLessThanOrEqual(200);
-    expect(datesPresidentielleMacron.hues).toHaveLength(4);
+    expect(datesPresidentielleMacron.hues).toHaveLength(5);
+    expect(datesPresidentielleMacron.hues.map((hue) => hue.label)).toContain('Changer les dates');
+    expect(datesPresidentielleMacron.preamble).toContain('Notre [Une du 27 novembre]');
     expect(datesPresidentielleMacron.sources_groups[0]?.items).toHaveLength(16);
     const doe = datesPresidentielleMacron.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');

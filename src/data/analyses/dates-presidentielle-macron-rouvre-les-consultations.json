@@ -24,7 +24,13 @@
       "slug": "avancer-une-semaine",
       "label": "Avancer d’une semaine",
       "color": "#162561",
-      "rationale": "Retailleau (recours au Conseil constitutionnel, 4 décembre ; « Mieux vaut tard que jamais », 9 décembre) ; Lisnard (26 novembre, et argument des Outre-mer le 9 décembre) ; RN par Louis Aliot (25 octobre) ; Glucksmann (2 novembre)."
+      "rationale": "Retailleau (recours au Conseil constitutionnel, 4 décembre ; « Mieux vaut tard que jamais », 9 décembre)."
+    },
+    {
+      "slug": "changer-les-dates",
+      "label": "Changer les dates",
+      "color": "#3b5bdb",
+      "rationale": "Lisnard (26 novembre, et argument des Outre-mer le 9 décembre) ; RN par Louis Aliot (25 octobre) ; Glucksmann (2 novembre)."
     },
     {
       "slug": "critique-date",
@@ -45,6 +51,7 @@
       "rationale": "Attal : aucune déclaration datée sur les dates du scrutin trouvée au 9 décembre."
     }
   ],
+  "preamble": "Notre [Une du 27 novembre](https://lemediadupremiertour.fr/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral/) posait le débat ; le fait nouveau, c’est la réouverture des consultations, et l’angle des Outre-mer.",
   "sections": [
     {
       "kind": "prose",
@@ -167,19 +174,19 @@
           ],
           [
             "Lisnard / Nouvelle Énergie",
-            "Avancer d’une semaine, argument des Outre-mer",
+            "Changer les dates, argument des Outre-mer",
             "Candidat. Le 26 novembre, il rejoint « l’appel à changer les dates ». Le 9 décembre, sur X : le second tour tomberait le samedi 1er mai « notamment aux Antilles françaises, en Guyane, en Polynésie. Ce n’est pas respectueux ». Selon 20 Minutes, il salue l’annonce des nouvelles consultations.",
             "[15][6][3]"
           ],
           [
             "Le Pen / RN",
-            "Avancer d’une semaine (cadre du parti)",
+            "Changer les dates (cadre du parti)",
             "Candidate. Position exprimée par Louis Aliot, le 25 octobre : « La neutralité et la sérénité qui doivent prévaloir avant le vote du dimanche seront nécessairement rompues » par les manifestations du 1er-Mai. Aucune déclaration de Marine Le Pen elle-même sur ce point trouvée au 9 décembre.",
             "[14]"
           ],
           [
             "Glucksmann / Place publique",
-            "Avancer d’une semaine",
+            "Changer les dates",
             "Candidat. Selon Le Parisien (2 novembre), il juge un décalage judicieux « vu l’état de polarisation, vu l’état de détestation, vu l’état de violence dans la société ».",
             "[13]"
           ],
@@ -191,7 +198,7 @@
           ],
           [
             "Mélenchon / LFI",
-            "Ne pas changer les règles en cours de partie",
+            "Ne pas changer les règles en cours de partie (cadre du parti)",
             "Candidat. Selon 20 Minutes (9 décembre), Manuel Bompard, coordinateur de LFI, a dit n’être « pas très à l’aise » avec l’idée de « changer les règles du jeu alors que la partie a commencé ».",
             "[3]"
           ],
@@ -203,7 +210,7 @@
           ]
         ]
       },
-      "note": "Badge des courants, lu au regard de la thèse (le gouvernement rouvre les consultations sans promettre de changer les dates ; chaque option a sa contrainte, le 1er-Mai d’un côté, les vacances scolaires de l’autre) : Avancer d’une semaine (Retailleau, Lisnard, RN par Louis Aliot, Glucksmann). Critique de la date retenue (Philippe). Ne pas changer les règles en cours de partie (LFI par Manuel Bompard). Pas de position trouvée au 09/12 (Attal)."
+      "note": "Badge des courants, lu au regard de la thèse (le gouvernement rouvre les consultations sans promettre de changer les dates ; chaque option a sa contrainte, le 1er-Mai d’un côté, les vacances scolaires de l’autre) : Avancer d’une semaine (Retailleau). Changer les dates (Lisnard, RN par Louis Aliot, Glucksmann). Critique de la date retenue (Philippe). Ne pas changer les règles en cours de partie (LFI par Manuel Bompard). Pas de position trouvée au 09/12 (Attal)."
     },
     {
       "kind": "prose",

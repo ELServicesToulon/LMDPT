@@ -96,6 +96,12 @@ const keywords = [
   <StickyToc title="Sommaire" items={tocItems} />
 
   {
+    'preamble' in data && data.preamble ? (
+      <p set:html={renderAnalysisInline(data.preamble)} />
+    ) : null
+  }
+
+  {
     sections.map((section) => {
       if (section.kind === 'candidats') {
         return (
