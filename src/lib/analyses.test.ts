@@ -8,7 +8,7 @@ import ecolesJournalisme from '../data/analyses/ecoles-journalisme-pluralite.jso
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import lisnardAbonnes from '../data/analyses/lisnard-abonnes-electeurs.json';
 import revolutionRevolte from '../data/analyses/on-a-vole-la-revolution-puis-la-revolte.json';
-import ecologistesVotentAccordLfi from '../data/analyses/ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme.json';
+import ecologistesVotentAccordLfi from '../data/analyses/ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme.json';
 import logementRousselPhilippe from '../data/analyses/logement-roussel-philippe-pas-les-memes-chemins.json';
 import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
@@ -77,7 +77,7 @@ describe('analyses', () => {
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).not.toContain('on-a-vole-la-revolution-puis-la-revolte');
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).toContain('lisnard-abonnes-electeurs');
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).toContain(
-      'ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme',
+      'ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme',
     );
     expect(ANALYSIS_CATALOG.map((a) => a.slug)).toContain(
       'logement-roussel-philippe-pas-les-memes-chemins',
@@ -150,7 +150,7 @@ describe('analyses', () => {
       'chronique-manusk-fiction-demission-macron',
     );
     expect(ANALYSIS_CATALOG[0]?.slug).toBe(
-      'ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme',
+      'ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme',
     );
     expect(ANALYSIS_CATALOG[1]?.slug).toBe(
       'logement-roussel-philippe-pas-les-memes-chemins',
@@ -234,13 +234,13 @@ describe('analyses', () => {
     );
   });
 
-  it('enquête Les Écologistes votent l’accord avec LFI. Tondelier : ils « sont et resteront très exigeants et vigilants » sur l’antisémitisme du 11 décembre en une, sources, boîte DOE', () => {
+  it('enquête Les Écologistes votent sur l’accord avec LFI. Tondelier : les Écologistes « resteront très exigeants et vigilants » sur l’antisémitisme du 11 décembre en une, sources, boîte DOE', () => {
     expect(ecologistesVotentAccordLfi.slug).toBe(
-      'ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme',
+      'ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme',
     );
     expect(ecologistesVotentAccordLfi.date).toBe('2026-12-11');
     expect(ecologistesVotentAccordLfi.title).toBe(
-      'Les Écologistes votent l’accord avec LFI. Tondelier : ils « sont et resteront très exigeants et vigilants » sur l’antisémitisme',
+      'Les Écologistes votent sur l’accord avec LFI. Tondelier : les Écologistes « resteront très exigeants et vigilants » sur l’antisémitisme',
     );
     expect(ecologistesVotentAccordLfi.author).toBe('La rédaction');
     expect(ecologistesVotentAccordLfi.tags).toContain('doe');
@@ -249,8 +249,8 @@ describe('analyses', () => {
     expect(ecologistesVotentAccordLfi.sources_groups[0]?.items).toHaveLength(8);
     const doe = ecologistesVotentAccordLfi.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');
-    expect(getAnalysis('ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme')?.href).toBe(
-      '/analyses/ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme',
+    expect(getAnalysis('ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme')?.href).toBe(
+      '/analyses/ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme',
     );
   });
 

@@ -8,7 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
-import ecologistesVotentAccordLfi from '../data/analyses/ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme.json';
+import ecologistesVotentAccordLfi from '../data/analyses/ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme.json';
 import logementRousselPhilippe from '../data/analyses/logement-roussel-philippe-pas-les-memes-chemins.json';
 import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
@@ -90,10 +90,10 @@ export const ANALYSIS_CATALOG: AnalysisSummary[] = [
     date: ecologistesVotentAccordLfi.date,
     published: ecologistesVotentAccordLfi.date,
     updated: ecologistesVotentAccordLfi.updated,
-    href: '/analyses/ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme',
+    href: '/analyses/ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme',
     cover: uneCover(
-      'ecologistes-votent-accord-lfi-coalition-tres-exigeante-antisemitisme',
-      'Aquarelle : sur une table en bois clair, devant une fenêtre ouverte sur un ciel d’hiver, une urne électorale transparente et vide, une pile de bulletins pliés vierges, un téléphone posé face contre la table, et une feuille verte.',
+      'ecologistes-votent-sur-accord-lfi-tondelier-vigilants-antisemitisme',
+      'Aquarelle : sur une table en bois clair, devant une fenêtre ouverte sur un ciel d’hiver, une urne électorale transparente et vide, une pile de bulletins pliés vierges, un téléphone posé à plat, écran contre la table, et une feuille verte.',
       'Illustration générée par IA',
     ),
   },
