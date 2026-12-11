@@ -245,8 +245,8 @@ describe('analyses', () => {
     expect(nationalitePeriodeEssai.author).toBe('La rédaction');
     expect(nationalitePeriodeEssai.tags).toContain('doe');
     expect(nationalitePeriodeEssai.description.length).toBeLessThanOrEqual(200);
-    expect(nationalitePeriodeEssai.hues).toHaveLength(7);
-    expect(nationalitePeriodeEssai.sources_groups[0]?.items).toHaveLength(10);
+    expect(nationalitePeriodeEssai.hues).toHaveLength(6);
+    expect(nationalitePeriodeEssai.sources_groups[0]?.items).toHaveLength(9);
     const doe = nationalitePeriodeEssai.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');
     expect(getAnalysis('nationalite-periode-d-essai-lisnard-pourquoi-pas-glucksmann')?.href).toBe(
