@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * CNAME lmdpt.iarbre.org → elservices toulon.github.io (GitHub Pages).
- * Jeton : IARBE_CLOUDFLARE_API_TOKEN ou résolution Bitwarden via mediconvoi/backend.
+ * Jeton : CLOUDFLARE_API_TOKEN / CLOUDFLARE_API_TOKEN_SECRET_ID (canonique), résolution Bitwarden via
+ * mediconvoi/backend, puis repli IARBE_CLOUDFLARE_API_TOKEN (déprécié).
  *
  * Usage : npm run dns:iarbre
  * Dry-run : npm run dns:iarbre -- --dry-run
@@ -25,8 +26,10 @@ function loadEnvFiles() {
 }
 
 async function resolveCloudflareToken() {
-  const direct = (process.env.IARBE_CLOUDFLARE_API_TOKEN || process.env.CLOUDFLARE_API_TOKEN || "").trim();
-  if (direct) return direct;
+  // Nom canonique d'abord : CLOUDFLARE_API_TOKEN (clair), puis le résolveur Mediconvoi
+  // (CLOUDFLARE_API_TOKEN_SECRET_ID, Bitwarden), et seulement ensuite l'ancien nom IARBE_CLOUDFLARE_API_TOKEN.
+  const canonical = (process.env.CLOUDFLARE_API_TOKEN || "").trim();
+  if (canonical) return canonical;
 
   const backendDir = path.resolve(REPO_ROOT, "..", "Mediconvoi", "backend");
   const resolver = path.join(backendDir, "scripts", "resolve-iarbre-cloudflare-token.ts");
@@ -44,7 +47,15 @@ async function resolveCloudflareToken() {
     env: process.env,
   });
   const token = (res.stdout || "").trim().split(/\s+/).pop();
-  return token && token.length > 20 ? token : null;
+  if (token && token.length > 20) return token;
+
+  // Repli déprécié : ancien nom en clair, seulement si le nom canonique n'a rien donné.
+  const legacy = (process.env.IARBE_CLOUDFLARE_API_TOKEN || "").trim();
+  if (legacy) {
+    console.warn("[DNS] IARBE_CLOUDFLARE_API_TOKEN est déprécié : utiliser CLOUDFLARE_API_TOKEN_SECRET_ID (nom canonique).");
+    return legacy;
+  }
+  return null;
 }
 
 async function upsertCname(headers, zoneId) {
