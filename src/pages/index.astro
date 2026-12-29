@@ -10,6 +10,7 @@ import { formatXHandle, xForAffiliation, xForCandidate } from '../lib/x-officiel
 import DualAssembleeCompare from '../components/DualAssembleeCompare.astro';
 import DailyVisuals from '../components/DailyVisuals.astro';
 import ApercuCampagne from '../components/ApercuCampagne.astro';
+import CompteARebours from '../components/CompteARebours.astro';
 import UneDuJour from '../components/UneDuJour.astro';
 import EditorialCard from '../components/EditorialCard.astro';
 import SheetTabs from '../components/SheetTabs.astro';
@@ -117,8 +118,8 @@ const countDeclarees = candidaturesDeclarees.entries.filter(
       <a class="btn btn-secondary" href="/atlas/">Atlas des scrutins</a>
     </div>
     <p class="home-meta meta">
-      1er tour 2027&nbsp;: <strong>18 avril</strong> · 2e tour&nbsp;: <strong>2 mai</strong> ·
-      data.gouv / Ministère de l’Intérieur
+      1er tour 2027&nbsp;: <strong>11 avril</strong> · 2e tour&nbsp;: <strong>25 avril</strong> ·
+      <a href="https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles" rel="noopener noreferrer">dates annoncées par l’Élysée le 23/12/2026 (info.gouv.fr)</a>
     </p>
   </div>
   {
@@ -135,6 +136,8 @@ const countDeclarees = candidaturesDeclarees.entries.filter(
       </section>
     )
   }
+  <CompteARebours />
+
   <ApercuCampagne />
 
   <!-- Manifeste court — renforce le 5 s test -->
@@ -252,7 +255,7 @@ const countDeclarees = candidaturesDeclarees.entries.filter(
       <a href="/analyses/presidentielle-2027-preparation/">Présidentielle 2027 : calendrier officiel & veille</a>
     </h3>
     <p>
-      1er tour le <strong>18 avril 2027</strong>. Calendrier validé, candidatures en cours, programmes partiels intégrés (Attal, Bardella, Le Pen, Mélenchon, PS...).
+      1er tour le <strong>11 avril 2027</strong>, second tour le <strong>25 avril 2027</strong> (dates annoncées par l’Élysée le 23/12/2026). Calendrier validé, candidatures en cours, programmes partiels intégrés (Attal, Bardella, Le Pen, Mélenchon, PS...).
     </p>
     <p class="meta">
       <a href="/analyses/presidentielle-2027-preparation/">Lire le dossier complet 2027 →</a> · 
