@@ -220,14 +220,14 @@
     },
     {
       "id": "premier-tour",
-      "date": "2027-04-18",
+      "date": "2027-04-11",
       "label": "Premier tour de l'élection présidentielle (date retenue en Conseil des ministres le 1er juillet 2026 ; décret de convocation encore à paraître).",
       "source_label": "Service-Public.fr, 2 juillet 2026",
       "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
     },
     {
       "id": "second-tour",
-      "date": "2027-05-02",
+      "date": "2027-04-25",
       "label": "Second tour de l'élection présidentielle (date retenue en Conseil des ministres le 1er juillet 2026 ; décret de convocation encore à paraître).",
       "source_label": "Service-Public.fr, 2 juillet 2026",
       "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
@@ -239,12 +239,12 @@
     "mise_au_point": null,
     "scrutins_a_masquer": [
       {
-        "date": "2027-04-18",
+        "date": "2027-04-11",
         "label": "Premier tour de l'élection présidentielle",
         "statut": "à confirmer par décret de convocation"
       },
       {
-        "date": "2027-05-02",
+        "date": "2027-04-25",
         "label": "Second tour de l'élection présidentielle",
         "statut": "à confirmer par décret de convocation"
       }

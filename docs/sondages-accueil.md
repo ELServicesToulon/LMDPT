@@ -22,7 +22,7 @@ Les notices portent les mentions de l’article 2 de la loi n° 77-808 (institut
 
 Pour chaque dimanche de scrutin listé dans `sondage.scrutins_a_masquer`, le bloc est masqué du samedi 00:00 au dimanche 20:00 exclus, heure de Paris (`fin_masquage_heure`). Vendredi 23:59 : visible. Samedi 00:00 : masqué. Dimanche 19:59 : masqué. Dimanche 20:00 : visible.
 
-Les dates 2027-04-18 et 2027-05-02 portent le statut « à confirmer par décret de convocation ».
+Les dates 2027-04-11 et 2027-04-25 portent le statut « à confirmer par décret de convocation ».
 
 Au build, `sondage.masquer: true` masque le bloc dans le HTML. Le script navigateur applique la même règle en Europe/Paris (`data-scrutins`, `data-fin-masquage`), sans `getHours()` local.
 
