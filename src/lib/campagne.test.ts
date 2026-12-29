@@ -412,7 +412,7 @@ describe('prochaineDateCle et mentionDecretConvocation', () => {
   it('le 18 novembre 2026, prochaine = clôture des parrainages, sans mention décret', () => {
     const next = prochaineDateCle(data.dates, new Date('2026-11-18T12:00:00+01:00'));
     expect(next?.id).toBe('cloture-parrainages');
-    expect(next?.date).toBe('2027-03-12');
+    expect(next?.date).toBe('2027-03-05');
     expect(mentionDecretConvocation(next!, scrutins)).toBeNull();
   });
 
