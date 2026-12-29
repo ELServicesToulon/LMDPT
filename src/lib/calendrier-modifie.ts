@@ -5,7 +5,7 @@ export const CALENDRIER_MODIFIE_LE = '2026-12-23';
 export const CALENDRIER_SOURCE_URL =
   'https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles';
 export const CALENDRIER_BANDEAU =
-  'Calendrier modifié le 23/12/2026 : 1er tour le 11 avril, 2nd tour le 25 avril';
+  "Dates annoncées par l'Élysée le 23/12/2026 : 1er tour le 11 avril, 2nd tour le 25 avril";
 
 /**
  * Ancien calendrier : 1er tour le 18 avril 2027, 2nd tour le 2 mai 2027,
@@ -34,13 +34,25 @@ export function mentionneAncienCalendrier(html: string): boolean {
   return /datetime=["']2027-(?:04-18|05-02|03-12)/i.test(html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' '));
 }
 
+function cheminExclu(pathname: string): boolean {
+  const path = pathname.replace(/\/+$/, '');
+  return [...SLUGS_EXCLUS].some((slug) => path === '/analyses/' + slug);
+}
+
 export function afficherBandeauCalendrier(opts: {
   pathname: string;
   published: string | undefined;
   html: string;
 }): boolean {
-  return analyseAncienne(opts.pathname, opts.published) && mentionneAncienCalendrier(opts.html);
+  return (
+    !cheminExclu(opts.pathname) &&
+    analyseAncienne(opts.pathname, opts.published) &&
+    mentionneAncienCalendrier(opts.html)
+  );
 }
+
+/** Une du 10/12/2026 corrigée : elle donne déjà les nouvelles dates. */
+const SLUGS_EXCLUS = new Set(['dates-presidentielle-macron-rouvre-les-consultations']);
 
 /** Analyses dont l'ancien calendrier vient de données partagées (programmes). */
 const SLUGS_COMPLEMENTAIRES = new Set(['programmes-comparateur']);
@@ -64,7 +76,8 @@ export function bandeauPourAnalyse(
   root = process.cwd(),
 ): boolean {
   const { pathname, slug, published } = opts;
-  if (!slug || !analyseAncienne(pathname, published)) return false;
+  if (!slug || SLUGS_EXCLUS.has(slug) || cheminExclu(pathname)) return false;
+  if (!analyseAncienne(pathname, published)) return false;
   return (
     SLUGS_COMPLEMENTAIRES.has(slug) ||
     mentionneAncienCalendrier(contenuSourceAnalyse(slug, root))

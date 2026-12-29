@@ -1,4 +1,5 @@
-import { readFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
@@ -44,6 +45,41 @@ describe('bandeau du calendrier modifié', () => {
     ).toBe(false);
   });
 
+  it('exclut la Une du 10/12/2026 corrigée, même si elle rappelle l’ancien calendrier', () => {
+    const slug = 'dates-presidentielle-macron-rouvre-les-consultations';
+    const contenu = 'Anciennes dates : 18 avril et 2 mai 2027. Nouvelles dates : 11 avril et 25 avril 2027.';
+    const root = mkdtempSync(path.join(tmpdir(), 'lmdpt-bandeau-'));
+    try {
+      mkdirSync(path.join(root, 'src/data/analyses'), { recursive: true });
+      for (const name of [slug, 'autre-analyse']) {
+        writeFileSync(
+          path.join(root, 'src/data/analyses', name + '.json'),
+          JSON.stringify({ text: contenu }),
+        );
+      }
+      for (const pathname of ['/analyses/' + slug + '/', '/analyses/' + slug]) {
+        expect(
+          bandeauPourAnalyse({ pathname, slug, published: '2026-12-10' }, root),
+        ).toBe(false);
+        expect(
+          afficherBandeauCalendrier({ pathname, published: '2026-12-10', html: contenu }),
+        ).toBe(false);
+      }
+      expect(
+        bandeauPourAnalyse(
+          {
+            pathname: '/analyses/autre-analyse/',
+            slug: 'autre-analyse',
+            published: '2026-12-10',
+          },
+          root,
+        ),
+      ).toBe(true);
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  });
+
   it('n’affiche pas le bandeau sans mention de l’ancien calendrier, ni hors des analyses', () => {
     expect(pourPage('logement-roussel-philippe-pas-les-memes-chemins')).toBe(false);
     expect(
@@ -84,7 +120,7 @@ describe('bandeau du calendrier modifié', () => {
     expect(layout.match(/data-calendrier-modifie/g)).toHaveLength(1);
     expect(layout).toContain('bandeauPourAnalyse');
     expect(CALENDRIER_BANDEAU).toBe(
-      'Calendrier modifié le 23/12/2026 : 1er tour le 11 avril, 2nd tour le 25 avril',
+      "Dates annoncées par l'Élysée le 23/12/2026 : 1er tour le 11 avril, 2nd tour le 25 avril",
     );
     expect(layout).toContain('href={CALENDRIER_SOURCE_URL}');
     expect(CALENDRIER_SOURCE_URL).toBe(
