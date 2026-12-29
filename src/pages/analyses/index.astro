@@ -7,6 +7,7 @@ import { ANALYSIS_CATALOG } from '../../lib/analyses';
 import { listEditorialPosts } from '../../lib/editorial';
 import renifleur from '../../data/renifleur/latest.json';
 import type { RenifleurSnapshot } from '../../lib/renifleur';
+import { CALENDRIER_SOURCE_URL } from '../../lib/calendrier-modifie';
 
 const analysisPosts = listEditorialPosts().filter((p) => p.kind === 'analyse');
 const bySlug = new Map(analysisPosts.map((p) => [p.slug, p]));
@@ -32,6 +33,7 @@ const feed = renifleur as RenifleurSnapshot;
 
   <section>
     <p class="meta" style="margin-bottom:0.75rem;"><strong>Pour la préparation 2027</strong> : commencez par le <a href="/analyses/assemblee-premier-tour/">simulateur d’Assemblée du Premier Tour</a> (nouveau) et le <a href="/analyses/presidentielle-2027-preparation/">dossier calendrier & programmes</a>.</p>
+    <p class="meta" style="margin-bottom:0.75rem;">Présidentielle 2027 : 1er tour le <time datetime="2027-04-11">11 avril 2027</time> et 2nd tour le <time datetime="2027-04-25">25 avril 2027</time>, <a href={CALENDRIER_SOURCE_URL} rel="noopener noreferrer">dates annoncées par l’Élysée le 23/12/2026 (info.gouv.fr)</a>.</p>
     <h3 class="section-title">Tous les dossiers</h3>
     <ul class="card-grid">
       {

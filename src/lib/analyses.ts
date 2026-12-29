@@ -932,7 +932,7 @@ export const ANALYSIS_CATALOG: AnalysisSummary[] = [
     slug: 'presidentielle-2027-preparation',
     title: 'Présidentielle 2027 — préparation',
     description:
-      'Calendrier officialisé (18 avril / 2 mai 2027), veille factuelle et feuille de route en données ouvertes — sans prédiction ni sondage.',
+      '1er tour le 11 avril 2027 et 2nd tour le 25 avril 2027, dates annoncées par l’Élysée le 23/12/2026. Veille factuelle et feuille de route en données ouvertes — sans prédiction ni sondage.',
     date: '2026-07-02',
     href: '/analyses/presidentielle-2027-preparation',
     cover: uneCover(
