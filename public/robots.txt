@@ -13,9 +13,6 @@ Disallow: /assemblee-influenceurs/
 
 # Sitemaps (Search Console — soumettre l’index en priorité)
 Sitemap: https://lemediadupremiertour.fr/sitemap-index.xml
-Sitemap: https://lemediadupremiertour.fr/sitemap.xml
-Sitemap: https://lemediadupremiertour.fr/sitemap-images.xml
-Sitemap: https://lemediadupremiertour.fr/sitemap-news.xml
 
 # --- Google (outils gratuits de référencement) ---
 User-agent: Googlebot

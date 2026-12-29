@@ -7,7 +7,16 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ANALYSIS_CATALOG } from '../src/lib/analyses';
-import { newsPublicationDate } from '../src/lib/news-publication-date';
+import { listEditorialPosts } from '../src/lib/editorial';
+import {
+  buildNewsSitemapXml,
+  buildSitemapIndexXml,
+  buildUrlSitemapXml,
+  escapeXml,
+  sitemapContentLastmod,
+  sitemapPath,
+  type SitemapArticle,
+} from '../src/lib/sitemap-xml';
 import {
   listPublicSitemapRoutes,
   listUneImageSitemapEntries,
@@ -17,35 +26,19 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const publicDir = path.join(root, 'public');
 const SITE = process.env.ASTRO_SITE?.replace(/\/$/, '') || 'https://lemediadupremiertour.fr';
-const today = new Date().toISOString().slice(0, 10);
+const now = new Date();
 
-function abs(p: string): string {
-  if (p === '/') return `${SITE}/`;
-  return `${SITE}${p.startsWith('/') ? p : `/${p}`}/`.replace(/([^:]\/)\/+/g, '$1');
-}
-
-function urlEntry(loc: string, changefreq: string, priority: string, lastmod = today): string {
-  return `  <url>
-    <loc>${loc}</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
-  </url>`;
-}
-
-function buildSitemap(): string {
-  const entries = listPublicSitemapRoutes().map((r) => {
-    const normalized =
-      r.path === '/' ? `${SITE}/` : `${SITE}${r.path.replace(/\/$/, '')}/`;
-    return urlEntry(normalized, r.changefreq, r.priority);
-  });
-
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${entries.join('\n')}
-</urlset>
-`;
-}
+const preparation = new Set(
+  ANALYSIS_CATALOG.filter((a) => a.preparation).map((a) => sitemapPath(a.href)),
+);
+const articles: SitemapArticle[] = listEditorialPosts().map((post) => ({
+  href: post.href,
+  title: post.title,
+  date: post.date,
+  published: post.published,
+  updated: post.updated,
+  preparation: preparation.has(sitemapPath(post.href)),
+}));
 
 function buildImageSitemap(): string {
   const images = listUneImageSitemapEntries();
@@ -69,105 +62,6 @@ function buildImageSitemap(): string {
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${body}
 </urlset>
-`;
-}
-
-function escapeXml(s: string): string {
-  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-}
-
-/**
- * Sitemap Google News (gratuit) : articles civiques.
- * publication_date = vraie date de publication du catalogue, jamais today.
- * Éligibilité News Publisher = démarche manuelle GSC/Publisher Center.
- */
-function buildNewsSitemap(): string {
-  const lfiTitle =
-    ANALYSIS_CATALOG.find((a) => a.slug === 'lfi-bfmtv-exigence-pluralisme')?.title ??
-    'LFI et BFMTV : boycott, conditions de retour et pluralisme en pré-campagne';
-  const ukraineTitle =
-    ANALYSIS_CATALOG.find((a) => a.slug === 'ukraine-energie-triangle-europe-algerie-russie')
-      ?.title ??
-    'Ukraine et énergie : le triangle Europe–Algérie–Russie, à l’horizon de la haute intensité';
-  const visitePapeTitle =
-    ANALYSIS_CATALOG.find((a) => a.slug === 'visite-pape-appel-popularite')?.title ??
-    'Visite de Léon XIV : la foule ne fait pas un scrutin';
-  const dsaTitle =
-    ANALYSIS_CATALOG.find((a) => a.slug === 'dsa-qui-decide')?.title ??
-    'Quand un compte disparaît, qui a décidé : la plateforme, l’État ou le juge ?';
-  const lisnardTitle =
-    ANALYSIS_CATALOG.find((a) => a.slug === 'lisnard-abonnes-electeurs')?.title ??
-    "Lisnard gagne 100 000 abonnés, mais combien d'électeurs ?";
-  const newsRoutes: { path: string; title: string; keywords: string }[] = [
-    {
-      path: '/analyses/lisnard-abonnes-electeurs',
-      title: lisnardTitle,
-      keywords: 'David Lisnard, abonnés, sondages, La Loupe Politique, présidentielle 2027',
-    },
-    {
-      path: '/analyses/dsa-qui-decide',
-      title: dsaTitle,
-      keywords: 'DSA, Commission européenne, Arcom, liberté d expression, modération',
-    },
-    {
-      path: '/analyses/visite-pape-appel-popularite',
-      title: visitePapeTitle,
-      keywords: 'appel à la popularité, Léon XIV, premier tour, foule, scrutin',
-    },
-    {
-      path: '/analyses/lfi-bfmtv-exigence-pluralisme',
-      title: lfiTitle,
-      keywords: 'pluralisme, LFI, BFMTV, Arcom, pré-campagne',
-    },
-    {
-      path: '/analyses/ukraine-energie-triangle-europe-algerie-russie',
-      title: ukraineTitle,
-      keywords: 'Ukraine, énergie, Algérie, Russie, iarbre',
-    },
-  ];
-
-  const body = newsRoutes
-    .flatMap((r) => {
-      const pubDate = newsPublicationDate(r.path, ANALYSIS_CATALOG);
-      if (!pubDate) return [];
-      const loc = abs(r.path);
-      return [`  <url>
-    <loc>${loc}</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Le Média du Premier Tour</news:name>
-        <news:language>fr</news:language>
-      </news:publication>
-      <news:publication_date>${pubDate}</news:publication_date>
-      <news:title>${escapeXml(r.title)}</news:title>
-      <news:keywords>${escapeXml(r.keywords)}</news:keywords>
-    </news:news>
-  </url>`];
-    })
-    .join('\n');
-
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-${body}
-</urlset>
-`;
-}
-
-function buildSitemapIndex(): string {
-  const maps = ['sitemap.xml', 'sitemap-images.xml', 'sitemap-news.xml'];
-  const body = maps
-    .map(
-      (name) => `  <sitemap>
-    <loc>${SITE}/${name}</loc>
-    <lastmod>${today}</lastmod>
-  </sitemap>`,
-    )
-    .join('\n');
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${body}
-</sitemapindex>
 `;
 }
 
@@ -223,9 +117,6 @@ ${privateDisallows}
 
 # Sitemaps (Search Console — soumettre l’index en priorité)
 Sitemap: ${SITE}/sitemap-index.xml
-Sitemap: ${SITE}/sitemap.xml
-Sitemap: ${SITE}/sitemap-images.xml
-Sitemap: ${SITE}/sitemap-news.xml
 
 # --- Google (outils gratuits de référencement) ---
 ${googleBlock}
@@ -258,10 +149,17 @@ function writeSearchConsoleVerificationFile(): void {
 }
 
 mkdirSync(publicDir, { recursive: true });
-const sitemap = buildSitemap();
+const sitemap = buildUrlSitemapXml(listPublicSitemapRoutes(), articles, now, SITE);
 const imageSitemap = buildImageSitemap();
-const newsSitemap = buildNewsSitemap();
-const sitemapIndex = buildSitemapIndex();
+const newsSitemap = buildNewsSitemapXml(articles, now, SITE);
+const sitemapIndex = buildSitemapIndexXml(
+  [
+    { name: 'sitemap.xml', lastmod: sitemapContentLastmod(sitemap) },
+    { name: 'sitemap-images.xml', lastmod: sitemapContentLastmod(sitemap) },
+    { name: 'sitemap-news.xml', lastmod: sitemapContentLastmod(newsSitemap) },
+  ],
+  SITE,
+);
 const robots = buildRobotsTxt();
 writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemap, 'utf8');
 writeFileSync(path.join(publicDir, 'sitemap-images.xml'), imageSitemap, 'utf8');
@@ -273,5 +171,5 @@ writeSearchConsoleVerificationFile();
 const urlCount = (sitemap.match(/<url>/g) || []).length;
 const newsCount = (newsSitemap.match(/<url>/g) || []).length;
 console.log(`generate-seo-assets: ${urlCount} URLs → public/sitemap.xml (+ images + news ${newsCount} + index)`);
-console.log(`  site=${SITE} lastmod=${today}`);
+console.log(`  site=${SITE}`);
 console.log('  robots.txt + sitemaps Google (Search Console ready)');

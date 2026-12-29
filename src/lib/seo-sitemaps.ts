@@ -2,9 +2,7 @@
  * Données des sitemaps HTML et images — sans écriture de fichiers.
  * Le script `scripts/generate-seo-assets.ts` s’en sert au build ;
  * les tests importent ces helpers, pas le script (qui écrit dans public/).
- *
- * Le sitemap-news n’est pas généré ici : sa fenêtre de dates
- * est un chantier séparé (PR #95), volontairement intact.
+ * Le XML des sitemaps est généré par src/lib/sitemap-xml.ts.
  */
 import { ANALYSIS_CATALOG } from './analyses';
 import {
