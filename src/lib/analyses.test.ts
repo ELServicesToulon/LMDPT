@@ -248,7 +248,12 @@ describe('analyses', () => {
     expect(datesPresidentielleMacron.hues).toHaveLength(5);
     expect(datesPresidentielleMacron.hues.map((hue) => hue.label)).toContain('Changer les dates');
     expect(datesPresidentielleMacron.preamble).toContain('Notre [Une du 27 novembre]');
-    expect(datesPresidentielleMacron.sources_groups[0]?.items).toHaveLength(16);
+    expect(datesPresidentielleMacron.sources_groups[0]?.items).toHaveLength(20);
+    expect(datesPresidentielleMacron.updated).toBe('2026-12-29');
+    expect(datesPresidentielleMacron.update.title).toBe('Mise à jour du 29/12');
+    const updateText = datesPresidentielleMacron.update.paragraphs.join(' ');
+    expect(updateText).toContain('11 avril 2027');
+    expect(updateText).toContain('25 avril 2027');
     const doe = datesPresidentielleMacron.sections.find((section) => section.id === 'doe');
     expect(doe?.kind).toBe('candidats');
     expect(getAnalysis('dates-presidentielle-macron-rouvre-les-consultations')?.href).toBe(

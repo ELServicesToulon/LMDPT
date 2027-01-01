@@ -89,6 +89,12 @@ const keywords = [
     </p>
     <PoliticalHueBadges hues={data.hues} showMeta />
     <p class="lead">{data.chapo}</p>
+    <aside class="disclaimer-box update-box" aria-label={data.update.title}>
+      <p class="update-title"><strong>{data.update.title}</strong></p>
+      {data.update.paragraphs.map((paragraph) => (
+        <p set:html={renderAnalysisInline(paragraph)} />
+      ))}
+    </aside>
     <blockquote class="disclaimer-box">{data.disclaimer}</blockquote>
     <p class="meta">{DOE_FR}.</p>
   </section>
@@ -267,6 +273,12 @@ const keywords = [
   }
   .kicker {
     margin-bottom: 0.35rem;
+  }
+  .update-box .update-title {
+    margin: 0 0 0.5rem;
+  }
+  .update-box p:last-child {
+    margin-bottom: 0;
   }
   .disclaimer-box {
     border-left: 3px solid var(--accent, #0e6b6e);
