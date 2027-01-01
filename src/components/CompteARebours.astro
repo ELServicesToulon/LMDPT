@@ -1,0 +1,171 @@
+---
+/**
+ * Compte à rebours de la présidentielle 2027 (accueil).
+ * Rendu au build, puis mis à jour côté client (site statique) au chargement,
+ * au retour sur l'onglet et au passage de minuit, heure de Paris.
+ */
+import {
+  compteARebours,
+  libelleDate,
+  SOURCE_DATES_LABEL,
+  SOURCE_DATES_URL,
+} from '../lib/compte-a-rebours';
+
+const etat = compteARebours(new Date());
+---
+
+<section
+  class="card compte-a-rebours"
+  id="compte-a-rebours-2027"
+  aria-labelledby="compte-a-rebours-title"
+  data-compte-a-rebours
+  hidden={!etat.visible}
+>
+  <p class="eyebrow">Présidentielle 2027</p>
+  <h2 id="compte-a-rebours-title">Compte à rebours</h2>
+  <p class="car-principal">
+    <time datetime={etat.principalDate} data-car-principal-date>{etat.principal}</time>
+  </p>
+  <ul class="car-details" data-car-details>
+    {
+      etat.details.map((d) => (
+        <li>
+          <time datetime={d.date}>{d.texte}</time>
+        </li>
+      ))
+    }
+  </ul>
+  <div class="car-echeances" data-car-echeances-wrap hidden={etat.echeances.length === 0}>
+    <p class="car-echeances-title" id="compte-a-rebours-echeances">Prochaines échéances</p>
+    <ul class="car-echeances-list" aria-labelledby="compte-a-rebours-echeances" data-car-echeances>
+      {
+        etat.echeances.map((e) => (
+          <li>
+            <time datetime={e.date}>{libelleDate(e.date)}</time> : {e.texte}
+            {e.sourceUrl && (
+              <>
+                {' '}
+                (<a href={e.sourceUrl} rel="noopener noreferrer">guide du vote, info.gouv.fr</a>)
+              </>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+  <p class="meta car-source">
+    Source : <a href={SOURCE_DATES_URL} rel="noopener noreferrer">{SOURCE_DATES_LABEL}</a>.
+    Décret de convocation attendu au plus tard le 31 janvier 2027.
+  </p>
+</section>
+
+<script>
+  import { compteARebours, libelleDate } from '../lib/compte-a-rebours';
+
+  const section = document.querySelector<HTMLElement>('[data-compte-a-rebours]');
+
+  function rendre() {
+    if (!section) return;
+    const etat = compteARebours(new Date());
+    section.hidden = !etat.visible;
+    if (!etat.visible) return;
+
+    const principal = section.querySelector<HTMLTimeElement>('[data-car-principal-date]');
+    if (principal) {
+      principal.textContent = etat.principal;
+      principal.dateTime = etat.principalDate;
+    }
+
+    const details = section.querySelector<HTMLElement>('[data-car-details]');
+    if (details) {
+      details.replaceChildren(
+        ...etat.details.map((d) => {
+          const li = document.createElement('li');
+          const t = document.createElement('time');
+          t.dateTime = d.date;
+          t.textContent = d.texte;
+          li.append(t);
+          return li;
+        }),
+      );
+    }
+
+    const wrap = section.querySelector<HTMLElement>('[data-car-echeances-wrap]');
+    const liste = section.querySelector<HTMLElement>('[data-car-echeances]');
+    if (wrap && liste) {
+      wrap.hidden = etat.echeances.length === 0;
+      liste.replaceChildren(
+        ...etat.echeances.map((e) => {
+          const li = document.createElement('li');
+          const t = document.createElement('time');
+          t.dateTime = e.date;
+          t.textContent = libelleDate(e.date);
+          li.append(t, ` : ${e.texte}`);
+          if (e.sourceUrl) {
+            const a = document.createElement('a');
+            a.href = e.sourceUrl;
+            a.rel = 'noopener noreferrer';
+            a.textContent = 'guide du vote, info.gouv.fr';
+            li.append(' (', a, ')');
+          }
+          return li;
+        }),
+      );
+    }
+  }
+
+  rendre();
+  // Vérification légère chaque minute : ne change le DOM que si le jour de Paris a changé.
+  let dernierJour = compteARebours(new Date()).jourParis;
+  window.setInterval(() => {
+    const jour = compteARebours(new Date()).jourParis;
+    if (jour !== dernierJour) {
+      dernierJour = jour;
+      rendre();
+    }
+  }, 60_000);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      dernierJour = compteARebours(new Date()).jourParis;
+      rendre();
+    }
+  });
+</script>
+
+<style>
+  .compte-a-rebours {
+    margin: 0 0 1.5rem;
+  }
+  .compte-a-rebours h2 {
+    margin: 0.15rem 0 0.5rem;
+    font-size: 1.15rem;
+  }
+  .car-principal {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.1rem, 3.5vw, 1.45rem);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .car-details,
+  .car-echeances-list {
+    margin: 0.25rem 0 0.6rem;
+    padding-left: 1.2rem;
+    line-height: 1.5;
+  }
+  .car-echeances-title {
+    margin: 0.6rem 0 0.2rem;
+    font-weight: 600;
+  }
+  .car-source {
+    margin: 0.5rem 0 0;
+  }
+  .compte-a-rebours a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  @media (max-width: 640px) {
+    .compte-a-rebours {
+      padding: 1rem;
+    }
+  }
+</style>
