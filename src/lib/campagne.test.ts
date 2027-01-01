@@ -193,14 +193,14 @@ describe('classements campagne.json', () => {
 describe('datesMasquage', () => {
   it('contient la veille et le jour de chaque scrutin', () => {
     const dates = datesMasquage(asCampagne(campagneJson));
-    expect(dates).toEqual(['2027-04-17', '2027-04-18', '2027-05-01', '2027-05-02']);
+    expect(dates).toEqual(['2027-04-10', '2027-04-11', '2027-04-24', '2027-04-25']);
   });
 });
 
 describe('scrutinsMasquage', () => {
   it('renvoie les dimanches de scrutin triés, avec le statut décret', () => {
     const data = asCampagne(campagneJson);
-    expect(scrutinsMasquage(data)).toEqual(['2027-04-18', '2027-05-02']);
+    expect(scrutinsMasquage(data)).toEqual(['2027-04-11', '2027-04-25']);
     expect(data.sondage.scrutins_a_masquer).toHaveLength(2);
     for (const scrutin of data.sondage.scrutins_a_masquer) {
       expect(scrutin.statut).toBe('à confirmer par décret de convocation');
@@ -255,39 +255,51 @@ describe('shouldHideSondage', () => {
   });
 
   it('premier tour : vendredi 23:59 visible, samedi 00:00 masqué, dimanche 19:59 masqué, 20:00 visible', () => {
-    expect(shouldHideSondage(new Date('2027-04-16T23:59:00+02:00'), data)).toBe(false);
-    expect(shouldHideSondage(new Date('2027-04-17T00:00:00+02:00'), data)).toBe(true);
-    expect(shouldHideSondage(new Date('2027-04-18T19:59:00+02:00'), data)).toBe(true);
-    expect(shouldHideSondage(new Date('2027-04-18T20:00:00+02:00'), data)).toBe(false);
+    expect(shouldHideSondage(new Date('2027-04-09T23:59:00+02:00'), data)).toBe(false);
+    expect(shouldHideSondage(new Date('2027-04-10T00:00:00+02:00'), data)).toBe(true);
+    expect(shouldHideSondage(new Date('2027-04-11T19:59:00+02:00'), data)).toBe(true);
+    expect(shouldHideSondage(new Date('2027-04-11T20:00:00+02:00'), data)).toBe(false);
   });
 
-  it('second tour : 30/04 23:59 visible, 01/05 00:00 masqué, 02/05 19:59 masqué, 02/05 20:00 visible', () => {
-    expect(shouldHideSondage(new Date('2027-04-30T23:59:00+02:00'), data)).toBe(false);
-    expect(shouldHideSondage(new Date('2027-05-01T00:00:00+02:00'), data)).toBe(true);
-    expect(shouldHideSondage(new Date('2027-05-02T19:59:00+02:00'), data)).toBe(true);
-    expect(shouldHideSondage(new Date('2027-05-02T20:00:00+02:00'), data)).toBe(false);
+  it('second tour : 23/04 23:59 visible, 24/04 00:00 masqué, 25/04 19:59 masqué, 25/04 20:00 visible', () => {
+    expect(shouldHideSondage(new Date('2027-04-23T23:59:00+02:00'), data)).toBe(false);
+    expect(shouldHideSondage(new Date('2027-04-24T00:00:00+02:00'), data)).toBe(true);
+    expect(shouldHideSondage(new Date('2027-04-25T19:59:00+02:00'), data)).toBe(true);
+    expect(shouldHideSondage(new Date('2027-04-25T20:00:00+02:00'), data)).toBe(false);
   });
 
   it('utilise l’horloge de Paris quand UTC et Paris tombent sur des jours différents', () => {
-    const utc = new Date('2027-04-16T22:30:00Z');
-    expect(parisWallClock(utc)).toEqual({ date: '2027-04-17', minutes: 30 });
+    const utc = new Date('2027-04-09T22:30:00Z');
+    expect(parisWallClock(utc)).toEqual({ date: '2027-04-10', minutes: 30 });
     expect(shouldHideSondage(utc, data)).toBe(true);
     expect(isMasqueAt(parisWallClock(utc), scrutins, finMinutes)).toBe(true);
   });
 
   it('isMasqueAt reprend la règle du script navigateur', () => {
     expect(
-      isMasqueAt(parisWallClock(new Date('2027-04-16T23:59:00+02:00')), scrutins, finMinutes),
+      isMasqueAt(parisWallClock(new Date('2027-04-09T23:59:00+02:00')), scrutins, finMinutes),
     ).toBe(false);
     expect(
-      isMasqueAt(parisWallClock(new Date('2027-04-17T00:00:00+02:00')), scrutins, finMinutes),
+      isMasqueAt(parisWallClock(new Date('2027-04-10T00:00:00+02:00')), scrutins, finMinutes),
     ).toBe(true);
     expect(
-      isMasqueAt(parisWallClock(new Date('2027-04-18T19:59:00+02:00')), scrutins, finMinutes),
+      isMasqueAt(parisWallClock(new Date('2027-04-11T19:59:00+02:00')), scrutins, finMinutes),
     ).toBe(true);
     expect(
-      isMasqueAt(parisWallClock(new Date('2027-04-18T20:00:00+02:00')), scrutins, finMinutes),
+      isMasqueAt(parisWallClock(new Date('2027-04-11T20:00:00+02:00')), scrutins, finMinutes),
     ).toBe(false);
+  });
+
+  it('scrutin avancé : sondages masqués le 10/04 et le 11/04, puis le 24/04 et le 25/04/2027 (heure de Paris)', () => {
+    expect(shouldHideSondage(new Date('2027-04-10T12:00:00+02:00'), data)).toBe(true);
+    expect(shouldHideSondage(new Date('2027-04-11T12:00:00+02:00'), data)).toBe(true);
+    expect(shouldHideSondage(new Date('2027-04-24T12:00:00+02:00'), data)).toBe(true);
+    expect(shouldHideSondage(new Date('2027-04-25T12:00:00+02:00'), data)).toBe(true);
+  });
+
+  it('scrutin avancé : sondages visibles le 09/04 et le 12/04/2027 (heure de Paris)', () => {
+    expect(shouldHideSondage(new Date('2027-04-09T12:00:00+02:00'), data)).toBe(false);
+    expect(shouldHideSondage(new Date('2027-04-12T12:00:00+02:00'), data)).toBe(false);
   });
 
   it('laisse visible le 12 novembre 2026 à 12:00 Europe/Paris, drapeau masquer faux', () => {
@@ -404,31 +416,31 @@ describe('prochaineDateCle et mentionDecretConvocation', () => {
     expect(mentionDecretConvocation(next!, scrutins)).toBeNull();
   });
 
-  it('le 18 avril 2027, prochaine = premier tour, à confirmer par décret', () => {
-    const next = prochaineDateCle(data.dates, new Date('2027-04-18T12:00:00+02:00'));
+  it('le 11 avril 2027, prochaine = premier tour, à confirmer par décret', () => {
+    const next = prochaineDateCle(data.dates, new Date('2027-04-11T12:00:00+02:00'));
     expect(next?.id).toBe('premier-tour');
     expect(mentionDecretConvocation(next!, scrutins)).toBe(
       'à confirmer par décret de convocation',
     );
   });
 
-  it('le 2 mai 2027, prochaine = second tour, même mention décret', () => {
-    const next = prochaineDateCle(data.dates, new Date('2027-05-02T12:00:00+02:00'));
+  it('le 25 avril 2027, prochaine = second tour, même mention décret', () => {
+    const next = prochaineDateCle(data.dates, new Date('2027-04-25T12:00:00+02:00'));
     expect(next?.id).toBe('second-tour');
     expect(mentionDecretConvocation(next!, scrutins)).toBe(
       'à confirmer par décret de convocation',
     );
   });
 
-  it('le 3 mai 2027, plus aucune date à venir', () => {
-    expect(prochaineDateCle(data.dates, new Date('2027-05-03T12:00:00+02:00'))).toBeNull();
+  it('le 26 avril 2027, plus aucune date à venir', () => {
+    expect(prochaineDateCle(data.dates, new Date('2027-04-26T12:00:00+02:00'))).toBeNull();
   });
 
   it('reprend le statut du scrutin s’il est renseigné, sinon la formule par défaut', () => {
     expect(
       mentionDecretConvocation(
-        { date: '2027-04-18' },
-        [{ date: '2027-04-18', label: 'Premier tour', statut: '' }],
+        { date: '2027-04-11' },
+        [{ date: '2027-04-11', label: 'Premier tour', statut: '' }],
       ),
     ).toBe('à confirmer par décret de convocation');
     expect(mentionDecretConvocation({ date: '2026-11-17' }, scrutins)).toBeNull();
@@ -492,7 +504,7 @@ describe('cartesClinDoeil', () => {
     ).not.toMatch(/\d+\s*%/);
   });
 
-  it('masque la carte Une si le catalogue n’a rien, et la date clé après le 2 mai 2027', () => {
+  it('masque la carte Une si le catalogue n’a rien, et la date clé après le 25 avril 2027', () => {
     const sansUne = cartesClinDoeil({
       data,
       une: null,
@@ -504,19 +516,19 @@ describe('cartesClinDoeil', () => {
     const apresScrutin = cartesClinDoeil({
       data,
       une: getUneLienApercu(),
-      now: new Date('2027-05-03T12:00:00+02:00'),
+      now: new Date('2027-04-26T12:00:00+02:00'),
     });
     expect(apresScrutin.dateCle).toBeNull();
     expect(apresScrutin.semaine).not.toBeNull();
   });
 
-  it('le 18 avril 2027, la carte date clé porte la mention décret', () => {
+  it('le 11 avril 2027, la carte date clé porte la mention décret', () => {
     const cartes = cartesClinDoeil({
       data,
       une: getUneLienApercu(),
-      now: new Date('2027-04-18T12:00:00+02:00'),
+      now: new Date('2027-04-11T12:00:00+02:00'),
     });
-    expect(cartes.dateCle?.date).toBe('2027-04-18');
+    expect(cartes.dateCle?.date).toBe('2027-04-11');
     expect(cartes.dateCle?.mentionDecret).toBe('à confirmer par décret de convocation');
   });
 });
