@@ -3049,7 +3049,8 @@ describe('analyses', () => {
     expect(preparation.milestones.length).toBeGreaterThanOrEqual(3);
     expect(preparation.scope.exclu.some((item) => /sondage/i.test(item))).toBe(true);
     expect(preparation.calendar.status).toBe('official');
-    expect(preparation.calendar.premier_tour_indicatif).toBe('2027-04-18');
+    expect(preparation.calendar.premier_tour_indicatif).toBe('2027-04-11');
+    expect(preparation.calendar.second_tour_indicatif).toBe('2027-04-25');
     expect(preparation.veille.length).toBeGreaterThanOrEqual(3);
     expect(preparation.candidatures_veille.entries.length).toBeGreaterThanOrEqual(5);
   });

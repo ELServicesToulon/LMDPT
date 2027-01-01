@@ -9,8 +9,7 @@ import { ensureItemPoliticalHue, type RenifleurItem } from '../../lib/renifleur'
 
 const veilleProgrammes = getVeille2027();
 
-const calendarTitle =
-  analysis.calendar.status === 'official' ? 'Calendrier officiel' : 'Calendrier indicatif';
+const calendarTitle = 'Calendrier de la présidentielle 2027';
 
 const t1 = new Date(analysis.calendar.premier_tour_indicatif).toLocaleDateString('fr-FR', {
   dateStyle: 'long',
@@ -47,19 +46,19 @@ const renifleurUpdated = renifleur.fetched_at
 ---
 
 <BaseLayout
-  title="Présidentielle 2027 — 18 avril, le prochain miroir"
-  description="1er tour le 18 avril 2027. Calendrier officiel, veille factuelle, atlas et AN1T — zéro prédiction, zéro favori. La démocratie avant l’élimination."
+  title="Présidentielle 2027 — 11 avril, le prochain miroir"
+  description="1er tour le 11 avril 2027. Calendrier, veille factuelle, atlas et AN1T — zéro prédiction, zéro favori. La démocratie avant l’élimination."
 >
   <nav class="meta" aria-label="Fil d'Ariane" slot="lede">
     <a href="/analyses/">Analyses</a> → Présidentielle 2027
   </nav>
 
   <section slot="lede">
-    <p class="eyebrow">Dossier vivant · 1er tour 18 avril 2027</p>
+    <p class="eyebrow">Dossier vivant · 1er tour 11 avril 2027</p>
     <h1>{analysis.title}</h1>
 
     <p>
-      <strong>18 avril 2027</strong> : prochain miroir du pays. Ici : sources officielles,
+      <strong>11 avril 2027</strong> : prochain miroir du pays. Ici : sources officielles,
       calendrier, veille — <em>pas</em> de liste de candidats avant le Conseil constitutionnel, {' '}
       <em>pas</em> de pronostic.
     </p>
@@ -162,7 +161,7 @@ const renifleurUpdated = renifleur.fetched_at
 
   <section class="card">
     <h3>{calendarTitle}</h3>
-    <p class="meta">{analysis.calendar.note}</p>
+    <p class="meta">{analysis.calendar.note} Source : <a href="https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles">dates annoncées par l’Élysée le 23/12/2026</a>.</p>
     {
       officialized && (
         <p class="meta">
