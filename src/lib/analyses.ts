@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import cubaMemeCondamnation from '../data/analyses/cuba-meme-condamnation-pas-le-meme-mot-dictature.json';
 import logementRousselPhilippe from '../data/analyses/logement-roussel-philippe-pas-les-memes-chemins.json';
 import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
@@ -82,6 +83,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: cubaMemeCondamnation.slug,
+    title: cubaMemeCondamnation.title,
+    description: cubaMemeCondamnation.description,
+    date: cubaMemeCondamnation.date,
+    published: cubaMemeCondamnation.date,
+    updated: cubaMemeCondamnation.updated,
+    href: '/analyses/cuba-meme-condamnation-pas-le-meme-mot-dictature',
+    cover: uneCover(
+      'cuba-meme-condamnation-pas-le-meme-mot-dictature',
+      'Aquarelle du front de mer de La Havane : façades coloniales à arcades, palmiers, une vieille voiture bleue le long du Malecón, un drapeau cubain sur un mât. Au premier plan, trois pupitres de débat vides, chacun avec un micro. Aucun visage, aucun texte.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: logementRousselPhilippe.slug,
     title: logementRousselPhilippe.title,
