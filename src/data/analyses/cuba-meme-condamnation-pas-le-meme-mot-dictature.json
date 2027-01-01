@@ -1,0 +1,455 @@
+{
+  "slug": "cuba-meme-condamnation-pas-le-meme-mot-dictature",
+  "title": "Cuba : même condamnation des frappes, pas le même mot pour le régime",
+  "eyebrow": "Enquête et analyse · Présidentielle 2027",
+  "type_label": "Enquête et analyse",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "kicker": "Enquête et analyse · La rédaction · 31 décembre 2026",
+  "author": "La rédaction",
+  "author_role": "Rédaction LMDPT",
+  "chapo": "Dans la nuit du dimanche 27 au lundi 28 décembre 2026, l’armée américaine a frappé des installations militaires dans le port de La Havane [1][2]. Presque tous les candidats à la présidentielle de 2027 ont dénoncé ces frappes, et plusieurs ont jugé trop faible la réaction d’Emmanuel Macron, qui a dit « déplorer » une action « menée en violation du droit international » [3][4]. Le vrai partage est ailleurs. Sur la nature du régime cubain, Jean-Luc Mélenchon et les Insoumis ne reprennent pas le mot « dictature », que Raphaël Glucksmann, Bruno Retailleau et Marine Le Pen emploient sans détour [5][6][7]. Et sur ce que la France devrait faire, chacun propose sa réponse.",
+  "description": "Après les frappes américaines sur La Havane, presque tous les candidats condamnent Washington. Mais sur le mot « dictature », et sur ce que la France devrait faire, ils ne disent pas la même chose.",
+  "disclaimer": "Cette analyse rapporte des déclarations, des posts, des communiqués et des lettres tels que publiés par leurs auteurs ou rapportés par la presse. Quand un média rapporte une position, elle est citée comme telle. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction. Aucun sondage n’est utilisé.",
+  "tags": [
+    "lmdpt",
+    "analyse",
+    "presidentielle-2027",
+    "cuba",
+    "doe"
+  ],
+  "x_hook": "Après les frappes américaines sur La Havane, presque tous les candidats condamnent Washington. Mais sur le mot « dictature », et sur ce que la France devrait faire, ils ne disent pas la même chose.",
+  "hues": [
+    {
+      "slug": "condamnent-frappes-qualifient-dictature",
+      "label": "Condamnent les frappes et qualifient le régime de dictature, ou le condamnent en termes durs",
+      "color": "#3d5a8a",
+      "rationale": "Glucksmann, Retailleau, Le Pen ; Lisnard (« régime communiste cubain, qui a privé son peuple de liberté »)."
+    },
+    {
+      "slug": "condamnent-frappes-sans-qualifier-regime",
+      "label": "Condamnent les frappes sans qualifier publiquement le régime",
+      "color": "#8a3d3d",
+      "rationale": "Dans les sources lues : Mélenchon et LFI (refus du mot « dictature » expliqué par Antoine Léaument), Roussel, les Écologistes, Philippe, Attal."
+    },
+    {
+      "slug": "renvoient-dos-a-dos",
+      "label": "Renvoient dos à dos Washington et La Havane",
+      "color": "#5a6570",
+      "rationale": "Sans condamnation explicite des frappes dans son message du 29 décembre : Zemmour."
+    },
+    {
+      "slug": "jugent-insuffisante-reaction-macron",
+      "label": "Jugent insuffisante la réaction de Macron",
+      "color": "#b5762a",
+      "rationale": "LFI, les Écologistes et le PCF (lettre du 30/12), Roussel, Attal, et Retailleau par son porte-parole."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "prose",
+      "id": "ce-qui-s-est-passe-a-la-havane",
+      "title": "Ce qui s’est passé à La Havane",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le lundi 28 décembre, au petit matin, Donald Trump a annoncé sur son réseau Truth Social « une frappe de précision » contre Cuba. « Nous avons détruit l’installation militaire et le chantier naval du port de La Havane, où le régime cubain construisait, assemblait et testait divers drones d’attaque », a-t-il écrit ([Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html)). Auprès de Fox News, il a précisé que les États-Unis avaient largué 32 bombes ([franceinfo avec AFP](https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html)). Les frappes ont été menées par des avions F-35, selon Pete Hegseth, le secrétaire américain à la Défense ([Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html)). Selon Le Monde, c’est la première offensive américaine contre l’île depuis 1961 ([Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html))."
+        },
+        {
+          "type": "p",
+          "text": "Washington présente l’opération comme préventive, face à un programme cubain de drones et de missiles « à même de menacer directement » les États-Unis. Les photos de drones diffusées ensuite par le président américain ne sont pas datées et n’ont pas pu être vérifiées ([Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html)). Le président cubain, Miguel Díaz-Canel, a parlé d’une frappe « totalement injustifiée » qui aurait fait un blessé, un bilan que franceinfo rapporte sans confirmation indépendante ([franceinfo avec AFP](https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html)) et qui, selon Le Monde, « n’a pas pu être vérifié de manière indépendante » ([Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html))."
+        },
+        {
+          "type": "p",
+          "text": "Le gouvernement cubain a annoncé la rupture de ses relations diplomatiques avec Washington ([Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html)). Le secrétaire général de l’ONU, António Guterres, a qualifié l’attaque de « violation du droit international » ([Attal Président, citant ONU Info](https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe)). Le Conseil de sécurité s’est réuni en urgence le mardi 29 décembre, à la demande de la Chine et de la Russie, « mais aucune résolution n’a été actée » ([Le Parisien](https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "macron-deplore-et-beaucoup-trouvent-que-c-est-peu",
+      "title": "Macron « déplore », et beaucoup trouvent que c’est peu",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sur X, Emmanuel Macron a écrit : « L’action militaire des États-Unis contre Cuba a été menée en violation du droit international. Nous le déplorons car nous savons d’expérience que jamais l’ingérence militaire ne produit le changement que seuls les peuples mènent pour eux-mêmes. » Il a souhaité « que les États-Unis fassent preuve de retenue » et demandé au régime de La Havane de « faire droit » aux « aspirations du peuple cubain à la liberté et à la prospérité » ([Euronews](https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba) ; [Le Figaro avec AFP](https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228)). Le ministère des Affaires étrangères a parlé de « grave préoccupation » et jugé que « la priorité doit être à la désescalade, à la retenue et au dialogue » ([Euronews](https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba))."
+        },
+        {
+          "type": "p",
+          "text": "Le verbe a fait réagir. Le 30 décembre, les chefs des groupes LFI, écologiste et communiste à l’Assemblée, Mathilde Panot, Cyrielle Chatelain et Stéphane Peu, ont écrit au président avec Jean-Victor Castor. Selon eux, ses propos ne sont « pas à la hauteur de la gravité des faits » : « vous reconnaissez que le droit international a été violé mais vous n’en tirez aucune conséquence, ni condamnation explicite, ni saisine du Conseil de sécurité » ([Le Parisien](https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php)). Ils demandent une saisine du Conseil de sécurité et, en cas de veto américain, que la France porte la question devant l’Assemblée générale pour qu’elle sollicite la Cour internationale de justice ([Le Parisien](https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php))."
+        },
+        {
+          "type": "p",
+          "text": "À droite aussi, le mot « déplorer » a été jugé faible. Mercredi 30 décembre sur franceinfo, Pierre-Henri Dumont, porte-parole de Bruno Retailleau, a parlé d’une « réaction très légère » : « Déplorer est un verbe quand même assez faible. » Il a ajouté que la France aurait pu réunir le G7 ([franceinfo](https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/frappes-americaines-a-cuba-si-on-voulait-agir-il-y-avait-des-moyens-d-agir-estime-pierre-henri-dumont-le-porte-parole-de-bruno-retailleau_8343806.html))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "le-mot-qui-divise-dictature",
+      "title": "Le mot qui divise : « dictature »",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "C’est sur la nature du régime cubain que les positions se séparent le plus nettement."
+        },
+        {
+          "type": "p",
+          "text": "Le Nouvel Obs titre, le 30 décembre, sur le « Vive Cuba libre » de Jean-Luc Mélenchon face à la « dictature détestable » de Raphaël Glucksmann ([Le Nouvel Obs](https://www.nouvelobs.com/monde/20261230.OBS339076/vive-cuba-libre-versus-dictature-detestable-sur-la-nature-du-regime-cubain-melenchon-et-glucksmann-aux-antipodes.html)). Le 28 décembre au soir, place de la République à Paris, lors du rassemblement appelé par le PCF et LFI, le candidat insoumis a déclaré : « La voix du \"Che\" résonne depuis les montagnes de Bolivie, et la voix immense de Fidel continue à résonner dans nos oreilles et dans nos cœurs », avant de lancer « Vive Cuba libre ! » ([RFI](https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro)). Le même jour, il écrivait sur X que la résistance de Cuba « doit être soutenue », et que « la France ne doit pas se taire » mais « s’avancer à l’ONU pour faire stopper l’agression et isoler Trump » ([franceinfo](https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html))."
+        },
+        {
+          "type": "p",
+          "text": "Une précision s’impose sur la phrase la plus citée. Le Point a repris en titre, le 28 décembre, une phrase que CNews date du 5 janvier 2011 : « Je ne suis pas d’accord pour qualifier Cuba de dictature » ([Le Point](https://www.lepoint.fr/politique/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-pourquoi-jean-luc-melenchon-reste-fidele-au-Q533GZUFENBPPH4RLKOF6THMRU/)). Sa version complète, selon CNews : « Je ne suis pas partisan d’établir en France le régime cubain, mais dans le contexte de l’Amérique du Sud, je ne suis pas d’accord pour qualifier Cuba de dictature » ([CNews](https://www.cnews.fr/france/2026-12-29/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-vive-cuba-libre-entre)). Nous n’avons pas pu lire l’article du Point lui-même. Ce qui est établi pour décembre 2026, c’est que les Insoumis refusent toujours ce mot. Antoine Léaument l’a expliqué sur TF1 : « Dès lors qu’on rentre dans la question de la qualification de ce régime, on ne parle plus du reste, de l’agression américaine » ([RFI](https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba))."
+        },
+        {
+          "type": "p",
+          "text": "Raphaël Glucksmann, lui, met les deux idées dans la même phrase, sur X le 28 décembre : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable » ([JDD](https://www.lejdd.fr/politique/de-glucksmann-a-lfi-la-gauche-condamne-les-frappes-americaines-sur-cuba-192399) ; [franceinfo](https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html)). Le Monde résume la scène du 28 décembre ainsi : les divisions sont apparues « entre les sociaux-démocrates, les \"insoumis\" et les communistes au moment de qualifier le régime cubain » ([Le Monde](https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html))."
+        },
+        {
+          "type": "p",
+          "text": "À droite et à l’extrême droite, le mot est employé, avec la même réserve sur les frappes. Bruno Retailleau, sur X : « N’ayons aucune complaisance envers le régime castriste : c’est une dictature communiste qui ruine le peuple cubain et bâillonne toutes ses libertés. Mais on ne frappe pas un pays sans menace imminente démontrée et en violation du droit international » ([BFMTV, direct](https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html) ; [franceinfo](https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html)). Marine Le Pen, dans un communiqué : « dénoncer cette action américaine n’absout en rien la dictature communiste » qui « a martyrisé son peuple » depuis « plus de soixante ans » ([Euronews](https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba)). Éric Zemmour parle de « l’atroce régime de La Havane » ([Ouest-France, direct](https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-va-se-reunir-en-urgence-ce-mardi-apres-midi-8ce227cc-19b1-40c8-8b80-849a82ac200e))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "ce-que-chacun-demande-a-la-france",
+      "title": "Ce que chacun demande à la France",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Condamner, presque tout le monde le fait. La différence tient à la suite."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Jean-Luc Mélenchon (LFI)** veut une action à l’ONU et « une coalition non alignée » ([franceinfo](https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html)). Place de la République, il a dit que « s’il en avait les moyens », il « demanderait à la Marine nationale de s’installer autour des îles françaises des Caraïbes », « non pour devenir cobelligérant » ([BFMTV, direct](https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html)).",
+            "**Fabien Roussel (PCF)** a écrit sur X : « Stop à la folie meurtrière de Trump ! La France doit agir immédiatement » ([franceinfo](https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html)). Sur BFMTV, il a dit : « Le seul tyran que nous avons et qui est dangereux est celui qui dirige les États-Unis » ([BFMTV, direct](https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html)). À Amiens, il a jugé la réaction de Macron « pas du tout à la hauteur » ([Le Figaro avec AFP](https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228)).",
+            "**Les Écologistes.** Marine Tondelier, secrétaire nationale du parti, a demandé sur X « une réunion d’urgence de l’ensemble des forces politiques » et écrit que les opérations menées « au Liban, en Finlande, en Ukraine et à Cuba » ont été « décidées et conduites en violant sciemment le droit international » ([BFMTV, direct](https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html)). Elle a retiré sa candidature le 13 décembre 2026 et soutient Jean-Luc Mélenchon ([L’Internaute](https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/)).",
+            "**Raphaël Glucksmann (PS-Place publique)** demande à la France et à l’Europe de rejeter l’attaque « sans réserve » et d’y opposer « la défense du droit comme de leurs intérêts stratégiques propres » ([Le Figaro avec AFP](https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228)).",
+            "**Édouard Philippe (Horizons)** : « La France, membre permanent du Conseil de Sécurité, doit condamner fermement cette frappe et saisir le Conseil. » Il ajoute : « C’est aussi la troisième fois que Donald Trump recourt à la force, après le Venezuela et l’Iran, sans mandat de l’ONU ni concertation avec ses alliés ni stratégie claire » ([franceinfo](https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html)).",
+            "**Gabriel Attal (Renaissance)** déplace la question vers l’Europe : « Se désoler par tweet et avoir le sentiment du devoir accompli, c’est nous condamner éternellement à l’impuissance. » Il imagine la mise en garde qu’un dirigeant européen devrait pouvoir adresser à Washington, une suspension de « l’accès des Américains » au marché européen et à ses composants stratégiques, tout en écrivant qu’« aucun dirigeant européen n’est aujourd’hui en situation de prononcer une telle mise en garde » ([Attal Président](https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe) ; [Le Figaro avec AFP](https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228)).",
+            "**David Lisnard (Nouvelle Énergie)**, sur CNews : « Sans aucune sympathie pour le régime communiste cubain, qui a privé son peuple de liberté et l’a plongé dans le dénuement, on ne peut que déplorer […] une nouvelle manifestation d’un recours banalisé et décomplexé à la force dans les relations internationales. » Selon lui, cela « risque d’encourager les velléités chinoises à l’égard de Taïwan et de servir le régime de Poutine » ([actu.fr avec AFP](https://actu.fr/politique/logique-du-caid-d-emmanuel-macron-a-marine-le-pen-ce-que-pensent-les-responsables-politiques-de-l-attaque-sur-cuba_65226204.html)). Selon Le Figaro, il a aussi appelé à « une initiative de médiation internationale » pour « parvenir à une transition démocratique » ([Le Figaro avec AFP](https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228)).",
+            "**Bruno Retailleau (LR)** : « On ne peut pas défendre les frontières en Ukraine et accepter ailleurs l’ingérence et le retour des sphères d’influence » ([franceinfo](https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html)).",
+            "**Marine Le Pen (RN)** demande que la France condamne les frappes « sans attendre » et veille « à la sécurité de ses territoires qui seraient touchés par une guerre dans les Caraïbes », en citant la Guadeloupe, la Martinique, Saint-Martin et Saint-Barthélemy ([Euronews](https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba)).",
+            "**Éric Zemmour (Reconquête)**, sur X le 29 décembre, refuse les deux camps : la France « n’a à être ni le porte-voix de Washington, ni l’avocat de l’atroce régime de La Havane ». Il juge la classe politique « droguée depuis 50 ans aux vapeurs entêtantes du droit international » ([Ouest-France, direct](https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-va-se-reunir-en-urgence-ce-mardi-apres-midi-8ce227cc-19b1-40c8-8b80-849a82ac200e))."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Le scrutin est fixé aux 11 et 25 avril 2027, selon l’annonce de l’Élysée du 23 décembre 2026 ([info.gouv.fr](https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles)). D’ici là, la question posée par Cuba reviendra sans doute : condamner une frappe est une chose, dire ce que la France peut faire ensuite en est une autre (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "candidats",
+      "id": "doe",
+      "title": "Boîte DOE : Cuba, que disent les candidats 2027 ?",
+      "intro": "Lecture analytique et non exhaustive de positions datées, relevées du 28 au 31 décembre 2026, sur deux questions : la condamnation des frappes américaines, et la qualification du régime cubain. Les lectures décrivent ce que nous avons trouvé (déclaration, date, support). Ce n’est ni un soutien à un candidat, ni un jugement sur le fond, ni une consigne de vote. « Pas de position publique trouvée » signifie que nous n’avons rien trouvé de daté, pas qu’il n’existe aucune position.",
+      "table": {
+        "caption": "Cuba, que disent les candidats 2027 ?",
+        "headers": [
+          "Candidat",
+          "Sur les frappes américaines",
+          "Sur le régime cubain",
+          "Sources"
+        ],
+        "rows": [
+          [
+            "**Jean-Luc Mélenchon (LFI)**",
+            "« Aucune justification n’existe, autre que la volonté de terroriser un peuple pour le soumettre » ; demande que la France « s’avancer à l’ONU » ; propose une présence de la Marine nationale autour des îles françaises des Caraïbes (28/12).",
+            "Pas de qualification de « dictature » en décembre 2026 trouvée ; hommage à « la voix immense de Fidel » place de la République (28/12). La phrase « Je ne suis pas d’accord pour qualifier Cuba de dictature » date du 5 janvier 2011 selon CNews. Antoine Léaument (LFI) explique sur TF1 le refus de qualifier le régime.",
+            "[10] [11] [6] [7] [13] [14]"
+          ],
+          [
+            "**Les Écologistes (Marine Tondelier, ralliée à Mélenchon)**",
+            "Opérations « décidées et conduites en violant sciemment le droit international » ; demande une réunion d’urgence des forces politiques (28/12). Cosignataire de la lettre du 30/12 jugeant Macron « pas à la hauteur ».",
+            "Pas de position publique trouvée sur la qualification du régime.",
+            "[11] [8] [18]"
+          ],
+          [
+            "**Fabien Roussel (PCF)**",
+            "« Stop à la folie meurtrière de Trump ! La France doit agir immédiatement » (28/12) ; réaction de Macron « pas du tout à la hauteur ».",
+            "Pas de position publique trouvée de Fabien Roussel lui-même sur la qualification du régime.",
+            "[10] [11] [3]"
+          ],
+          [
+            "**Raphaël Glucksmann (PS-Place publique)**",
+            "Attaque « fondée sur aucune menace imminente, ni aucune forme de légalité », « inacceptable » (28/12).",
+            "« La dictature castriste est détestable ».",
+            "[15] [10] [3]"
+          ],
+          [
+            "**Édouard Philippe (Horizons)**",
+            "« Violation flagrante du droit international » ; demande que la France condamne « fermement » et saisisse le Conseil de sécurité (28/12).",
+            "Pas de position publique trouvée sur la qualification du régime.",
+            "[10] [4]"
+          ],
+          [
+            "**Gabriel Attal (Renaissance)**",
+            "« Les États-Unis bafouent le droit international » ; critique l’impuissance européenne et « la seule indignation permanente » (28/12).",
+            "Pas de position publique trouvée sur la qualification du régime.",
+            "[9] [3]"
+          ],
+          [
+            "**David Lisnard (Nouvelle Énergie)**",
+            "Déplore « un recours banalisé et décomplexé à la force » ; propose une médiation internationale (28/12).",
+            "« Sans aucune sympathie pour le régime communiste cubain, qui a privé son peuple de liberté et l’a plongé dans le dénuement ».",
+            "[19] [3]"
+          ],
+          [
+            "**Bruno Retailleau (LR)**",
+            "« Rien ne justifie ni ne légitime cette opération en l’état » (28/12).",
+            "« C’est une dictature communiste qui ruine le peuple cubain et bâillonne toutes ses libertés ».",
+            "[11] [10]"
+          ],
+          [
+            "**Marine Le Pen (RN)**",
+            "« Agression caractérisée » ; la France doit condamner les frappes « sans attendre » (28/12).",
+            "« Dénoncer cette action américaine n’absout en rien la dictature communiste ».",
+            "[4] [11]"
+          ],
+          [
+            "**Éric Zemmour (Reconquête)**",
+            "Ne condamne pas explicitement les frappes dans son message du 29 décembre ; la France ne doit être « ni le porte-voix de Washington, ni l’avocat de l’atroce régime de La Havane » (29/12).",
+            "« L’atroce régime de La Havane ».",
+            "[17]"
+          ],
+          [
+            "*Emmanuel Macron (président, non candidat)*",
+            "*Action « menée en violation du droit international », qu’il dit « déplorer » ; appel à la « retenue » (28/12).*",
+            "*Demande au « régime en place à La Havane » de faire droit aux « aspirations du peuple cubain à la liberté et à la prospérité ».*",
+            "[4] [3]"
+          ]
+        ]
+      },
+      "note": "Badge des courants, lu au regard de la thèse (la condamnation des frappes est presque unanime ; la crédibilité internationale des candidats se joue sur deux autres points, la qualification du régime cubain et ce qu’ils demandent à la France) : Condamnent les frappes et qualifient le régime de dictature, ou le condamnent en termes durs : Glucksmann, Retailleau, Le Pen ; Lisnard (« régime communiste cubain, qui a privé son peuple de liberté »). Condamnent les frappes sans qualifier publiquement le régime, dans les sources lues : Mélenchon et LFI (refus du mot « dictature » expliqué par Antoine Léaument), Roussel, les Écologistes, Philippe, Attal. Renvoient dos à dos Washington et La Havane, sans condamnation explicite des frappes dans son message du 29 décembre : Zemmour. Jugent insuffisante la réaction de Macron : LFI, les Écologistes et le PCF (lettre du 30/12), Roussel, Attal, et Retailleau par son porte-parole."
+    },
+    {
+      "kind": "prose",
+      "id": "ce-qu-on-ne-sait-pas-encore",
+      "title": "Ce qu’on ne sait pas encore",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Si d’autres frappes suivront. Donald Trump a menacé d’une « attaque bien plus puissante et sévère » en cas de riposte cubaine ([Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html)).",
+            "Le bilan humain exact : le blessé évoqué par le président cubain n’a pas été confirmé de façon indépendante ([franceinfo avec AFP](https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html) ; [Le Monde](https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html)).",
+            "Si Jean-Luc Mélenchon a redit lui-même, en décembre 2026, la phrase de 2011 sur le mot « dictature ». L’article du Point n’a pas pu être lu directement.",
+            "La suite à l’ONU, après une réunion du Conseil de sécurité sans résolution ([Le Parisien](https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php))."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_intro": "Documents cités dans l’article.",
+  "sources_groups": [
+    {
+      "title": "Sources",
+      "items": [
+        {
+          "label": "1. Le Monde, « Pourquoi les États-Unis attaquent Cuba ? Ce que l’on sait des frappes américaines sur La Havane », 28 décembre 2026. https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html",
+          "lead": "1. Le Monde, « Pourquoi les États-Unis attaquent Cuba ? Ce que l’on sait des frappes américaines sur La Havane », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html",
+              "url": "https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html"
+            }
+          ]
+        },
+        {
+          "label": "2. franceinfo avec AFP, « Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l’on sait des frappes américaines menées sur Cuba », 28 décembre 2026. https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
+          "lead": "2. franceinfo avec AFP, « Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l’on sait des frappes américaines menées sur Cuba », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
+              "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
+            }
+          ]
+        },
+        {
+          "label": "3. Le Figaro avec AFP, « Cuba : Macron dénonce une \"violation du droit international\" et exhorte les États-Unis à la \"retenue\" », 28 décembre 2026. https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228",
+          "lead": "3. Le Figaro avec AFP, « Cuba : Macron dénonce une \"violation du droit international\" et exhorte les États-Unis à la \"retenue\" », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228",
+              "url": "https://www.lefigaro.fr/flash-actu/cuba-macron-denonce-une-violation-du-droit-international-et-exhorte-les-etats-unis-a-la-retenue-20261228"
+            }
+          ]
+        },
+        {
+          "label": "4. Euronews, Olivier Tolachides, « Cuba : d’Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises », 28 décembre 2026. https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+          "lead": "4. Euronews, Olivier Tolachides, « Cuba : d’Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+              "url": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba"
+            }
+          ]
+        },
+        {
+          "label": "5. Le Nouvel Obs, Hélio Lamour, « \"Vive Cuba libre\" versus \"dictature détestable\" : sur la nature du régime cubain, Mélenchon et Glucksmann aux antipodes », 30 décembre 2026. https://www.nouvelobs.com/monde/20261230.OBS339076/vive-cuba-libre-versus-dictature-detestable-sur-la-nature-du-regime-cubain-melenchon-et-glucksmann-aux-antipodes.html",
+          "lead": "5. Le Nouvel Obs, Hélio Lamour, « \"Vive Cuba libre\" versus \"dictature détestable\" : sur la nature du régime cubain, Mélenchon et Glucksmann aux antipodes », 30 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.nouvelobs.com/monde/20261230.OBS339076/vive-cuba-libre-versus-dictature-detestable-sur-la-nature-du-regime-cubain-melenchon-et-glucksmann-aux-antipodes.html",
+              "url": "https://www.nouvelobs.com/monde/20261230.OBS339076/vive-cuba-libre-versus-dictature-detestable-sur-la-nature-du-regime-cubain-melenchon-et-glucksmann-aux-antipodes.html"
+            }
+          ]
+        },
+        {
+          "label": "6. RFI, Victorien Willaume, « France : en première ligne pour soutenir Cuba, Jean-Luc Mélenchon rappelle son admiration pour Fidel Castro », 29 décembre 2026. https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro",
+          "lead": "6. RFI, Victorien Willaume, « France : en première ligne pour soutenir Cuba, Jean-Luc Mélenchon rappelle son admiration pour Fidel Castro », 29 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro",
+              "url": "https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro"
+            }
+          ]
+        },
+        {
+          "label": "7. Le Point, « \"Je ne suis pas d’accord pour qualifier Cuba de dictature\" : pourquoi Jean-Luc Mélenchon reste fidèle au régime castriste », 28 décembre 2026 (titre lu ; article non accessible directement). https://www.lepoint.fr/politique/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-pourquoi-jean-luc-melenchon-reste-fidele-au-Q533GZUFENBPPH4RLKOF6THMRU/",
+          "lead": "7. Le Point, « \"Je ne suis pas d’accord pour qualifier Cuba de dictature\" : pourquoi Jean-Luc Mélenchon reste fidèle au régime castriste », 28 décembre 2026 (titre lu ; article non accessible directement)",
+          "links": [
+            {
+              "label": "https://www.lepoint.fr/politique/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-pourquoi-jean-luc-melenchon-reste-fidele-au-Q533GZUFENBPPH4RLKOF6THMRU/",
+              "url": "https://www.lepoint.fr/politique/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-pourquoi-jean-luc-melenchon-reste-fidele-au-Q533GZUFENBPPH4RLKOF6THMRU/"
+            }
+          ]
+        },
+        {
+          "label": "8. Le Parisien, Florian Bouhot, « Frappes américaines à Cuba : LFI, les Écologistes et le PCF appellent Macron à élever la voix et à se mettre \"à la hauteur de la gravité des faits\" », 30 décembre 2026. https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php",
+          "lead": "8. Le Parisien, Florian Bouhot, « Frappes américaines à Cuba : LFI, les Écologistes et le PCF appellent Macron à élever la voix et à se mettre \"à la hauteur de la gravité des faits\" », 30 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php",
+              "url": "https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php"
+            }
+          ]
+        },
+        {
+          "label": "9. Attal Président, « Frappes américaines sur Cuba : Gabriel Attal veut une Europe capable de peser », 29 décembre 2026 (site de campagne, source primaire de la déclaration). https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe",
+          "lead": "9. Attal Président, « Frappes américaines sur Cuba : Gabriel Attal veut une Europe capable de peser », 29 décembre 2026 (site de campagne, source primaire de la déclaration)",
+          "links": [
+            {
+              "label": "https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe",
+              "url": "https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe"
+            }
+          ]
+        },
+        {
+          "label": "10. franceinfo, « \"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle », 28 décembre 2026. https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+          "lead": "10. franceinfo, « \"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+              "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html"
+            }
+          ]
+        },
+        {
+          "label": "11. BFMTV, direct « Frappe américaine contre Cuba », 28 décembre 2026. https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html",
+          "lead": "11. BFMTV, direct « Frappe américaine contre Cuba », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html",
+              "url": "https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html"
+            }
+          ]
+        },
+        {
+          "label": "12. franceinfo, « Frappes américaines à Cuba : \"si on voulait agir, il y avait des moyens d’agir\", estime Pierre-Henri Dumont, porte-parole de Bruno Retailleau », 30 décembre 2026. https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/frappes-americaines-a-cuba-si-on-voulait-agir-il-y-avait-des-moyens-d-agir-estime-pierre-henri-dumont-le-porte-parole-de-bruno-retailleau_8343806.html",
+          "lead": "12. franceinfo, « Frappes américaines à Cuba : \"si on voulait agir, il y avait des moyens d’agir\", estime Pierre-Henri Dumont, porte-parole de Bruno Retailleau », 30 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/frappes-americaines-a-cuba-si-on-voulait-agir-il-y-avait-des-moyens-d-agir-estime-pierre-henri-dumont-le-porte-parole-de-bruno-retailleau_8343806.html",
+              "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/frappes-americaines-a-cuba-si-on-voulait-agir-il-y-avait-des-moyens-d-agir-estime-pierre-henri-dumont-le-porte-parole-de-bruno-retailleau_8343806.html"
+            }
+          ]
+        },
+        {
+          "label": "13. CNews, « \"Je ne suis pas d’accord pour qualifier Cuba de dictature\", \"Vive Cuba libre\"... Entre Jean-Luc Mélenchon et l’île, une fidélité vieille de plusieurs années », 29 décembre 2026. https://www.cnews.fr/france/2026-12-29/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-vive-cuba-libre-entre",
+          "lead": "13. CNews, « \"Je ne suis pas d’accord pour qualifier Cuba de dictature\", \"Vive Cuba libre\"... Entre Jean-Luc Mélenchon et l’île, une fidélité vieille de plusieurs années », 29 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.cnews.fr/france/2026-12-29/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-vive-cuba-libre-entre",
+              "url": "https://www.cnews.fr/france/2026-12-29/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-vive-cuba-libre-entre"
+            }
+          ]
+        },
+        {
+          "label": "14. RFI, Victorien Willaume, « Présidentielle 2027 : Jean-Luc Mélenchon attaqué pour son \"deux poids deux mesures\" sur Cuba », 31 décembre 2026. https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+          "lead": "14. RFI, Victorien Willaume, « Présidentielle 2027 : Jean-Luc Mélenchon attaqué pour son \"deux poids deux mesures\" sur Cuba », 31 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+              "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba"
+            }
+          ]
+        },
+        {
+          "label": "15. Le Journal du Dimanche, Gautier Cruchaudet, « De Glucksmann à LFI, la gauche condamne les frappes américaines sur Cuba », 28 décembre 2026. https://www.lejdd.fr/politique/de-glucksmann-a-lfi-la-gauche-condamne-les-frappes-americaines-sur-cuba-192399",
+          "lead": "15. Le Journal du Dimanche, Gautier Cruchaudet, « De Glucksmann à LFI, la gauche condamne les frappes américaines sur Cuba », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.lejdd.fr/politique/de-glucksmann-a-lfi-la-gauche-condamne-les-frappes-americaines-sur-cuba-192399",
+              "url": "https://www.lejdd.fr/politique/de-glucksmann-a-lfi-la-gauche-condamne-les-frappes-americaines-sur-cuba-192399"
+            }
+          ]
+        },
+        {
+          "label": "16. Le Monde, Robin Richardot, « Bombardements à Cuba : la gauche française se retrouve dans la critique de Donald Trump malgré quelques divergences », 29 décembre 2026. https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html",
+          "lead": "16. Le Monde, Robin Richardot, « Bombardements à Cuba : la gauche française se retrouve dans la critique de Donald Trump malgré quelques divergences », 29 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html"
+            }
+          ]
+        },
+        {
+          "label": "17. Ouest-France, direct « Frappes américaines sur Cuba », entrée de 11 h 49 citant le post d’Éric Zemmour sur X du 29 décembre 2026. https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-va-se-reunir-en-urgence-ce-mardi-apres-midi-8ce227cc-19b1-40c8-8b80-849a82ac200e",
+          "lead": "17. Ouest-France, direct « Frappes américaines sur Cuba », entrée de 11 h 49 citant le post d’Éric Zemmour sur X du 29 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-va-se-reunir-en-urgence-ce-mardi-apres-midi-8ce227cc-19b1-40c8-8b80-849a82ac200e",
+              "url": "https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-va-se-reunir-en-urgence-ce-mardi-apres-midi-8ce227cc-19b1-40c8-8b80-849a82ac200e"
+            }
+          ]
+        },
+        {
+          "label": "18. L’Internaute, « Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l’année électorale débute » (Marine Tondelier, candidature retirée le 13 décembre 2026). https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/",
+          "lead": "18. L’Internaute, « Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour alors que l’année électorale débute » (Marine Tondelier, candidature retirée le 13 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/",
+              "url": "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/"
+            }
+          ]
+        },
+        {
+          "label": "19. actu.fr avec AFP, « \"Logique du caïd\" : d’Emmanuel Macron à Marine Le Pen, ce que pensent les responsables politiques de l’attaque sur Cuba », 28 décembre 2026. https://actu.fr/politique/logique-du-caid-d-emmanuel-macron-a-marine-le-pen-ce-que-pensent-les-responsables-politiques-de-l-attaque-sur-cuba_65226204.html",
+          "lead": "19. actu.fr avec AFP, « \"Logique du caïd\" : d’Emmanuel Macron à Marine Le Pen, ce que pensent les responsables politiques de l’attaque sur Cuba », 28 décembre 2026",
+          "links": [
+            {
+              "label": "https://actu.fr/politique/logique-du-caid-d-emmanuel-macron-a-marine-le-pen-ce-que-pensent-les-responsables-politiques-de-l-attaque-sur-cuba_65226204.html",
+              "url": "https://actu.fr/politique/logique-du-caid-d-emmanuel-macron-a-marine-le-pen-ce-que-pensent-les-responsables-politiques-de-l-attaque-sur-cuba_65226204.html"
+            }
+          ]
+        },
+        {
+          "label": "20. info.gouv.fr, « Présidentielle 2027 : les dates officielles », 23 décembre 2026. https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+          "lead": "20. info.gouv.fr, « Présidentielle 2027 : les dates officielles », 23 décembre 2026",
+          "links": [
+            {
+              "label": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+              "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_closing": "Cette analyse rapporte des déclarations, des posts, des communiqués et des lettres tels que publiés par leurs auteurs ou rapportés par la presse. Quand un média rapporte une position, elle est citée comme telle. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction. Aucun sondage n’est utilisé.",
+  "liens_internes": []
+}
