@@ -1,0 +1,401 @@
+{
+  "slug": "dates-presidentielle-macron-rouvre-les-consultations",
+  "title": "Dates de la présidentielle : Macron rouvre les consultations, sans promettre de changer le calendrier",
+  "eyebrow": "Enquête et analyse · Présidentielle 2027",
+  "type_label": "Enquête et analyse",
+  "date": "2026-12-10",
+  "updated": "2026-12-10",
+  "kicker": "Enquête et analyse · La rédaction · 10 décembre 2026",
+  "author": "La rédaction",
+  "author_role": "Rédaction LMDPT",
+  "chapo": "Mercredi 9 décembre, Emmanuel Macron a demandé au ministre de l’Intérieur, Laurent Nuñez, de mener de « nouvelles consultations » avec les candidats et les partis pour « dégager un consensus » sur les dates de la présidentielle de 2027, aujourd’hui fixées aux 18 avril et 2 mai. Le porte-parole du gouvernement a refusé de « préjuger » du résultat, et le ministre a précisé que cette réouverture « ne préjuge absolument pas de la décision qui sera prise ». Bruno Retailleau, qui a saisi le Conseil constitutionnel, répond : « Mieux vaut tard que jamais ». La porte est rouverte. Personne ne dit encore ce qu’il y a derrière.",
+  "description": "Macron demande de « nouvelles consultations » sur les dates de 2027, sans promettre de les changer. Le 1er-Mai d’un côté, les vacances scolaires et les Outre-mer de l’autre.",
+  "disclaimer": "Cette analyse rapporte des déclarations, des posts, un recours et des textes officiels tels que publiés par leurs auteurs. Quand un média rapporte une position, elle est citée comme telle. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction. Aucun sondage n’est utilisé.",
+  "tags": [
+    "lmdpt",
+    "analyse",
+    "presidentielle-2027",
+    "dates-scrutin",
+    "doe"
+  ],
+  "x_hook": "Mercredi 9 décembre, Emmanuel Macron a demandé au ministre de l’Intérieur, Laurent Nuñez, de mener de « nouvelles consultations » avec les candidats et les partis pour « dégager un consensus » sur les dates de la présidentielle de 2027, aujourd’hui fixées aux 18 avril et 2 mai. Le porte-parole du gouvernement a refusé de « préjuger » du résultat, et le ministre a précisé que cette réouverture « ne préjuge absolument pas de la décision qui sera prise ». Bruno Retailleau, qui a saisi le Conseil constitutionnel, répond : « Mieux vaut tard que jamais ». La porte est rouverte. Personne ne dit encore ce qu’il y a derrière.",
+  "hues": [
+    {
+      "slug": "avancer-une-semaine",
+      "label": "Avancer d’une semaine",
+      "color": "#162561",
+      "rationale": "Retailleau (recours au Conseil constitutionnel, 4 décembre ; « Mieux vaut tard que jamais », 9 décembre)."
+    },
+    {
+      "slug": "changer-les-dates",
+      "label": "Changer les dates",
+      "color": "#3b5bdb",
+      "rationale": "Lisnard (26 novembre, et argument des Outre-mer le 9 décembre) ; RN par Louis Aliot (25 octobre) ; Glucksmann (2 novembre)."
+    },
+    {
+      "slug": "critique-date",
+      "label": "Critique de la date retenue",
+      "color": "#8a5a00",
+      "rationale": "Philippe, sur LCI : « je suis même assez certain que c’est un mauvais choix » (20 Minutes, 25 novembre)."
+    },
+    {
+      "slug": "ne-pas-changer-les-regles",
+      "label": "Ne pas changer les règles en cours de partie",
+      "color": "#3d7a62",
+      "rationale": "LFI par Manuel Bompard, selon 20 Minutes (9 décembre) : « pas très à l’aise » avec l’idée de « changer les règles du jeu alors que la partie a commencé »."
+    },
+    {
+      "slug": "pas-de-position",
+      "label": "Pas de position trouvée au 09/12",
+      "color": "#5a6570",
+      "rationale": "Attal : aucune déclaration datée sur les dates du scrutin trouvée au 9 décembre."
+    }
+  ],
+  "preamble": "Notre [Une du 27 novembre](https://lemediadupremiertour.fr/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral/) posait le débat ; le fait nouveau, c’est la réouverture des consultations, et l’angle des Outre-mer.",
+  "sections": [
+    {
+      "kind": "prose",
+      "id": "annonce",
+      "title": "Ce que le gouvernement a annoncé mercredi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mercredi 9 décembre, à l’issue du Conseil des ministres, le porte-parole du gouvernement, Mathieu Lefèvre, a annoncé qu’Emmanuel Macron avait demandé au ministre de l’Intérieur, Laurent Nuñez, de mener de « nouvelles consultations » avec les candidats et les partis pour « dégager un consensus » sur les dates de l’élection présidentielle de 2027 ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html)). Pour l’heure, le premier tour est prévu le dimanche 18 avril et le second le dimanche 2 mai, « donc au lendemain des défilés très politiques du 1er-Mai » ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html))."
+        },
+        {
+          "type": "p",
+          "text": "Questionné sur la possibilité que ces dates soient modifiées, Mathieu Lefèvre a refusé de « préjuger » du résultat de ces consultations ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html)). Il a aussi assuré que « le gouvernement n’est pas sourd au débat » ([20 Minutes](https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin)). Au Sénat, Laurent Nuñez a dit la même chose, en plus net : la réouverture de la réflexion « ne préjuge absolument pas de la décision qui sera prise » ([franceinfo, direct du 9 décembre](https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html)). Il a précisé le cadre : « Je veux ouvrir une phase de consultations. (...) Ensuite, le gouvernement prendra une décision au plus tard 10 semaines avant le début du scrutin, fin janvier ou début février en fonction de l’option qui sera retenue » ([franceinfo, direct du 9 décembre](https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html))."
+        },
+        {
+          "type": "p",
+          "text": "Ce délai n’est pas un choix de communication. La loi du 6 novembre 1962 prévoit que, lorsque l’élection a lieu dans les conditions prévues au troisième alinéa de l’article 7 de la Constitution, « les électeurs sont convoqués par un décret publié au moins dix semaines avant la date du premier tour de scrutin » ([loi du 6 novembre 1962](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684037)). 20 Minutes fait le calcul pour l’option avancée : le décret doit être publié « fin janvier si l’option du 11 avril était retenue » ([20 Minutes](https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin))."
+        },
+        {
+          "type": "p",
+          "text": "RTL parle d’un « revirement » : « Le gouvernement a écarté plusieurs fois cette idée, jusqu’au revirement d’Emmanuel Macron ce mercredi 9 décembre » ([RTL](https://www.rtl.fr/actu/politique/c-est-un-geste-politique-pourquoi-emmanuel-macron-relance-le-debat-sur-les-dates-de-la-presidentielle-2027-7900705551)). Le mot est celui de RTL, pas celui du gouvernement. Le gouvernement, lui, ouvre des consultations et dit qu’il décidera plus tard."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "contraintes",
+      "title": "Deux paires de dimanches, deux contraintes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Les dates actuelles ont été arrêtées en juillet. franceinfo rappelle qu’elles avaient été définies « après des consultations avec les forces politiques, pour éviter les vacances scolaires du printemps qui s’étalent, selon les zones, du 3 avril au 2 mai » ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html)). L’exécutif avait défendu son choix par la recherche d’une « maximisation de la participation des Français » ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html))."
+        },
+        {
+          "type": "p",
+          "text": "L’autre option tient en une semaine d’avance : le premier tour le 11 avril, le second le 25. Selon franceinfo, c’est la « seule autre option permise par la Constitution » ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html)). La Constitution fixe une fenêtre : « L’élection du nouveau Président a lieu vingt jours au moins et trente-cinq jours au plus avant l’expiration des pouvoirs du président en exercice » ([Constitution, article 7](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur))."
+        },
+        {
+          "type": "p",
+          "text": "Avancer d’une semaine règle un problème et en crée un autre. Le président du Sénat, Gérard Larcher, demande d’avancer le calendrier aux 11 et 25 avril. RTL note que « ce n’est pas idéal car l’élection tomberait en pleine vacances scolaires, deux zones sur trois pour chaque dimanche » ([RTL](https://www.rtl.fr/actu/politique/c-est-un-geste-politique-pourquoi-emmanuel-macron-relance-le-debat-sur-les-dates-de-la-presidentielle-2027-7900705551)). D’un côté, le 1er-Mai. De l’autre, les vacances. Aucune des deux paires de dimanches ne coche toutes les cases (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "silence",
+      "title": "Le 1er-Mai et le silence électoral",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Le grief contre le 2 mai tient à une règle du code électoral. L’article L49 dit qu’« à partir de la veille du scrutin à zéro heure », il est interdit de distribuer « des bulletins, circulaires et autres documents », de diffuser en ligne « tout message ayant le caractère de propagande électorale » et de « tenir une réunion électorale » ([article L49 du code électoral](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039446215)). Pour un second tour le dimanche 2 mai, cette veille est le samedi 1er mai. franceinfo résume : le code électoral prévoit « une pause dans la campagne à partir du vendredi précédant le vote, donc le 30 avril pour le second tour », ce qui est « difficilement compatible avec les défilés du 1er-Mai », où s’expriment des syndicalistes et des responsables politiques, avait fait valoir Gérard Larcher ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html))."
+        },
+        {
+          "type": "p",
+          "text": "Vendredi 4 décembre, Bruno Retailleau a porté ce grief devant le Conseil constitutionnel, selon un recours consulté par l’AFP ([franceinfo avec AFP](https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html)). Il y écrit : « La fixation de l’élection présidentielle aux dimanches 18 avril et 2 mai 2027 risquerait de porter une atteinte grave à la sincérité du scrutin ». Il préconise de retenir, « non pas les dates des dimanches 18 avril et 2 mai 2027 décidées par le gouvernement, mais celles des dimanches 11 et 25 avril 2027 » ([franceinfo avec AFP](https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html)). Il y avait vu, plus tôt, « une date de bordélisation » ([franceinfo](https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html))."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "outremer",
+      "title": "Et, pour certains Outre-mer, un samedi 1er mai",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Il y a un angle moins commenté, et David Lisnard l’a mis en avant le jour même. Sur X, à 12 h 39, il écrit : « Et que les outre-mer soient enfin respectées dans le choix des dates de l’élection présidentielle. » Puis : « le calendrier retenu par le président de la république, initialement imposé une date de second tour le samedi… 1er mai notamment aux Antilles françaises, en Guyane, en Polynésie. Ce n’est pas respectueux » ([post de David Lisnard sur X](https://x.com/davidlisnard/status/2130628377606234113))."
+        },
+        {
+          "type": "p",
+          "text": "Le vote anticipé existe depuis longtemps. Selon France-Antilles Martinique (1er juillet 2026), « comme à chaque élection présidentielle depuis 2007 », les électeurs de Guadeloupe, de Martinique, de Guyane, de Saint-Barthélemy, de Saint-Martin, de Saint-Pierre-et-Miquelon et de la Polynésie française voteront « dès le samedi, soit les 17 avril et 1er mai » ([France-Antilles Martinique](https://www.martinique.franceantilles.fr/actualite/politique/presidentielle-2027-rendez-vous-les-18-avril-et-2-mai-certains-territoires-ultramarins-voteront-la-veille-1084742.php)). Le même journal explique l’objectif : éviter que ces électeurs ne votent alors que les premiers résultats sont déjà connus dans l’Hexagone, à cause du décalage horaire ([France-Antilles Martinique](https://www.martinique.franceantilles.fr/actualite/politique/presidentielle-2027-rendez-vous-les-18-avril-et-2-mai-certains-territoires-ultramarins-voteront-la-veille-1084742.php)). Leurs résultats restent confidentiels jusqu’à 20 heures, heure de Paris, le dimanche ([France-Antilles Martinique](https://www.martinique.franceantilles.fr/actualite/politique/presidentielle-2027-rendez-vous-les-18-avril-et-2-mai-certains-territoires-ultramarins-voteront-la-veille-1084742.php))."
+        },
+        {
+          "type": "p",
+          "text": "Donc, avec le calendrier actuel, une partie des Outre-mer voterait au second tour le samedi 1er mai, le jour même des défilés. Ce n’est pas une découverte de décembre : c’était déjà écrit en juillet. Mais c’est un argument supplémentaire dans la discussion que le gouvernement rouvre (analyse LMDPT)."
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "id": "reactions",
+      "title": "Qui salue, qui voulait déjà avancer, qui ne veut pas changer les règles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bruno Retailleau a réagi sur X : « Mieux vaut tard que jamais » ([post de Bruno Retailleau sur X](https://x.com/BrunoRetailleau/status/2130631741584949553)). Selon franceinfo, l’entourage du candidat LR ajoute : « Nous avions fait un recours devant le Conseil constitutionnel » ; « Nous sommes donc satisfaits que le sujet soit remis sur la table » ([franceinfo, direct du 9 décembre](https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html)). 20 Minutes note que David Lisnard salue lui aussi l’annonce ([20 Minutes](https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin))."
+        },
+        {
+          "type": "p",
+          "text": "Les positions de fond étaient déjà connues en novembre. Édouard Philippe, sur LCI : « Je ne suis pas sûr que ce soit un bon choix, je suis même assez certain que c’est un mauvais choix » ([20 Minutes, 25 novembre](https://www.20minutes.fr/politique/4265662-20261125-presidentielle-2027-2-mai-bien-meilleure-date-second-tour-selon-gouvernement)). Raphaël Glucksmann jugeait un décalage judicieux « vu l’état de polarisation, vu l’état de détestation, vu l’état de violence dans la société », selon Le Parisien ([Le Parisien, 2 novembre](https://www.leparisien.fr/elections/presidentielle/ce-serait-intelligent-raphael-glucksmann-favorable-au-decalage-des-dates-de-lelection-presidentielle-02-11-2026-3GPTYT3QGFBCJN3CR5IW2DACYU.php)). Au RN, Louis Aliot avait protesté le 25 octobre : « La neutralité et la sérénité qui doivent prévaloir avant le vote du dimanche seront nécessairement rompues » par les manifestations du 1er-Mai ([BFMTV, 2 novembre](https://www.bfmtv.com/politique/faut-il-changer-les-dates-de-la-presidentielle-2027-le-second-tour-de-l-election-au-lendemain-du-1er-mai-divise-les-candidats_AD-202611020404.html)). Le 26 novembre, David Lisnard rejoignait « l’appel à changer les dates » : « On est obligés d’anticiper une possible violence sur le 1ᵉʳ-Mai » ([TF1 Info, 26 novembre](https://www.tf1info.fr/politique/elections/presidentielle/presidentielles-2027-l-epineuse-question-des-dates-toujours-au-coeur-des-debats-2478400.html))."
+        },
+        {
+          "type": "p",
+          "text": "De l’autre côté, LFI ne veut pas changer de calendrier. Selon 20 Minutes, son coordinateur national, Manuel Bompard, a dit n’être « pas très à l’aise » avec l’idée de « changer les règles du jeu alors que la partie a commencé », et avait affirmé en novembre : « Ce ne serait pas la première fois en France qu’il y aurait une élection au lendemain d’une date de manifestation » ([20 Minutes](https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin)). 20 Minutes écrit aussi que ce calendrier « fait désormais presque consensus contre lui », d’Édouard Philippe à Raphaël Glucksmann en passant par Louis Aliot ([20 Minutes](https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin)). Presque : LFI reste à part."
+        },
+        {
+          "type": "p",
+          "text": "Nous n’avons pas trouvé, au 9 décembre, de réaction datée de Marine Le Pen elle-même, ni de Gabriel Attal, à l’annonce des nouvelles consultations. Leur absence ici ne veut pas dire qu’ils n’ont rien dit."
+        }
+      ]
+    },
+    {
+      "kind": "candidats",
+      "id": "doe",
+      "title": "Boîte DOE : faut-il avancer la présidentielle aux 11 et 25 avril ?",
+      "intro": "Lecture analytique et non exhaustive de positions datées sur une seule question : faut-il avancer d’une semaine la présidentielle pour que le second tour n’ait pas lieu au lendemain du 1er-Mai ? Seules figurent des positions que nous avons pu vérifier dans une déclaration publique, un post ou un recours rapporté par la presse. Une position rapportée par un média porte la mention « selon » et le nom du média. Quand un cadre parle pour un candidat, nous le précisons. Ce n’est ni un soutien à un candidat, ni un jugement sur le fond, ni une consigne de vote. « Pas de position trouvée au 09/12 » signifie que nous n’avons rien trouvé de daté, pas qu’il n’existe aucune position.",
+      "table": {
+        "caption": "Dates de la présidentielle : positions datées des candidats",
+        "headers": [
+          "Personnalité / courant",
+          "Lecture",
+          "Position",
+          "Sources"
+        ],
+        "rows": [
+          [
+            "Retailleau / LR",
+            "Avancer d’une semaine",
+            "Candidat. Recours au Conseil constitutionnel le 4 décembre : la fixation de l’élection aux 18 avril et 2 mai « risquerait de porter une atteinte grave à la sincérité du scrutin » ; il préconise les 11 et 25 avril. Le 9 décembre, sur X : « Mieux vaut tard que jamais ».",
+            "[5][7][2]"
+          ],
+          [
+            "Lisnard / Nouvelle Énergie",
+            "Changer les dates, argument des Outre-mer",
+            "Candidat. Le 26 novembre, il rejoint « l’appel à changer les dates ». Le 9 décembre, sur X : le second tour tomberait le samedi 1er mai « notamment aux Antilles françaises, en Guyane, en Polynésie. Ce n’est pas respectueux ». Selon 20 Minutes, il salue l’annonce des nouvelles consultations.",
+            "[15][6][3]"
+          ],
+          [
+            "Le Pen / RN",
+            "Changer les dates (cadre du parti)",
+            "Candidate. Position exprimée par Louis Aliot, le 25 octobre : « La neutralité et la sérénité qui doivent prévaloir avant le vote du dimanche seront nécessairement rompues » par les manifestations du 1er-Mai. Aucune déclaration de Marine Le Pen elle-même sur ce point trouvée au 9 décembre.",
+            "[14]"
+          ],
+          [
+            "Glucksmann / Place publique",
+            "Changer les dates",
+            "Candidat. Selon Le Parisien (2 novembre), il juge un décalage judicieux « vu l’état de polarisation, vu l’état de détestation, vu l’état de violence dans la société ».",
+            "[13]"
+          ],
+          [
+            "Philippe / Horizons",
+            "Critique de la date retenue",
+            "Candidat. Sur LCI, rapporté par 20 Minutes le 25 novembre : « Je ne suis pas sûr que ce soit un bon choix, je suis même assez certain que c’est un mauvais choix ». Pas de réaction datée à l’annonce du 9 décembre trouvée.",
+            "[12]"
+          ],
+          [
+            "Mélenchon / LFI",
+            "Ne pas changer les règles en cours de partie (cadre du parti)",
+            "Candidat. Selon 20 Minutes (9 décembre), Manuel Bompard, coordinateur de LFI, a dit n’être « pas très à l’aise » avec l’idée de « changer les règles du jeu alors que la partie a commencé ».",
+            "[3]"
+          ],
+          [
+            "Attal",
+            "Pas de position trouvée au 09/12",
+            "Aucune déclaration datée sur les dates du scrutin trouvée au 9 décembre.",
+            "Aucune source"
+          ]
+        ]
+      },
+      "note": "Badge des courants, lu au regard de la thèse (le gouvernement rouvre les consultations sans promettre de changer les dates ; chaque option a sa contrainte, le 1er-Mai d’un côté, les vacances scolaires de l’autre) : Avancer d’une semaine (Retailleau). Changer les dates (Lisnard, RN par Louis Aliot, Glucksmann). Critique de la date retenue (Philippe). Ne pas changer les règles en cours de partie (LFI par Manuel Bompard). Pas de position trouvée au 09/12 (Attal)."
+    },
+    {
+      "kind": "prose",
+      "id": "suite",
+      "title": "Ce qu’il faut surveiller",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trois choses, pas plus. D’abord, le contenu des consultations : qui est consulté, et sur quelle question. Ensuite, la décision du gouvernement, que Laurent Nuñez situe « au plus tard 10 semaines avant le début du scrutin, fin janvier ou début février » ([franceinfo, direct du 9 décembre](https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html)). Enfin, le sort du recours de Bruno Retailleau devant le Conseil constitutionnel ([franceinfo avec AFP](https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html))."
+        },
+        {
+          "type": "p",
+          "text": "En attendant, les dates officielles restent celles de juillet : 18 avril et 2 mai. Rouvrir une discussion, ce n’est pas changer une date (analyse LMDPT). Nous avions déjà consacré une Une à ce débat le 27 novembre : [« Second tour le 2 mai : le 1er-Mai tomberait en plein silence électoral »](https://lemediadupremiertour.fr/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral/)."
+        }
+      ]
+    }
+  ],
+  "sources_intro": "Documents cités dans l’article.",
+  "sources_groups": [
+    {
+      "title": "Sources",
+      "items": [
+        {
+          "label": "1. franceinfo, « Emmanuel Macron a demandé au ministre de l’Intérieur de “nouvelles consultations” sur les dates de la présidentielle », 9 décembre 2026, 12 h 36 (consulté le 9 décembre 2026). https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html",
+          "lead": "1. franceinfo, « Emmanuel Macron a demandé au ministre de l’Intérieur de “nouvelles consultations” sur les dates de la présidentielle », 9 décembre 2026, 12 h 36 (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html",
+              "url": "https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html"
+            }
+          ]
+        },
+        {
+          "label": "2. franceinfo, direct « Présidentielle 2027 : les dates de l’élection seront fixées “au plus tard” fin janvier ou début février, annonce le ministre de l’Intérieur », 9 décembre 2026, publié à 9 h 07 (consulté le 9 décembre 2026). https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html",
+          "lead": "2. franceinfo, direct « Présidentielle 2027 : les dates de l’élection seront fixées “au plus tard” fin janvier ou début février, annonce le ministre de l’Intérieur », 9 décembre 2026, publié à 9 h 07 (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html",
+              "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html"
+            }
+          ]
+        },
+        {
+          "label": "3. 20 Minutes, « Présidentielle 2027 : Macron et le gouvernement ouvrent la porte à une modification des dates du scrutin », 9 décembre 2026, 16 h 13, mis à jour à 16 h 46 (consulté le 9 décembre 2026). https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin",
+          "lead": "3. 20 Minutes, « Présidentielle 2027 : Macron et le gouvernement ouvrent la porte à une modification des dates du scrutin », 9 décembre 2026, 16 h 13, mis à jour à 16 h 46 (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin",
+              "url": "https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin"
+            }
+          ]
+        },
+        {
+          "label": "4. RTL, « “C’est un geste politique” : pourquoi Emmanuel Macron relance le débat sur les dates de la présidentielle 2027 », 9 décembre 2026 (consulté le 9 décembre 2026). https://www.rtl.fr/actu/politique/c-est-un-geste-politique-pourquoi-emmanuel-macron-relance-le-debat-sur-les-dates-de-la-presidentielle-2027-7900705551",
+          "lead": "4. RTL, « “C’est un geste politique” : pourquoi Emmanuel Macron relance le débat sur les dates de la présidentielle 2027 », 9 décembre 2026 (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.rtl.fr/actu/politique/c-est-un-geste-politique-pourquoi-emmanuel-macron-relance-le-debat-sur-les-dates-de-la-presidentielle-2027-7900705551",
+              "url": "https://www.rtl.fr/actu/politique/c-est-un-geste-politique-pourquoi-emmanuel-macron-relance-le-debat-sur-les-dates-de-la-presidentielle-2027-7900705551"
+            }
+          ]
+        },
+        {
+          "label": "5. franceinfo avec AFP, « Bruno Retailleau saisit le Conseil constitutionnel au sujet des dates de la présidentielle, dont le second tour est fixé au lendemain du 1er-Mai », 5 décembre 2026, 9 h 12 (consulté le 9 décembre 2026). https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html",
+          "lead": "5. franceinfo avec AFP, « Bruno Retailleau saisit le Conseil constitutionnel au sujet des dates de la présidentielle, dont le second tour est fixé au lendemain du 1er-Mai », 5 décembre 2026, 9 h 12 (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html",
+              "url": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html"
+            }
+          ]
+        },
+        {
+          "label": "6. David Lisnard, post sur X, 9 décembre 2026, 12 h 39 heure de Paris (consulté le 9 décembre 2026). https://x.com/davidlisnard/status/2130628377606234113",
+          "lead": "6. David Lisnard, post sur X, 9 décembre 2026, 12 h 39 heure de Paris (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://x.com/davidlisnard/status/2130628377606234113",
+              "url": "https://x.com/davidlisnard/status/2130628377606234113"
+            }
+          ]
+        },
+        {
+          "label": "7. Bruno Retailleau, post sur X, 9 décembre 2026, 12 h 52 heure de Paris (consulté le 9 décembre 2026). https://x.com/BrunoRetailleau/status/2130631741584949553",
+          "lead": "7. Bruno Retailleau, post sur X, 9 décembre 2026, 12 h 52 heure de Paris (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://x.com/BrunoRetailleau/status/2130631741584949553",
+              "url": "https://x.com/BrunoRetailleau/status/2130631741584949553"
+            }
+          ]
+        },
+        {
+          "label": "8. France-Antilles Martinique, « Présidentielle 2027 : rendez-vous les 18 avril et 2 mai, certains territoires ultramarins voteront la veille », 1er juillet 2026 (consulté le 9 décembre 2026). https://www.martinique.franceantilles.fr/actualite/politique/presidentielle-2027-rendez-vous-les-18-avril-et-2-mai-certains-territoires-ultramarins-voteront-la-veille-1084742.php",
+          "lead": "8. France-Antilles Martinique, « Présidentielle 2027 : rendez-vous les 18 avril et 2 mai, certains territoires ultramarins voteront la veille », 1er juillet 2026 (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.martinique.franceantilles.fr/actualite/politique/presidentielle-2027-rendez-vous-les-18-avril-et-2-mai-certains-territoires-ultramarins-voteront-la-veille-1084742.php",
+              "url": "https://www.martinique.franceantilles.fr/actualite/politique/presidentielle-2027-rendez-vous-les-18-avril-et-2-mai-certains-territoires-ultramarins-voteront-la-veille-1084742.php"
+            }
+          ]
+        },
+        {
+          "label": "9. Légifrance, loi n° 62-1292 du 6 novembre 1962 relative à l’élection du Président de la République au suffrage universel, version en vigueur (article 1er bis) (consulté le 9 décembre 2026). https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684037",
+          "lead": "9. Légifrance, loi n° 62-1292 du 6 novembre 1962 relative à l’élection du Président de la République au suffrage universel, version en vigueur (article 1er bis) (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684037",
+              "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684037"
+            }
+          ]
+        },
+        {
+          "label": "10. Légifrance, code électoral, article L49, en vigueur depuis le 30 juin 2020 (consulté le 9 décembre 2026). https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039446215",
+          "lead": "10. Légifrance, code électoral, article L49, en vigueur depuis le 30 juin 2020 (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039446215",
+              "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039446215"
+            }
+          ]
+        },
+        {
+          "label": "11. Conseil constitutionnel, texte intégral de la Constitution du 4 octobre 1958 en vigueur (article 7) (consulté le 9 décembre 2026). https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+          "lead": "11. Conseil constitutionnel, texte intégral de la Constitution du 4 octobre 1958 en vigueur (article 7) (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+              "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+            }
+          ]
+        },
+        {
+          "label": "12. 20 Minutes, 25 novembre 2026 (« Présidentielle 2027 : Le 2 mai est bien la meilleure date pour un second tour, selon le gouvernement »), propos d’Édouard Philippe sur LCI (consulté le 9 décembre 2026). https://www.20minutes.fr/politique/4265662-20261125-presidentielle-2027-2-mai-bien-meilleure-date-second-tour-selon-gouvernement",
+          "lead": "12. 20 Minutes, 25 novembre 2026 (« Présidentielle 2027 : Le 2 mai est bien la meilleure date pour un second tour, selon le gouvernement »), propos d’Édouard Philippe sur LCI (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.20minutes.fr/politique/4265662-20261125-presidentielle-2027-2-mai-bien-meilleure-date-second-tour-selon-gouvernement",
+              "url": "https://www.20minutes.fr/politique/4265662-20261125-presidentielle-2027-2-mai-bien-meilleure-date-second-tour-selon-gouvernement"
+            }
+          ]
+        },
+        {
+          "label": "13. Le Parisien, Florian Bouhot, 2 novembre 2026, 18 h (« “Ce serait intelligent” : Raphaël Glucksmann favorable au décalage des dates de l’élection présidentielle ») (consulté le 9 décembre 2026). https://www.leparisien.fr/elections/presidentielle/ce-serait-intelligent-raphael-glucksmann-favorable-au-decalage-des-dates-de-lelection-presidentielle-02-11-2026-3GPTYT3QGFBCJN3CR5IW2DACYU.php",
+          "lead": "13. Le Parisien, Florian Bouhot, 2 novembre 2026, 18 h (« “Ce serait intelligent” : Raphaël Glucksmann favorable au décalage des dates de l’élection présidentielle ») (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.leparisien.fr/elections/presidentielle/ce-serait-intelligent-raphael-glucksmann-favorable-au-decalage-des-dates-de-lelection-presidentielle-02-11-2026-3GPTYT3QGFBCJN3CR5IW2DACYU.php",
+              "url": "https://www.leparisien.fr/elections/presidentielle/ce-serait-intelligent-raphael-glucksmann-favorable-au-decalage-des-dates-de-lelection-presidentielle-02-11-2026-3GPTYT3QGFBCJN3CR5IW2DACYU.php"
+            }
+          ]
+        },
+        {
+          "label": "14. BFMTV, 2 novembre 2026, 10 h 47 (« Faut-il changer les dates de la présidentielle 2027 ? Le second tour de l’élection au lendemain du 1er-Mai divise les candidats ») (consulté le 9 décembre 2026). https://www.bfmtv.com/politique/faut-il-changer-les-dates-de-la-presidentielle-2027-le-second-tour-de-l-election-au-lendemain-du-1er-mai-divise-les-candidats_AD-202611020404.html",
+          "lead": "14. BFMTV, 2 novembre 2026, 10 h 47 (« Faut-il changer les dates de la présidentielle 2027 ? Le second tour de l’élection au lendemain du 1er-Mai divise les candidats ») (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.bfmtv.com/politique/faut-il-changer-les-dates-de-la-presidentielle-2027-le-second-tour-de-l-election-au-lendemain-du-1er-mai-divise-les-candidats_AD-202611020404.html",
+              "url": "https://www.bfmtv.com/politique/faut-il-changer-les-dates-de-la-presidentielle-2027-le-second-tour-de-l-election-au-lendemain-du-1er-mai-divise-les-candidats_AD-202611020404.html"
+            }
+          ]
+        },
+        {
+          "label": "15. TF1 Info, 26 novembre 2026, 18 h 42 (« Présidentielles 2027 : l’épineuse question des dates toujours au cœur des débats ») (consulté le 9 décembre 2026). https://www.tf1info.fr/politique/elections/presidentielle/presidentielles-2027-l-epineuse-question-des-dates-toujours-au-coeur-des-debats-2478400.html",
+          "lead": "15. TF1 Info, 26 novembre 2026, 18 h 42 (« Présidentielles 2027 : l’épineuse question des dates toujours au cœur des débats ») (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielles-2027-l-epineuse-question-des-dates-toujours-au-coeur-des-debats-2478400.html",
+              "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielles-2027-l-epineuse-question-des-dates-toujours-au-coeur-des-debats-2478400.html"
+            }
+          ]
+        },
+        {
+          "label": "16. Le Média du Premier Tour, Une du 27 novembre 2026, « Second tour le 2 mai : le 1er-Mai tomberait en plein silence électoral » (consulté le 9 décembre 2026). https://lemediadupremiertour.fr/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral/",
+          "lead": "16. Le Média du Premier Tour, Une du 27 novembre 2026, « Second tour le 2 mai : le 1er-Mai tomberait en plein silence électoral » (consulté le 9 décembre 2026)",
+          "links": [
+            {
+              "label": "https://lemediadupremiertour.fr/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral/",
+              "url": "https://lemediadupremiertour.fr/analyses/second-tour-2-mai-le-1er-mai-en-plein-silence-electoral/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_closing": "Cette analyse rapporte des déclarations, des posts, un recours et des textes officiels tels que publiés par leurs auteurs. Quand un média rapporte une position, elle est citée comme telle. Les passages marqués « analyse LMDPT » sont des interprétations de la rédaction. Aucun sondage n’est utilisé.",
+  "liens_internes": []
+}

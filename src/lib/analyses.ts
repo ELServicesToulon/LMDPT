@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import datesPresidentielleMacron from '../data/analyses/dates-presidentielle-macron-rouvre-les-consultations.json';
 import logementRousselPhilippe from '../data/analyses/logement-roussel-philippe-pas-les-memes-chemins.json';
 import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
@@ -82,6 +83,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: datesPresidentielleMacron.slug,
+    title: datesPresidentielleMacron.title,
+    description: datesPresidentielleMacron.description,
+    date: datesPresidentielleMacron.date,
+    published: datesPresidentielleMacron.date,
+    updated: datesPresidentielleMacron.updated,
+    href: '/analyses/dates-presidentielle-macron-rouvre-les-consultations',
+    cover: uneCover(
+      'dates-presidentielle-macron-rouvre-les-consultations',
+      'Aquarelle : sur une table en bois clair, devant une fenêtre ouverte sur un paysage de printemps, un calendrier de bureau à poser dont la page est vierge, avec deux paires de cases entourées, l’une au crayon ocre, l’autre au crayon bleu ; à droite, deux urnes électorales transparentes et vides, côte à côte.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: logementRousselPhilippe.slug,
     title: logementRousselPhilippe.title,
