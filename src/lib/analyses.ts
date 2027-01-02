@@ -8,6 +8,7 @@ import trumpIa from '../data/analyses/trump-ia-guardrails-anthropic.json';
 import dsaQuiDecide from '../data/analyses/dsa-qui-decide.json';
 import chroniquePrimaire from '../data/analyses/chronique-manusk-primaire-vent-arriere.json';
 import chroniqueFictionDemission from '../data/analyses/chronique-manusk-fiction-demission-macron.json';
+import nationalitePeriodeEssai from '../data/analyses/nationalite-periode-d-essai-lisnard-pourquoi-pas-glucksmann.json';
 import logementRousselPhilippe from '../data/analyses/logement-roussel-philippe-pas-les-memes-chemins.json';
 import quitterOtanEtapes from '../data/analyses/quitter-l-otan-le-pen-ne-le-propose-plus-melenchon-par-etapes.json';
 import iaFonctionnairesChiffres from '../data/analyses/ia-et-fonctionnaires-ce-que-valent-les-chiffres-des-candidats.json';
@@ -82,6 +83,20 @@ function uneCover(slug: string, alt: string, caption?: string): EditorialCover {
 }
 
 export const ANALYSIS_CATALOG: AnalysisSummary[] = [
+  {
+    slug: nationalitePeriodeEssai.slug,
+    title: nationalitePeriodeEssai.title,
+    description: nationalitePeriodeEssai.description,
+    date: nationalitePeriodeEssai.date,
+    published: nationalitePeriodeEssai.date,
+    updated: nationalitePeriodeEssai.updated,
+    href: '/analyses/nationalite-periode-d-essai-lisnard-pourquoi-pas-glucksmann',
+    cover: uneCover(
+      'nationalite-periode-d-essai-lisnard-pourquoi-pas-glucksmann',
+      'Aquarelle : sur une table en bois clair, devant une fenêtre ouverte sur un ciel d’hiver et des arbres nus, un sablier en verre, un petit livret fermé bleu nuit sans inscription et un tampon encreur en bois posé sur le côté.',
+      'Illustration générée par IA',
+    ),
+  },
   {
     slug: logementRousselPhilippe.slug,
     title: logementRousselPhilippe.title,
